@@ -2,1198 +2,633 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#8a9a7b" />
-  <title>Reiki con Mónica | Reiki, bienestar e hipnosis en Palma de Mallorca</title>
-  <meta name="description" content="Reiki con Mónica en Palma de Mallorca. Reiki presencial y a distancia, Reiki para animales, chakras, péndulo hebreo, limpiezas energéticas, cirugía astral e hipnosis." />
-
-  <style>
-    :root {
-      --bg: #fbfaf6;
-      --paper: #ffffff;
-      --soft: #eef1e9;
-      --soft-2: #f6efe9;
-      --ink: #313a34;
-      --muted: #657169;
-      --sage: #839579;
-      --sage-dark: #5f735b;
-      --gold: #b79867;
-      --line: #e6e5de;
-      --shadow: 0 18px 50px rgba(49,58,52,.10);
-      --radius: 24px;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system,
-        BlinkMacSystemFont, "Segoe UI", sans-serif;
-      color: var(--ink);
-      background: var(--bg);
-      line-height: 1.65;
-    }
-
-    img {
-      max-width: 100%;
-      display: block;
-    }
-
-    a {
-      color: inherit;
-    }
-
-    .container {
-      width: min(1160px, calc(100% - 36px));
-      margin: auto;
-    }
-
-    .section {
-      padding: 92px 0;
-    }
-
-    .section.soft {
-      background: var(--soft);
-    }
-
-    .section.blush {
-      background: var(--soft-2);
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: .78rem;
-      text-transform: uppercase;
-      letter-spacing: .18em;
-      font-weight: 700;
-      color: var(--sage-dark);
-      margin-bottom: 14px;
-    }
-
-    h1, h2, h3 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-weight: 400;
-      letter-spacing: -.02em;
-      margin: 0;
-    }
-
-    h1 {
-      font-size: clamp(3.2rem, 8vw, 7rem);
-      line-height: .95;
-    }
-
-    h2 {
-      font-size: clamp(2.25rem, 5vw, 4.2rem);
-      line-height: 1.05;
-    }
-
-    h3 {
-      font-size: 1.55rem;
-    }
-
-    p {
-      margin: 0 0 1rem;
-    }
-
-    .lead {
-      font-size: 1.18rem;
-      color: var(--muted);
-      max-width: 760px;
-    }
-
-    .center {
-      text-align: center;
-    }
-
-    .center .lead {
-      margin-left: auto;
-      margin-right: auto;
-    }
-
-    /* NAVEGACIÓN */
-
-    .nav-wrap {
-      position: fixed;
-      z-index: 100;
-      top: 18px;
-      left: 0;
-      right: 0;
-      pointer-events: none;
-    }
-
-    nav {
-      pointer-events: auto;
-      width: min(1100px, calc(100% - 28px));
-      margin: auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 18px;
-      padding: 12px 14px 12px 18px;
-      background: rgba(255,255,255,.84);
-      backdrop-filter: blur(18px);
-      border: 1px solid rgba(255,255,255,.75);
-      box-shadow: 0 10px 40px rgba(45,57,49,.10);
-      border-radius: 999px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      width: 48px;
-      height: 48px;
-      overflow: hidden;
-      border-radius: 50%;
-      flex-shrink: 0;
-    }
-
-    .logo {
-      width: 48px;
-      height: 48px;
-      object-fit: cover;
-      border-radius: 50%;
-      display: block;
-    }
-
-    .links {
-      display: flex;
-      align-items: center;
-      gap: 19px;
-    }
-
-    .links a {
-      text-decoration: none;
-      font-size: .9rem;
-      color: #526057;
-    }
-
-    .nav-cta, .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      border-radius: 999px;
-      text-decoration: none;
-      font-weight: 700;
-      transition: .25s ease;
-    }
-
-    .nav-cta {
-      padding: 10px 16px;
-      background: var(--sage-dark);
-      color: white;
-      font-size: .88rem;
-    }
-
-    .btn {
-      padding: 14px 22px;
-      background: var(--sage-dark);
-      color: #fff;
-      box-shadow: 0 8px 22px rgba(95,115,91,.23);
-    }
-
-    .btn.secondary {
-      background: rgba(255,255,255,.9);
-      color: var(--ink);
-      box-shadow: none;
-      border: 1px solid rgba(255,255,255,.65);
-    }
-
-    .btn:hover, .nav-cta:hover {
-      transform: translateY(-2px);
-    }
-
-    /* PORTADA */
-
-    .hero {
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      position: relative;
-      overflow: hidden;
-      color: white;
-      background:
-        linear-gradient(90deg, rgba(25,34,29,.70), rgba(25,34,29,.33)),
-        url('https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=2000&q=88') center/cover;
-    }
-
-    .hero::after {
-      content: "";
-      position: absolute;
-      inset: auto 0 0;
-      height: 160px;
-      background: linear-gradient(transparent,var(--bg));
-    }
-
-    .hero-inner {
-      position: relative;
-      z-index: 2;
-      width: min(1160px,calc(100% - 36px));
-      margin: auto;
-      padding: 160px 0 120px;
-    }
-
-    .hero-copy {
-      max-width: 790px;
-    }
-
-    .hero .eyebrow {
-      color: #e3eadf;
-    }
-
-    .hero p {
-      font-size: 1.18rem;
-      max-width: 700px;
-      color: rgba(255,255,255,.88);
-      margin: 24px 0 30px;
-    }
-
-    .hero-actions {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .hero-note {
-      margin-top: 28px;
-      font-size: .92rem !important;
-      color: rgba(255,255,255,.72) !important;
-    }
-
-    /* DISTRIBUCIÓN */
-
-    .two-col {
-      display: grid;
-      grid-template-columns: 1.05fr .95fr;
-      gap: 56px;
-      align-items: center;
-    }
-
-    .photo-card {
-      min-height: 560px;
-      border-radius: var(--radius);
-      overflow: hidden;
-      box-shadow: var(--shadow);
-      background:
-        linear-gradient(rgba(36,45,40,.08),rgba(36,45,40,.08)),
-        url('https://images.unsplash.com/photo-1545389336-cf090694435e?auto=format&fit=crop&w=1200&q=88') center/cover;
-    }
-
-    .quote-card {
-      margin-top: 26px;
-      padding: 24px;
-      border-left: 3px solid var(--gold);
-      background: #fff;
-      border-radius: 0 18px 18px 0;
-      color: var(--muted);
-    }
-
-    /* SERVICIOS */
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(3,1fr);
-      gap: 20px;
-      margin-top: 38px;
-    }
-
-    .card {
-      background: var(--paper);
-      border: 1px solid var(--line);
-      border-radius: 22px;
-      padding: 28px;
-      box-shadow: 0 10px 30px rgba(49,58,52,.05);
-    }
-
-    .card .icon {
-      font-size: 1.6rem;
-      margin-bottom: 14px;
-    }
-
-    .card h3 {
-      margin-bottom: 10px;
-    }
-
-    .card p {
-      color: var(--muted);
-    }
-
-    .service-list {
-      display: grid;
-      gap: 14px;
-      margin-top: 25px;
-    }
-
-    .service-row {
-      display: flex;
-      gap: 14px;
-      align-items: flex-start;
-      padding: 18px 0;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .service-row:last-child {
-      border-bottom: 0;
-    }
-
-    .dot {
-      width: 34px;
-      height: 34px;
-      flex: 0 0 34px;
-      border-radius: 50%;
-      background: #e7ede2;
-      display: grid;
-      place-items: center;
-      color: var(--sage-dark);
-      font-weight: 800;
-    }
-
-    .service-row strong {
-      display: block;
-      margin-bottom: 3px;
-    }
-
-    .service-row span {
-      color: var(--muted);
-      font-size: .95rem;
-    }
-
-    /* HIPNOSIS */
-
-    .hypnosis-grid {
-      display: grid;
-      grid-template-columns: repeat(2,1fr);
-      gap: 18px;
-      margin-top: 34px;
-    }
-
-    .mini-card {
-      padding: 22px;
-      background: rgba(255,255,255,.74);
-      border: 1px solid rgba(255,255,255,.9);
-      border-radius: 20px;
-    }
-
-    .mini-card h3 {
-      font-size: 1.25rem;
-      margin-bottom: 7px;
-    }
-
-    .mini-card p {
-      font-size: .95rem;
-      color: var(--muted);
-      margin: 0;
-    }
-
-    /* PASOS DE SESIÓN */
-
-    .steps {
-      display: grid;
-      grid-template-columns: repeat(3,1fr);
-      gap: 20px;
-      margin-top: 38px;
-    }
-
-    .step {
-      position: relative;
-      background: #fff;
-      border-radius: 22px;
-      padding: 30px;
-      border: 1px solid var(--line);
-    }
-
-    .num {
-      font-family: Georgia,serif;
-      font-size: 3rem;
-      color: #c7d0c1;
-      line-height: 1;
-      margin-bottom: 12px;
-    }
-
-    /* PREGUNTAS FRECUENTES */
-
-    .faq {
-      max-width: 900px;
-      margin: 34px auto 0;
-    }
-
-    details {
-      background: #fff;
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 0 20px;
-      margin-bottom: 12px;
-    }
-
-    summary {
-      cursor: pointer;
-      list-style: none;
-      font-weight: 700;
-      padding: 20px 34px 20px 0;
-      position: relative;
-    }
-
-    summary::-webkit-details-marker {
-      display: none;
-    }
-
-    summary::after {
-      content: "+";
-      position: absolute;
-      right: 0;
-      top: 14px;
-      font-size: 1.65rem;
-      color: var(--sage-dark);
-    }
-
-    details[open] summary::after {
-      content: "–";
-    }
-
-    details p {
-      color: var(--muted);
-      padding-bottom: 18px;
-    }
-
-    /* CONTACTO */
-
-    .contact-card {
-      background:
-        linear-gradient(135deg,rgba(61,77,66,.95),rgba(91,110,93,.88)),
-        url('https://images.unsplash.com/photo-1474418397713-7ede21d49118?auto=format&fit=crop&w=1400&q=88') center/cover;
-      color: white;
-      border-radius: 32px;
-      padding: 56px;
-      box-shadow: var(--shadow);
-    }
-
-    .contact-card .lead {
-      color: rgba(255,255,255,.82);
-    }
-
-    .contact-items {
-      display: grid;
-      grid-template-columns: repeat(3,1fr);
-      gap: 14px;
-      margin: 30px 0;
-    }
-
-    .contact-item {
-      padding: 18px;
-      border: 1px solid rgba(255,255,255,.2);
-      border-radius: 18px;
-      background: rgba(255,255,255,.08);
-    }
-
-    .contact-item small {
-      display: block;
-      color: rgba(255,255,255,.63);
-      margin-bottom: 4px;
-    }
-
-    .socials {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin-top: 16px;
-    }
-
-    .socials a {
-      color: white;
-      text-underline-offset: 3px;
-    }
-
-    footer {
-      padding: 42px 0;
-      background: #2f3933;
-      color: #dfe6df;
-    }
-
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 1fr 1.2fr;
-      gap: 30px;
-      align-items: start;
-    }
-
-    .legal {
-      font-size: .86rem;
-      color: #bfc9c1;
-    }
-
-    .final-phrase {
-      font-family: Georgia,serif;
-      font-size: 1.4rem;
-      line-height: 1.45;
-      margin-bottom: 12px;
-    }
-
-    /* WHATSAPP */
-
-    .whatsapp {
-      position: fixed;
-      z-index: 90;
-      right: 18px;
-      bottom: 18px;
-      width: 58px;
-      height: 58px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      background: #244f36;
-      color: white;
-      text-decoration: none;
-      font-weight: 900;
-      font-size: 1.25rem;
-      box-shadow: 0 12px 30px rgba(28,69,45,.25);
-    }
-
-    /* RESPONSIVE */
-
-    @media(max-width:900px) {
-      .links {
-        display: none;
-      }
-
-      .two-col {
-        grid-template-columns: 1fr;
-      }
-
-      .photo-card {
-        min-height: 440px;
-      }
-
-      .grid {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .steps {
-        grid-template-columns: 1fr;
-      }
-
-      .contact-items {
-        grid-template-columns: 1fr;
-      }
-
-      .footer-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    @media(max-width:640px) {
-      .section {
-        padding: 72px 0;
-      }
-
-      .grid, .hypnosis-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .contact-card {
-        padding: 34px 22px;
-      }
-
-      .hero-inner {
-        padding-top: 140px;
-      }
-
-      h1 {
-        font-size: clamp(3rem,16vw,5.5rem);
-      }
-
-      .nav-cta {
-        padding: 9px 13px;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#e9eee5">
+<meta name="description" content="Reiki con Mónica en Palma de Mallorca. Reiki, terapias energéticas e hipnosis.">
+<title>Reiki con Mónica | Palma de Mallorca</title>
+
+<style>
+:root {
+  --green:#667b68;
+  --dark:#34483a;
+  --light:#edf1e9;
+  --cream:#faf8f1;
+  --gold:#c5a878;
+  --text:#3e493f;
+  --white:#fff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Georgia,'Times New Roman',serif;
+  background:var(--cream);
+  color:var(--text);
+  line-height:1.7;
+}
+button,a{font:inherit}
+a{color:inherit}
+header{
+  position:sticky;
+  top:0;
+  z-index:20;
+  background:rgba(250,248,241,.96);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid #e2e6dc;
+}
+.nav{
+  max-width:1150px;
+  margin:auto;
+  padding:13px 22px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+}
+.logo{
+  font-size:23px;
+  color:var(--dark);
+  text-decoration:none;
+  font-weight:bold;
+}
+.nav-links{
+  display:flex;
+  gap:20px;
+  align-items:center;
+}
+.nav-links a{
+  text-decoration:none;
+  font-size:14px;
+}
+.nav-links a:hover{color:var(--green)}
+.menu-btn{
+  display:none;
+  border:0;
+  background:transparent;
+  color:var(--dark);
+  font-size:25px;
+  cursor:pointer;
+}
+.hero{
+  min-height:570px;
+  display:flex;
+  align-items:center;
+  background:
+  linear-gradient(90deg,rgba(29,48,35,.72),rgba(29,48,35,.18)),
+  url('https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1800&q=85')
+  center/cover;
+  color:white;
+}
+.hero-content{
+  max-width:1150px;
+  width:100%;
+  margin:auto;
+  padding:90px 25px;
+}
+.hero h1{
+  font-size:clamp(42px,7vw,76px);
+  line-height:1.1;
+  max-width:720px;
+  margin:0 0 20px;
+}
+.hero p{font-size:19px;max-width:570px}
+.eyebrow{
+  text-transform:uppercase;
+  letter-spacing:3px;
+  font-size:12px;
+  color:var(--gold);
+}
+.btn{
+  display:inline-block;
+  padding:13px 25px;
+  border-radius:30px;
+  text-decoration:none;
+  border:1px solid var(--green);
+  background:var(--green);
+  color:white;
+  cursor:pointer;
+  transition:.2s;
+}
+.btn:hover{background:var(--dark);transform:translateY(-2px)}
+.btn-light{background:transparent;border-color:white;color:white}
+section{padding:85px 22px}
+.container{max-width:1100px;margin:auto}
+.section-title{text-align:center;margin-bottom:42px}
+.section-title h2{
+  font-size:clamp(30px,4vw,43px);
+  color:var(--dark);
+  margin:5px 0 12px;
+}
+.section-title p{max-width:650px;margin:auto}
+.about-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:50px;
+  align-items:center;
+}
+.about-img{
+  width:100%;
+  min-height:390px;
+  object-fit:cover;
+  border-radius:180px 180px 15px 15px;
+}
+.about-copy h2{font-size:38px;color:var(--dark);line-height:1.2}
+.soft{background:var(--light)}
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.service-card{
+  background:white;
+  padding:27px;
+  border-radius:14px;
+  border:1px solid #e7e9e1;
+  box-shadow:0 5px 20px rgba(45,60,45,.04);
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+.service-card .symbol{font-size:29px}
+.service-card h3{color:var(--dark);font-size:22px;margin:10px 0}
+.service-card p{font-size:15px;flex:1}
+.service-card button{
+  background:none;
+  border:0;
+  color:var(--green);
+  padding:0;
+  font-weight:bold;
+  cursor:pointer;
+  text-align:left;
+}
+.service-card button:hover{text-decoration:underline}
+.quote{
+  text-align:center;
+  background:var(--dark);
+  color:white;
+  padding:70px 25px;
+}
+.quote p{
+  font-size:clamp(23px,4vw,34px);
+  max-width:800px;
+  margin:0 auto;
+  font-style:italic;
+}
+.training{
+  background:white;
+  border-radius:18px;
+  padding:38px;
+  border:1px solid #e7e9e1;
+}
+.training h2{color:var(--dark);font-size:34px}
+.faq-item{border-bottom:1px solid #dce2d8;padding:18px 0}
+.faq-item summary{cursor:pointer;font-weight:bold;color:var(--dark)}
+.contact{text-align:center;background:var(--light)}
+.contact h2{font-size:40px;color:var(--dark)}
+footer{
+  background:#293b30;
+  color:#edf1e9;
+  text-align:center;
+  padding:35px 20px;
+}
+footer a{color:white}
+.whatsapp{
+  position:fixed;
+  bottom:22px;
+  right:22px;
+  z-index:30;
+  background:#25d366;
+  color:white;
+  border-radius:50px;
+  padding:13px 20px;
+  text-decoration:none;
+  box-shadow:0 4px 18px #0003;
+  font-family:Arial,sans-serif;
+  font-size:14px;
+}
+.page-view{display:none;min-height:75vh}
+.page-view.active{display:block}
+.page-hero{
+  background:var(--light);
+  text-align:center;
+  padding:75px 22px;
+}
+.page-hero h1{
+  font-size:clamp(36px,6vw,55px);
+  color:var(--dark);
+  line-height:1.15;
+  margin:10px 0;
+}
+.page-content{max-width:850px;margin:auto;padding:55px 23px 80px}
+.page-content h2{color:var(--dark);font-size:27px;margin-top:35px}
+.page-content p,.page-content li{font-size:17px}
+.back-btn{
+  display:inline-block;
+  margin-bottom:25px;
+  color:var(--green);
+  border:0;
+  background:none;
+  cursor:pointer;
+  font-weight:bold;
+  padding:0;
+}
+.page-actions{margin-top:35px;display:flex;gap:14px;flex-wrap:wrap}
+.notice{
+  background:#f5f0e5;
+  padding:18px 22px;
+  border-left:3px solid var(--gold);
+  margin-top:30px;
+  font-size:14px;
+}
+.social-links{display:flex;justify-content:center;gap:20px;flex-wrap:wrap}
+.social-links a{text-decoration:none}
+@media(max-width:800px){
+  .nav-links{
+    display:none;
+    position:absolute;
+    top:62px;
+    left:0;
+    right:0;
+    background:var(--cream);
+    padding:20px;
+    flex-direction:column;
+    align-items:flex-start;
+    border-bottom:1px solid #ddd;
+  }
+  .nav-links.open{display:flex}
+  .menu-btn{display:block}
+  .about-grid{grid-template-columns:1fr;gap:25px}
+  .about-img{min-height:280px;max-height:380px}
+  .services-grid{grid-template-columns:repeat(2,1fr)}
+  section{padding:65px 18px}
+}
+@media(max-width:540px){
+  .services-grid{grid-template-columns:1fr}
+  .hero{min-height:520px}
+  .hero-content{padding:65px 22px}
+  .training{padding:24px}
+  .whatsapp{bottom:14px;right:12px}
+}
+</style>
 </head>
 
 <body>
 
-  <!-- NAVEGACIÓN -->
+<header>
+  <nav class="nav">
+    <a class="logo" href="#inicio" onclick="showHome()">Reiki con Mónica</a>
+    <button class="menu-btn" onclick="toggleMenu()" aria-label="Abrir menú">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#inicio" onclick="showHome()">Inicio</a>
+      <a href="#sobre-mi" onclick="showHome()">Sobre mí</a>
+      <a href="#servicios" onclick="showHome()">Servicios</a>
+      <a href="#formacion" onclick="showHome()">Formación</a>
+      <a href="#contacto" onclick="showHome()">Contacto</a>
+    </div>
+  </nav>
+</header>
 
-  <div class="nav-wrap">
-    <nav>
-      <a class="brand" href="#inicio">
-        <img src="logo.png.png" alt="Reiki con Mónica" class="logo">
-      </a>
+<main id="homeView">
 
-      <div class="links">
-        <a href="#sobre-mi">Sobre mí</a>
-        <a href="#servicios">Servicios</a>
-        <a href="#hipnosis">Hipnosis</a>
-        <a href="#faq">FAQ</a>
-        <a href="#contacto">Contacto</a>
-      </div>
-
-      <a class="nav-cta"
-         href="https://wa.me/34691674481?text=Hola%20M%C3%B3nica%2C%20me%20gustar%C3%ADa%20pedir%20informaci%C3%B3n%20sobre%20una%20sesi%C3%B3n."
-         target="_blank" rel="noopener">
-        Pedir cita
-      </a>
-    </nav>
+  <div class="hero" id="inicio">
+    <div class="hero-content">
+      <div class="eyebrow">Bienestar · Equilibrio · Armonía</div>
+      <h1>Un espacio para reconectar contigo</h1>
+      <p>Te acompaño en un camino de calma, bienestar y conexión personal a través del Reiki y diferentes técnicas complementarias.</p>
+      <a class="btn" href="#servicios">Descubre mis servicios</a>
+      <a class="btn btn-light" href="#contacto" style="margin-left:8px">Contactar</a>
+    </div>
   </div>
 
-  <!-- PORTADA -->
-
-  <header class="hero" id="inicio">
-    <div class="hero-inner">
-      <div class="hero-copy">
-        <span class="eyebrow">🌿 Palma de Mallorca</span>
-
-        <h1>Reiki con Mónica</h1>
-
-        <p>
-          Un espacio para parar, respirar, reconectar y cuidar de ti.
-          Acompañamiento desde una visión energética y espiritual,
-          adaptando cada sesión a tus necesidades y objetivos.
-        </p>
-
-        <div class="hero-actions">
-          <a class="btn"
-             href="https://wa.me/34691674481?text=Hola%20M%C3%B3nica%2C%20quiero%20reservar%20una%20sesi%C3%B3n."
-             target="_blank" rel="noopener">
-            Reservar por WhatsApp
-          </a>
-
-          <a class="btn secondary" href="#servicios">
-            Ver servicios
-          </a>
-        </div>
-
-        <p class="hero-note">
-          Reiki · terapias energéticas · limpieza energética · péndulo hebreo · cirugía astral · hipnosis
-        </p>
+  <section id="sobre-mi">
+    <div class="container about-grid">
+      <img class="about-img" src="https://images.unsplash.com/photo-1545389336-cf090694435e?auto=format&fit=crop&w=1000&q=85" alt="Espacio de bienestar y relajación">
+      <div class="about-copy">
+        <div class="eyebrow">Un poco sobre mí</div>
+        <h2>Hola, soy Mónica</h2>
+        <p>Creo en la importancia de encontrar momentos para parar, escucharnos y cuidar nuestro bienestar.</p>
+        <p>Mi intención es ofrecerte un espacio cercano, tranquilo y respetuoso, donde puedas dedicar tiempo a ti y explorar diferentes técnicas de bienestar complementario.</p>
+        <p>Cada persona es única. Por eso, mi acompañamiento parte siempre de escuchar tus necesidades y respetar tu propio proceso.</p>
+        <a class="btn" href="#formacion">Conoce mi formación</a>
       </div>
-    </div>
-  </header>
-
-  <!-- SOBRE MÍ -->
-
-  <section class="section" id="sobre-mi">
-    <div class="container two-col">
-
-      <div>
-        <span class="eyebrow">🌸 Sobre mí</span>
-        <h2>Soy Mónica</h2>
-
-        <p class="lead" style="margin-top:20px">
-          Mi camino en el mundo de las terapias energéticas nació de
-          mi interés por el bienestar, la energía y el crecimiento personal.
-        </p>
-
-        <p>
-          Me he formado en Reiki y continúo ampliando mis conocimientos
-          para poder ofrecer diferentes herramientas de acompañamiento.
-          Para mí, una sesión no consiste solamente en aplicar una técnica:
-          es crear un espacio donde la persona pueda sentirse escuchada,
-          tranquila y cómoda.
-        </p>
-
-        <p>
-          Trabajo siempre desde el respeto, la cercanía y sin juzgar.
-          No creo en sesiones iguales para todo el mundo: cada persona
-          llega con una historia, unas circunstancias y unas necesidades
-          distintas, por eso adapto el acompañamiento a cada caso.
-        </p>
-
-        <div class="quote-card">
-          Tu bienestar empieza también cuando decides dedicarte un momento.
-        </div>
-      </div>
-
-      <div class="photo-card" role="img"
-           aria-label="Espacio de calma y bienestar"></div>
-
     </div>
   </section>
 
-  <!-- SERVICIOS -->
-
-  <section class="section soft" id="servicios">
+  <section class="soft" id="servicios">
     <div class="container">
-
-      <div class="center">
-        <span class="eyebrow">✨ Mis servicios</span>
-        <h2>Un acompañamiento adaptado a ti</h2>
-
-        <p class="lead" style="margin-top:18px">
-          Cada sesión se plantea desde el ámbito energético, espiritual
-          y de crecimiento personal, combinando diferentes herramientas
-          cuando resulta adecuado.
-        </p>
+      <div class="section-title">
+        <div class="eyebrow">Cómo puedo acompañarte</div>
+        <h2>Mis servicios</h2>
+        <p>Descubre cada técnica y encuentra la información que necesitas antes de decidir si encaja contigo.</p>
       </div>
 
-      <div class="grid">
-
-        <article class="card">
-          <div class="icon">🌿</div>
-          <h3>Reiki</h3>
-          <p>
-            Práctica energética orientada a favorecer un estado de
-            relajación, calma y bienestar. Disponible de forma
-            presencial y a distancia.
-          </p>
-        </article>
-
-        <article class="card">
-          <div class="icon">🐾</div>
-          <h3>Reiki para animales</h3>
-          <p>
-            Sesiones para perros, gatos, caballos y otros animales,
-            respetando siempre su ritmo y comportamiento,
-            sin forzar la experiencia.
-          </p>
-        </article>
-
-        <article class="card">
-          <div class="icon">🌈</div>
-          <h3>Chakras</h3>
-          <p>
-            Trabajo energético desde una perspectiva espiritual,
-            prestando atención a los diferentes centros energéticos
-            y al momento de cada persona.
-          </p>
-        </article>
-
-        <article class="card">
-          <div class="icon">🔮</div>
-          <h3>Péndulo hebreo</h3>
-          <p>
-            Herramienta utilizada como complemento para realizar
-            un trabajo de armonización y limpieza energética
-            desde una perspectiva espiritual.
-          </p>
-        </article>
-
-        <article class="card">
-          <div class="icon">🕯️</div>
-          <h3>Limpieza energética</h3>
-          <p>
-            Sesiones orientadas a proporcionar una sensación
-            de renovación y bienestar en personas, viviendas
-            y otros espacios.
-          </p>
-        </article>
-
-        <article class="card">
-          <div class="icon">🌌</div>
-          <h3>Cirugía astral</h3>
-          <p>
-            Práctica espiritual y energética complementaria
-            basada en visualización y otras técnicas
-            de trabajo energético.
-          </p>
-        </article>
-
-      </div>
-
-      <div class="two-col" style="margin-top:68px;align-items:start">
-
-        <div>
-          <span class="eyebrow">💫 ¿Qué puedes trabajar conmigo?</span>
-          <h2 style="font-size:clamp(2rem,4vw,3.5rem)">
-            Tu momento, tu proceso
-          </h2>
-
-          <p class="lead" style="margin-top:16px">
-            Quizás buscas simplemente desconectar.
-            O quizá llevas tiempo queriendo hacer un cambio.
-          </p>
-        </div>
-
-        <div class="service-list">
-
-          <div class="service-row">
-            <div class="dot">✓</div>
-            <div>
-              <strong>Relajación y bienestar</strong>
-              <span>Un espacio de calma y desconexión del ritmo diario.</span>
-            </div>
-          </div>
-
-          <div class="service-row">
-            <div class="dot">✓</div>
-            <div>
-              <strong>Equilibrio energético y chakras</strong>
-              <span>Trabajo energético adaptado al momento de la persona.</span>
-            </div>
-          </div>
-
-          <div class="service-row">
-            <div class="dot">✓</div>
-            <div>
-              <strong>Reiki presencial, a distancia y para animales</strong>
-              <span>Diferentes modalidades según tus circunstancias.</span>
-            </div>
-          </div>
-
-          <div class="service-row">
-            <div class="dot">✓</div>
-            <div>
-              <strong>Limpiezas energéticas y péndulo hebreo</strong>
-              <span>Para personas, hogares y espacios.</span>
-            </div>
-          </div>
-
-        </div>
-      </div>
+      <div class="services-grid" id="servicesGrid"></div>
     </div>
   </section>
 
-  <!-- HIPNOSIS -->
+  <div class="quote">
+    <p>“Dedicarte tiempo también es una forma de cuidarte.”</p>
+  </div>
 
-  <section class="section blush" id="hipnosis">
+  <section id="formacion">
     <div class="container">
-
-      <div class="two-col" style="align-items:start">
-
-        <div>
-          <span class="eyebrow">🌀 Hipnosis</span>
-          <h2>Una herramienta para trabajar contigo mismo</h2>
-
-          <p class="lead" style="margin-top:18px">
-            La hipnosis es un estado de atención y concentración
-            en el que la persona puede trabajar determinados
-            pensamientos, hábitos, emociones y respuestas.
-          </p>
-
-          <p>
-            En las sesiones se utiliza como herramienta de
-            acompañamiento para distintos objetivos personales.
-            La persona permanece consciente y participa
-            activamente en el proceso.
-          </p>
-        </div>
-
-        <div class="hypnosis-grid">
-
-          <article class="mini-card">
-            <h3>🚭 Dejar de fumar</h3>
-            <p>
-              Trabajo sobre hábitos, asociaciones y motivación
-              relacionados con el consumo de tabaco.
-              La decisión y el compromiso personal son fundamentales.
-            </p>
-          </article>
-
-          <article class="mini-card">
-            <h3>💰 Abundancia</h3>
-            <p>
-              Trabajo personal sobre creencias, pensamientos y patrones
-              relacionados con la abundancia, la seguridad
-              y las propias posibilidades.
-            </p>
-          </article>
-
-          <article class="mini-card">
-            <h3>🦋 Miedos y fobias</h3>
-            <p>
-              Acompañamiento para trabajar determinadas respuestas
-              de miedo y favorecer una relación diferente
-              con aquello que genera malestar.
-            </p>
-          </article>
-
-          <article class="mini-card">
-            <h3>⚖️ Hábitos y peso</h3>
-            <p>
-              Trabajo sobre motivación, hábitos, pensamientos
-              y relación con determinados comportamientos alimentarios.
-              No es una dieta ni una promesa de pérdida de peso.
-            </p>
-          </article>
-
-          <article class="mini-card">
-            <h3>🧘‍♀️ Estrés y relajación</h3>
-            <p>
-              Un espacio para desconectar, favorecer la relajación
-              y trabajar determinadas respuestas relacionadas
-              con el estrés.
-            </p>
-          </article>
-
-          <article class="mini-card">
-            <h3>🌿 Ansiedad</h3>
-            <p>
-              Técnicas de relajación e hipnosis orientadas
-              al acompañamiento de determinadas respuestas
-              y pensamientos relacionados con la ansiedad.
-            </p>
-          </article>
-
-        </div>
+      <div class="training">
+        <div class="eyebrow">Aprendizaje y crecimiento</div>
+        <h2>Mi formación en Reiki</h2>
+        <p>La formación y el aprendizaje continuo forman parte importante de mi camino. Actualmente estoy matriculada en la <strong>Escuela Oficial de Reiki de España</strong>, donde continúo ampliando mis conocimientos y profundizando en esta práctica.</p>
+        <p>Considero fundamental seguir aprendiendo, trabajar con responsabilidad y ofrecer un acompañamiento honesto, respetando siempre las necesidades y decisiones de cada persona.</p>
+        <button class="btn" onclick="openPage('formacion')">Conoce más sobre mi formación</button>
       </div>
     </div>
   </section>
 
-  <!-- CÓMO ES UNA SESIÓN -->
-
-  <section class="section">
-    <div class="container center">
-
-      <span class="eyebrow">❤️ Cómo es una sesión</span>
-      <h2>Un espacio tranquilo, desde el primer momento</h2>
-
-      <div class="steps">
-
-        <article class="step">
-          <div class="num">01</div>
-          <h3>Hablamos</h3>
-          <p>
-            La sesión comienza con una conversación para conocer
-            qué necesitas y qué quieres trabajar.
-          </p>
-        </article>
-
-        <article class="step">
-          <div class="num">02</div>
-          <h3>Elegimos el enfoque</h3>
-          <p>
-            Se selecciona la técnica o combinación de herramientas
-            más adecuada dentro del ámbito de trabajo ofrecido.
-          </p>
-        </article>
-
-        <article class="step">
-          <div class="num">03</div>
-          <h3>Tu momento</h3>
-          <p>
-            Durante la sesión tendrás un espacio tranquilo
-            para relajarte y dedicarte tiempo.
-            No necesitas conocimientos previos.
-          </p>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-
-  <section class="section soft" id="faq">
+  <section class="soft">
     <div class="container">
-
-      <div class="center">
-        <span class="eyebrow">❓ Preguntas frecuentes</span>
-        <h2>Antes de tu primera sesión</h2>
+      <div class="section-title">
+        <div class="eyebrow">Preguntas frecuentes</div>
+        <h2>¿Tienes dudas?</h2>
       </div>
-
-      <div class="faq">
-
-        <details>
-          <summary>¿Tengo que creer en Reiki para hacer una sesión?</summary>
-          <p>
-            No. Puedes acudir simplemente con curiosidad
-            y mantener tu propia visión y creencias.
-          </p>
+      <div style="max-width:800px;margin:auto">
+        <details class="faq-item">
+          <summary>¿Necesito experiencia previa para recibir Reiki?</summary>
+          <p>No. No necesitas conocimientos ni experiencia previa. Antes de comenzar se explica cómo será la sesión.</p>
         </details>
-
-        <details>
-          <summary>¿Todas las personas sienten lo mismo?</summary>
-          <p>
-            No. Cada persona vive las sesiones de una manera diferente.
-          </p>
+        <details class="faq-item">
+          <summary>¿Cuánto dura una sesión?</summary>
+          <p>La duración depende del servicio y de las necesidades de cada persona. Puedes consultarme antes de reservar.</p>
         </details>
-
-        <details>
-          <summary>¿Puedo hacer Reiki a distancia?</summary>
-          <p>
-            Sí. Las sesiones de Reiki a distancia se realizan
-            sin necesidad de desplazarte.
-          </p>
+        <details class="faq-item">
+          <summary>¿Puedo consultar qué servicio me conviene?</summary>
+          <p>Por supuesto. Puedes contarme qué estás buscando y te explicaré las opciones disponibles sin compromiso.</p>
         </details>
-
-        <details>
-          <summary>¿Puedo combinar diferentes técnicas?</summary>
-          <p>
-            Dependiendo del objetivo de la sesión,
-            pueden combinarse diferentes herramientas energéticas.
-          </p>
+        <details class="faq-item">
+          <summary>¿Dónde se realizan las sesiones?</summary>
+          <p>Estoy en Palma de Mallorca. Escríbeme para consultar disponibilidad y modalidad de cada servicio.</p>
         </details>
-
-        <details>
-          <summary>¿La hipnosis es como estar dormido?</summary>
-          <p>
-            No necesariamente. La persona permanece consciente
-            y participa activamente en el proceso.
-          </p>
-        </details>
-
-        <details>
-          <summary>¿La hipnosis funciona igual para todo el mundo?</summary>
-          <p>
-            Cada persona responde de manera diferente.
-            La motivación, las expectativas y la implicación
-            personal pueden influir en la experiencia.
-          </p>
-        </details>
-
-        <details>
-          <summary>¿Estas terapias sustituyen a un médico o psicólogo?</summary>
-          <p>
-            No. Reiki, limpiezas energéticas, péndulo hebreo,
-            cirugía astral e hipnosis dentro de este servicio
-            se ofrecen como prácticas complementarias de bienestar
-            y crecimiento personal. No sustituyen diagnóstico,
-            tratamiento ni seguimiento médico o psicológico.
-          </p>
-        </details>
-
       </div>
     </div>
   </section>
 
-  <!-- TESTIMONIOS -->
-
-  <section class="section" id="testimonios">
+  <section class="contact" id="contacto">
     <div class="container">
-
-      <div class="center">
-        <span class="eyebrow">🌟 Testimonios</span>
-        <h2>Lo que dicen quienes han pasado por Reiki con Mónica</h2>
-
-        <p class="lead" style="margin-top:18px">
-          Aquí podrás añadir opiniones reales de clientes
-          cuando tengas su autorización para publicarlas.
-        </p>
+      <div class="eyebrow">Estoy aquí para escucharte</div>
+      <h2>Hablemos</h2>
+      <p>Si quieres más información o deseas consultar disponibilidad, estaré encantada de atenderte.</p>
+      <a class="btn" href="https://wa.me/34691674481" target="_blank" rel="noopener">Contactar por WhatsApp</a>
+      <div class="social-links" style="margin-top:25px">
+        <a href="https://www.instagram.com/reiki_con_monica/" target="_blank" rel="noopener">Instagram @reiki_con_monica</a>
+        <a href="https://www.tiktok.com/@reiki_con_monica" target="_blank" rel="noopener">TikTok @reiki_con_monica</a>
       </div>
-
-      <div class="grid">
-
-        <article class="card">
-          <p>“Próximamente: testimonio real de cliente.”</p>
-        </article>
-
-        <article class="card">
-          <p>“Próximamente: testimonio real de cliente.”</p>
-        </article>
-
-        <article class="card">
-          <p>“Próximamente: testimonio real de cliente.”</p>
-        </article>
-
-      </div>
+      <p style="margin-top:20px">Palma de Mallorca</p>
     </div>
   </section>
 
-  <!-- CONTACTO -->
+</main>
 
-  <section class="section" id="contacto">
-    <div class="container">
-
-      <div class="contact-card">
-
-        <span class="eyebrow" style="color:#e8eee6">
-          📍 Contacto
-        </span>
-
-        <h2>¿Hablamos?</h2>
-
-        <p class="lead" style="margin-top:18px">
-          Si tienes dudas sobre qué sesión puede ser más adecuada
-          para ti, escríbeme y te informaré sin compromiso.
-        </p>
-
-        <div class="contact-items">
-
-          <div class="contact-item">
-            <small>Teléfono / WhatsApp</small>
-            <strong>691 67 44 81</strong>
-          </div>
-
-          <div class="contact-item">
-            <small>Ubicación</small>
-            <strong>Palma de Mallorca</strong>
-          </div>
-
-          <div class="contact-item">
-            <small>Instagram y TikTok</small>
-            <strong>@reiki_con_monica</strong>
-          </div>
-
-        </div>
-
-        <a class="btn secondary"
-           href="https://wa.me/34691674481?text=Hola%20M%C3%B3nica%2C%20me%20gustar%C3%ADa%20pedir%20cita%20o%20informaci%C3%B3n."
-           target="_blank" rel="noopener">
-          Pedir cita por WhatsApp
-        </a>
-
-        <div class="socials">
-          <a href="https://www.instagram.com/reiki_con_monica/"
-             target="_blank" rel="noopener">Instagram</a>
-
-          <a href="https://www.tiktok.com/@reiki_con_monica"
-             target="_blank" rel="noopener">TikTok</a>
-        </div>
-
-      </div>
+<!-- Todas las páginas de servicios se muestran dentro de este mismo index.html -->
+<main id="pageView" class="page-view">
+  <div class="page-hero">
+    <div class="eyebrow">Reiki con Mónica · Palma de Mallorca</div>
+    <h1 id="pageTitle"></h1>
+    <p id="pageSubtitle"></p>
+  </div>
+  <article class="page-content">
+    <button class="back-btn" onclick="showHome()">← Volver a la página principal</button>
+    <div id="pageBody"></div>
+    <div class="page-actions">
+      <a class="btn" id="pageWhatsapp" href="https://wa.me/34691674481" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      <button class="btn" onclick="showHome()" style="background:transparent;color:var(--green)">Volver al inicio</button>
     </div>
-  </section>
-
-  <!-- PIE DE PÁGINA -->
-
-  <footer>
-    <div class="container footer-grid">
-
-      <div>
-        <div class="final-phrase">
-          Date permiso para parar.<br>
-          Date permiso para cuidarte.<br>
-          Date permiso para empezar de nuevo.
-        </div>
-
-        <strong>Reiki con Mónica · Un espacio para ti.</strong>
-      </div>
-
-      <div class="legal">
-
-        <strong>Aviso de bienestar</strong>
-
-        <p style="margin-top:8px">
-          Los servicios ofrecidos en Reiki con Mónica se realizan
-          desde una perspectiva de bienestar, espiritualidad,
-          relajación y crecimiento personal. Las prácticas energéticas
-          no constituyen tratamientos médicos ni psicológicos
-          y no sustituyen el diagnóstico, tratamiento o seguimiento
-          de profesionales sanitarios.
-        </p>
-
-        <p>
-          En el caso de hipnosis relacionada con tabaquismo, peso,
-          ansiedad, fobias u otras dificultades, las sesiones
-          se plantean como acompañamiento y trabajo personal
-          y no sustituyen la atención de profesionales sanitarios
-          o de salud mental cuando esta sea necesaria.
-        </p>
-
-        <p style="margin-top:16px">
-          © 2026 Reiki con Mónica · Palma de Mallorca
-        </p>
-
-      </div>
+    <div class="notice">
+      Las técnicas descritas se ofrecen como prácticas complementarias de bienestar. No sustituyen el diagnóstico, tratamiento ni seguimiento de profesionales sanitarios o de salud mental. No se garantizan resultados concretos.
     </div>
-  </footer>
+  </article>
+</main>
 
-  <!-- BOTÓN WHATSAPP FLOTANTE -->
+<footer>
+  <p><strong>Reiki con Mónica</strong></p>
+  <p>Bienestar y acompañamiento personal · Palma de Mallorca</p>
+  <p>
+    <a href="https://www.instagram.com/reiki_con_monica/" target="_blank" rel="noopener">Instagram</a> ·
+    <a href="https://www.tiktok.com/@reiki_con_monica" target="_blank" rel="noopener">TikTok</a> ·
+    <a href="https://wa.me/34691674481" target="_blank" rel="noopener">WhatsApp</a>
+  </p>
+  <small>© <span id="year"></span> Reiki con Mónica. Todos los derechos reservados.</small>
+</footer>
 
-  <a class="whatsapp"
-     href="https://wa.me/34691674481?text=Hola%20M%C3%B3nica%2C%20quiero%20informaci%C3%B3n."
-     target="_blank"
-     rel="noopener"
-     aria-label="Contactar por WhatsApp">
-    WA
-  </a>
+<a class="whatsapp" href="https://wa.me/34691674481" target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+const services = [
+{
+ id:"reiki",icon:"✧",name:"Reiki",short:"Una práctica de relajación y bienestar para dedicarte un momento de calma.",
+ subtitle:"Un espacio para relajarte, parar y conectar contigo.",
+ intro:"El Reiki es una práctica complementaria de origen japonés que se realiza mediante la imposición suave de las manos o manteniéndolas a cierta distancia del cuerpo. Muchas personas lo utilizan como un momento de descanso, relajación y atención personal.",
+ sections:[
+ ["¿En qué consiste una sesión?", "La sesión se desarrolla en un ambiente tranquilo. La persona permanece vestida y cómodamente tumbada o sentada. Se realiza la práctica respetando siempre sus preferencias y límites."],
+ ["¿Qué puedes esperar?", "La experiencia es individual. Algunas personas describen sensaciones de calma o descanso; otras simplemente disfrutan de un momento de desconexión. No existe una experiencia única ni se pueden garantizar efectos determinados."],
+ ["¿Para quién puede ser?", "Para personas que desean reservar un espacio de tranquilidad y bienestar complementario, siempre como complemento y nunca como sustituto de la atención sanitaria."]
+ ]
+},
+{
+ id:"reiki-animales",icon:"🐾",name:"Reiki para animales",short:"Una práctica complementaria realizada con respeto al bienestar y los límites del animal.",
+ subtitle:"Acompañamiento respetuoso para tus compañeros animales.",
+ intro:"El Reiki para animales adapta la práctica a la sensibilidad y comportamiento de cada animal. Se realiza sin forzar el contacto y permitiendo que el animal se acerque, se aleje o interrumpa la experiencia cuando lo necesite.",
+ sections:[
+ ["¿Cómo se realiza?", "Se busca un entorno tranquilo y seguro. La práctica puede realizarse manteniendo cierta distancia, siempre observando las señales del animal y respetando su espacio."],
+ ["Respeto y bienestar animal", "Nunca se obliga al animal a participar. Si muestra incomodidad, miedo o rechazo, se detiene la práctica. Su seguridad y bienestar son prioritarios."],
+ ["Una práctica complementaria", "El Reiki no diagnostica ni trata enfermedades veterinarias. Ante cualquier síntoma o cambio de comportamiento, es imprescindible consultar con un veterinario."]
+ ]
+},
+{
+ id:"chakras",icon:"☯",name:"Equilibrio de chakras",short:"Un trabajo energético inspirado en la tradición de los centros energéticos.",
+ subtitle:"Un espacio de atención y conexión personal.",
+ intro:"La tradición de los chakras describe diferentes centros energéticos asociados simbólicamente con aspectos físicos, emocionales y espirituales. Esta sesión utiliza ese marco tradicional como herramienta de reflexión y bienestar personal.",
+ sections:[
+ ["¿Qué son los chakras?", "En determinadas tradiciones de la India, los chakras se describen como centros de energía sutil. Su interpretación pertenece a tradiciones espirituales y no constituye una descripción anatómica o médica."],
+ ["¿Cómo es la sesión?", "Se realiza un acompañamiento tranquilo que puede combinar Reiki, atención personal y una exploración simbólica de los diferentes centros energéticos."],
+ ["¿Qué objetivo tiene?", "Ofrecer un momento de introspección, relajación y conexión contigo mismo, sin prometer cambios físicos o resultados médicos."]
+ ]
+},
+{
+ id:"pendulo-hebreo",icon:"◇",name:"Péndulo hebreo",short:"Una técnica energética tradicional basada en el uso simbólico de etiquetas y péndulo.",
+ subtitle:"Una práctica complementaria de enfoque energético.",
+ intro:"El péndulo hebreo es una técnica alternativa que utiliza un péndulo de madera y etiquetas con letras o palabras hebreas. Sus practicantes le atribuyen un uso energético y espiritual.",
+ sections:[
+ ["¿En qué consiste?", "Durante la sesión se utiliza el péndulo siguiendo el procedimiento propio de esta práctica. Se explica previamente qué se va a realizar y se resuelven las dudas."],
+ ["¿Qué puedes esperar?", "Es una experiencia de carácter complementario y espiritual. Las interpretaciones energéticas no son mediciones científicas ni permiten diagnosticar enfermedades."],
+ ["Un acompañamiento responsable", "La sesión se realiza desde el respeto y sin sustituir tratamientos médicos, psicológicos ni veterinarios."]
+ ]
+},
+{
+ id:"limpieza-energetica",icon:"❋",name:"Limpieza energética",short:"Un ritual complementario para crear un espacio de calma y renovación simbólica.",
+ subtitle:"Renovar el ambiente y dedicarte un momento de bienestar.",
+ intro:"La limpieza energética es una práctica espiritual o simbólica que algunas personas utilizan para representar un nuevo comienzo, renovar la intención personal o crear una sensación de armonía en su entorno.",
+ sections:[
+ ["¿En qué consiste?", "La sesión puede incluir elementos propios de la práctica, como intención, respiración, visualización o recursos simbólicos, según lo acordado previamente."],
+ ["¿Cuándo puede interesarte?", "Puede ser una opción si deseas realizar un ritual personal de cambio, cerrar una etapa o dedicar un momento consciente a tu bienestar."],
+ ["Una experiencia personal", "No existen pruebas de que una limpieza energética elimine energías medibles ni resuelva problemas de salud. Se presenta como una práctica espiritual complementaria."]
+ ]
+},
+{
+ id:"cirugia-astral",icon:"✧",name:"Cirugía astral",short:"Una práctica espiritual y energética de carácter simbólico y complementario.",
+ subtitle:"Una experiencia de exploración espiritual y bienestar.",
+ intro:"La llamada cirugía astral es una práctica presente en determinados entornos de terapias energéticas. Sus explicaciones se basan en creencias espirituales y no corresponden a una intervención quirúrgica ni médica.",
+ sections:[
+ ["¿En qué consiste?", "La práctica se desarrolla mediante técnicas simbólicas o energéticas explicadas antes de comenzar. No implica incisiones, operaciones ni procedimientos físicos."],
+ ["¿Qué debes saber?", "No puede eliminar lesiones, tumores ni enfermedades, ni sustituir una intervención médica. No debe utilizarse para retrasar una consulta o tratamiento sanitario."],
+ ["Un espacio de respeto", "Antes de la sesión se aclaran las expectativas y se explica el carácter complementario y no médico de la práctica."]
+ ]
+},
+{
+ id:"hipnosis-fumar",icon:"◌",name:"Hipnosis para dejar de fumar",short:"Acompañamiento complementario para trabajar la motivación y los hábitos relacionados con el tabaco.",
+ subtitle:"Un apoyo complementario en tu decisión de dejar el tabaco.",
+ intro:"La hipnosis es una técnica que puede utilizarse para trabajar la atención, la imaginación y la relación con determinados hábitos. Algunas personas exploran su uso como apoyo dentro de un proceso para dejar de fumar.",
+ sections:[
+ ["¿Cómo se plantea?", "Se conversa sobre tus objetivos y tu relación con el hábito. La sesión puede incorporar relajación guiada y ejercicios de atención e imaginación."],
+ ["¿Qué puedes trabajar?", "Motivación, situaciones asociadas al consumo, rutinas y estrategias personales para afrontar momentos de deseo de fumar."],
+ ["Importante", "La hipnosis no garantiza dejar de fumar y no sustituye los tratamientos con evidencia científica. Puedes consultar con tu médico o farmacéutico las opciones eficaces para abandonar el tabaco."]
+ ]
+},
+{
+ id:"hipnosis-abundancia",icon:"✦",name:"Hipnosis y abundancia",short:"Visualización y trabajo personal sobre objetivos, creencias y motivación.",
+ subtitle:"Conecta con tus objetivos y tu potencial personal.",
+ intro:"La hipnosis orientada a la abundancia utiliza relajación, visualización y ejercicios de reflexión para explorar creencias, objetivos y motivaciones personales relacionadas con la prosperidad.",
+ sections:[
+ ["¿En qué consiste?", "Se trabaja con ejercicios guiados de relajación e imaginación, acompañados de una conversación sobre los objetivos que deseas desarrollar."],
+ ["¿Qué puedes explorar?", "Creencias personales, confianza, claridad de objetivos, motivación y hábitos que quieres revisar."],
+ ["Expectativas realistas", "Esta práctica no atrae dinero de forma sobrenatural ni garantiza prosperidad económica. Puede plantearse como una actividad de reflexión y desarrollo personal."]
+ ]
+},
+{
+ id:"hipnosis-miedos",icon:"☾",name:"Hipnosis para miedos y fobias",short:"Una experiencia complementaria de relajación y exploración de respuestas ante situaciones difíciles.",
+ subtitle:"Un acompañamiento respetuoso para explorar tus miedos.",
+ intro:"La hipnosis puede incluir ejercicios de relajación y atención guiada que algunas personas utilizan para explorar sus respuestas emocionales ante determinadas situaciones.",
+ sections:[
+ ["¿Cómo se desarrolla?", "Primero se conversa sobre tus necesidades y límites. La práctica se adapta a tu comodidad y no se fuerza ninguna experiencia."],
+ ["Un proceso individual", "Cada miedo tiene un contexto diferente. Es importante establecer expectativas realistas y avanzar respetando tu ritmo."],
+ ["Apoyo profesional", "Las fobias y los problemas de ansiedad pueden requerir tratamiento psicológico. Esta sesión no sustituye la evaluación ni la terapia de un profesional cualificado."]
+ ]
+},
+{
+ id:"hipnosis-peso",icon:"❀",name:"Hipnosis para hábitos y peso",short:"Trabajo complementario sobre hábitos, motivación y relación personal con las rutinas.",
+ subtitle:"Pequeños cambios conscientes en tus hábitos.",
+ intro:"Esta sesión se orienta a explorar la motivación, las rutinas y la relación con determinados hábitos relacionados con la alimentación y el autocuidado.",
+ sections:[
+ ["¿Qué se puede trabajar?", "Objetivos personales, motivación, rutinas, atención a las decisiones cotidianas y visualización de cambios que deseas incorporar."],
+ ["Sin soluciones milagrosas", "La hipnosis no produce por sí sola una pérdida de peso garantizada ni sustituye una alimentación adecuada o la atención profesional."],
+ ["Un enfoque saludable", "Si necesitas orientación sobre peso, alimentación o salud, es recomendable contar con profesionales sanitarios y dietistas-nutricionistas cualificados."]
+ ]
+},
+{
+ id:"hipnosis-estres",icon:"☁",name:"Hipnosis para estrés y relajación",short:"Ejercicios guiados de relajación, respiración y atención.",
+ subtitle:"Regálate un momento para bajar el ritmo.",
+ intro:"Esta sesión utiliza técnicas de relajación guiada y atención focalizada para facilitar un espacio de pausa y descanso.",
+ sections:[
+ ["¿Cómo es la experiencia?", "Se busca una postura cómoda y se realizan ejercicios guiados de atención y visualización. Puedes comunicar en cualquier momento si necesitas parar."],
+ ["¿Qué puedes encontrar?", "Un momento dedicado a desconectar de las tareas cotidianas, observar tus sensaciones y practicar la relajación."],
+ ["A tener en cuenta", "Si el estrés es intenso, persistente o afecta a tu vida diaria, conviene consultar con un profesional sanitario o de salud mental."]
+ ]
+},
+{
+ id:"hipnosis-ansiedad",icon:"♡",name:"Hipnosis y ansiedad",short:"Relajación y atención guiada como complemento al cuidado del bienestar emocional.",
+ subtitle:"Un espacio tranquilo para escucharte y cuidarte.",
+ intro:"La hipnosis puede incorporar ejercicios de relajación y atención guiada. Algunas personas los utilizan como complemento para aprender a dedicar tiempo a la calma y observar sus sensaciones.",
+ sections:[
+ ["¿En qué consiste?", "Se realiza una conversación inicial para conocer tus expectativas y explicar la sesión. Después, si estás de acuerdo, se llevan a cabo ejercicios guiados adaptados a tu comodidad."],
+ ["Respeto a tu proceso", "No se fuerza ninguna experiencia. Puedes abrir los ojos, hablar o detener la práctica cuando quieras."],
+ ["Atención profesional", "La ansiedad puede necesitar valoración y tratamiento psicológico o médico. Esta sesión no diagnostica ni cura trastornos de ansiedad y no sustituye la atención profesional."]
+ ]
+},
+{
+ id:"formacion",icon:"📖",name:"Mi formación en Reiki",short:"Conoce mi compromiso con el aprendizaje y la formación continua.",
+ subtitle:"Aprender, practicar y seguir creciendo.",
+ intro:"Mi camino en el Reiki está unido al aprendizaje continuo y al deseo de ofrecer un acompañamiento respetuoso y responsable.",
+ sections:[
+ ["Escuela Oficial de Reiki de España", "Actualmente estoy matriculada en la Escuela Oficial de Reiki de España y continúo mi formación. Esta etapa forma parte de mi compromiso personal con el aprendizaje."],
+ ["Formación continua", "Considero importante seguir profundizando en los conocimientos, revisar mi práctica y mantener una actitud abierta al aprendizaje."],
+ ["Transparencia", "Mi situación formativa se comunica con claridad. Estar matriculada no significa haber completado una titulación o disponer de una acreditación que todavía no se haya obtenido."]
+ ]
+}
+];
+
+function renderServices(){
+ const grid=document.getElementById("servicesGrid");
+ grid.innerHTML=services.filter(s=>s.id!=="formacion").map(s=>`
+  <article class="service-card">
+   <div class="symbol">${s.icon}</div>
+   <h3>${s.name}</h3>
+   <p>${s.short}</p>
+   <button onclick="openPage('${s.id}')">Descubrir este servicio →</button>
+  </article>
+ `).join("");
+}
+
+function openPage(id){
+ const service=services.find(s=>s.id===id);
+ if(!service)return;
+ document.getElementById("homeView").style.display="none";
+ const page=document.getElementById("pageView");
+ page.classList.add("active");
+ document.getElementById("pageTitle").textContent=service.name;
+ document.getElementById("pageSubtitle").textContent=service.subtitle;
+ let html=`<p>${service.intro}</p>`;
+ service.sections.forEach(section=>{
+  html+=`<h2>${section[0]}</h2><p>${section[1]}</p>`;
+ });
+ html+=`<h2>¿Quieres más información?</h2>
+ <p>Si tienes dudas sobre esta sesión, quieres conocer cómo se realiza o consultar disponibilidad en Palma de Mallorca, puedes escribirme directamente. Estaré encantada de explicarte los detalles.</p>`;
+ document.getElementById("pageBody").innerHTML=html;
+ document.getElementById("pageWhatsapp").href="https://wa.me/34691674481?text="+encodeURIComponent("Hola Mónica, me gustaría recibir información sobre "+service.name+".");
+ history.pushState({page:id},"","#"+id);
+ document.getElementById("navLinks").classList.remove("open");
+ window.scrollTo({top:0,behavior:"instant"});
+}
+
+function showHome(){
+ document.getElementById("pageView").classList.remove("active");
+ document.getElementById("homeView").style.display="block";
+ history.pushState({page:"home"},"","#inicio");
+ document.getElementById("navLinks").classList.remove("open");
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function toggleMenu(){
+ document.getElementById("navLinks").classList.toggle("open");
+}
+
+window.addEventListener("popstate",()=>{
+ const id=location.hash.replace("#","");
+ if(services.some(s=>s.id===id))openPageFromHistory(id);
+ else{
+  document.getElementById("pageView").classList.remove("active");
+  document.getElementById("homeView").style.display="block";
+ }
+});
+
+function openPageFromHistory(id){
+ const service=services.find(s=>s.id===id);
+ if(!service)return;
+ document.getElementById("homeView").style.display="none";
+ document.getElementById("pageView").classList.add("active");
+ document.getElementById("pageTitle").textContent=service.name;
+ document.getElementById("pageSubtitle").textContent=service.subtitle;
+ let html=`<p>${service.intro}</p>`;
+ service.sections.forEach(section=>html+=`<h2>${section[0]}</h2><p>${section[1]}</p>`);
+ html+=`<h2>¿Quieres más información?</h2><p>Escríbeme para resolver tus dudas y consultar disponibilidad.</p>`;
+ document.getElementById("pageBody").innerHTML=html;
+ document.getElementById("pageWhatsapp").href="https://wa.me/34691674481?text="+encodeURIComponent("Hola Mónica, me gustaría recibir información sobre "+service.name+".");
+ window.scrollTo(0,0);
+}
+
+document.getElementById("year").textContent=new Date().getFullYear();
+renderServices();
+
+if(location.hash && services.some(s=>s.id===location.hash.slice(1))){
+ openPageFromHistory(location.hash.slice(1));
+}
+</script>
 
 </body>
 </html>

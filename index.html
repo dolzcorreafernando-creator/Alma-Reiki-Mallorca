@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#f8f6fc">
-<meta name="description" content="Almara by Monica en Palma de Mallorca. Reiki, terapias energéticas e hipnosis en un espacio sereno, moderno y profesional.">
+<meta name="description" content="Almara by Monica en Palma de Mallorca y a distancia. Reiki, terapias energéticas, hipnosis y cursos de Reiki con el respaldo de la Federación Española de Reiki.">
 <link rel="icon" type="image/jpeg" href="logo.png.jpeg">
-<title>Almara by Monica | Bienestar, Reiki e Hipnosis en Palma de Mallorca</title>
+<title>Almara by Monica | Bienestar, Reiki e Hipnosis en Palma de Mallorca y a distancia</title>
 
 <style>
 :root {
@@ -346,12 +346,12 @@ section + section {
   color: var(--text-body);
 }
 
-/* Descripción personal ("Sobre mí") con retrato completo sin recortar */
+/* Descripción personal ("Sobre mí") ajustada al recuadro */
 .about-grid {
   display: grid;
   grid-template-columns: 0.85fr 1.15fr;
   gap: 36px;
-  align-items: start;
+  align-items: stretch;
 }
 
 .portrait-card {
@@ -361,13 +361,16 @@ section + section {
   padding: 16px;
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
 }
 
 .portrait-img {
   width: 100%;
-  height: auto;
-  max-height: 540px;
-  object-fit: contain;
+  flex: 1;
+  min-height: 440px;
+  max-height: 520px;
+  object-fit: cover;
+  object-position: center 12%;
   border-radius: 16px;
   background: var(--surface-tint);
 }
@@ -601,7 +604,7 @@ section + section {
   font-weight: 600;
 }
 
-/* Formación */
+/* Formación y Cursos de Reiki con el respaldo de la Federación Española de Reiki */
 .training-box {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -642,6 +645,32 @@ section + section {
 .training-highlight p {
   font-size: 14px;
   margin: 0 0 18px;
+  color: var(--text-body);
+}
+
+.courses-card {
+  margin-top: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 36px 40px;
+}
+
+.courses-card h3 {
+  font-size: clamp(22px, 2.8vw, 28px);
+  letter-spacing: -0.02em;
+  margin: 0 0 14px;
+  color: var(--violet-deep);
+}
+
+.courses-card p {
+  margin: 0 0 13px;
+  color: var(--text-body);
+  font-size: 15.5px;
+}
+
+.courses-card p:last-child {
+  margin-bottom: 0;
 }
 
 /* FAQ */
@@ -713,7 +742,7 @@ section + section {
 }
 
 .contact-box p {
-  max-width: 560px;
+  max-width: 580px;
   margin: 0 auto 26px;
   color: var(--text-body);
 }
@@ -847,9 +876,13 @@ section + section {
 }
 
 .page-section-block p {
-  margin: 0;
+  margin: 0 0 10px;
   font-size: 15.5px;
   color: var(--text-body);
+}
+
+.page-section-block p:last-child {
+  margin-bottom: 0;
 }
 
 .page-cta-box {
@@ -1000,7 +1033,9 @@ footer a:hover {
     grid-template-columns: 1fr;
   }
   .portrait-img {
-    max-height: 480px;
+    flex: none;
+    height: 420px;
+    max-height: 420px;
   }
   .services-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -1041,11 +1076,13 @@ footer a:hover {
   }
   .about-main-card,
   .training-box,
+  .courses-card,
   .page-article {
     padding: 24px;
   }
   .portrait-img {
-    max-height: 420px;
+    height: 360px;
+    max-height: 360px;
   }
   .whatsapp-float {
     bottom: 14px;
@@ -1063,7 +1100,7 @@ footer a:hover {
       <img class="logo-img" src="logo.png.jpeg" alt="Logo Almara by Monica">
       <span class="logo-text">
         <span class="logo-title">Almara by Monica</span>
-        <span class="logo-sub">Sanación y equilibrio · Palma de Mallorca</span>
+        <span class="logo-sub">Palma de Mallorca y a distancia</span>
       </span>
     </a>
 
@@ -1085,9 +1122,9 @@ footer a:hover {
   <div class="hero" id="inicio">
     <div class="hero-grid">
       <div>
-        <div class="badge"><span class="badge-dot"></span> Bienestar · Equilibrio · Armonía</div>
+        <div class="badge"><span class="badge-dot"></span> Palma de Mallorca · Y a distancia</div>
         <h1>Un espacio sereno para <span>reconectar contigo</span></h1>
-        <p>En <strong>Almara by Monica</strong> te acompaño en un camino de calma, equilibrio y bienestar personal en Palma de Mallorca a través del Reiki y técnicas complementarias.</p>
+        <p>En <strong>Almara by Monica</strong> te acompaño en un camino de calma, equilibrio y bienestar personal, realizando los servicios tanto en <strong>Palma de Mallorca</strong> como <strong>a distancia</strong>, a través del Reiki y técnicas complementarias.</p>
         <div class="hero-actions">
           <a class="btn" href="#servicios">Explorar servicios</a>
           <a class="btn btn-secondary" href="#contacto">Hablar con Mónica</a>
@@ -1100,15 +1137,15 @@ footer a:hover {
         <ul class="hero-pillars">
           <li>
             <span class="pillar-icon" aria-hidden="true">✦</span>
-            <span><strong>Sesiones personalizadas</strong> adaptadas a tu momento y necesidades.</span>
+            <span><strong>Reiki y bienestar corporal</strong> para calma, relajación y alivio o quitar dolores físicos corporales.</span>
           </li>
           <li>
             <span class="pillar-icon" aria-hidden="true">✦</span>
-            <span><strong>12 prácticas complementarias</strong> de Reiki, trabajo energético e hipnosis.</span>
+            <span><strong>Sesiones en Palma de Mallorca y a distancia</strong> adaptadas a lo que necesites.</span>
           </li>
           <li>
             <span class="pillar-icon" aria-hidden="true">✦</span>
-            <span><strong>Atención en Palma de Mallorca</strong> con información clara antes de reservar.</span>
+            <span><strong>Cursos y prácticas complementarias</strong> con información clara antes de reservar.</span>
           </li>
         </ul>
       </aside>
@@ -1131,10 +1168,10 @@ footer a:hover {
             <div class="badge"><span class="badge-dot"></span> Sobre mí</div>
             <h2>Hola, soy Mónica</h2>
             <p>Creo en la importancia de encontrar momentos reales para parar, escucharnos y cuidar nuestro bienestar en medio del ritmo diario.</p>
-            <p>En <strong>Almara by Monica</strong> mi intención es ofrecerte un espacio tranquilo, respetuoso y sin prisas, donde puedas dedicar tiempo a ti y explorar diferentes prácticas de bienestar complementario.</p>
+            <p>En <strong>Almara by Monica</strong> mi intención es ofrecerte un espacio tranquilo, respetuoso y sin prisas, realizando mis servicios tanto en <strong>Palma de Mallorca</strong> como <strong>a distancia</strong>.</p>
             <p>Cada persona vive su propio proceso. Por eso, cada sesión parte siempre de escucharte con atención, resolver tus dudas con claridad y respetar tus límites.</p>
             <div class="hero-actions" style="margin-top:20px">
-              <a class="btn btn-secondary" href="#formacion">Conocer mi formación</a>
+              <a class="btn btn-secondary" href="#formacion">Conocer mi formación y cursos</a>
             </div>
           </div>
 
@@ -1150,9 +1187,9 @@ footer a:hover {
               <p>Prácticas complementarias de bienestar sin sustituir atención médica.</p>
             </div>
             <div class="value-card">
-              <div class="value-card-tag">03 · Ubicación</div>
-              <h3>Palma de Mallorca</h3>
-              <p>Consulta horarios y disponibilidad directamente por WhatsApp.</p>
+              <div class="value-card-tag">03 · Modalidad</div>
+              <h3>Palma y a distancia</h3>
+              <p>Sesiones en Palma de Mallorca y también a distancia según el servicio.</p>
             </div>
           </div>
         </div>
@@ -1165,7 +1202,7 @@ footer a:hover {
       <div class="section-header">
         <div class="badge"><span class="badge-dot"></span> Servicios</div>
         <h2>Cómo puedo acompañarte</h2>
-        <p>Pulsa sobre cualquier servicio para abrir su página dedicada y conocer en detalle en qué consiste cada sesión.</p>
+        <p>Los servicios se realizan en <strong>Palma de Mallorca</strong> y también <strong>a distancia</strong>. Pulsa sobre cualquier servicio para abrir su página dedicada.</p>
       </div>
 
       <div class="filter-bar" role="tablist" aria-label="Filtrar servicios por categoría">
@@ -1180,7 +1217,7 @@ footer a:hover {
 
   <div class="quote-band">
     <p>“Dedicarte tiempo también es una forma de cuidarte.”</p>
-    <span>Almara by Monica</span>
+    <span>Almara by Monica · Palma de Mallorca y a distancia</span>
   </div>
 
   <section id="formacion">
@@ -1198,6 +1235,16 @@ footer a:hover {
           <p>Consulta todos los detalles sobre mi recorrido actual, enfoque de práctica y compromiso ético.</p>
           <a class="btn" href="#servicio-formacion" onclick="openServicePage(event, 'formacion')">Ver página de formación →</a>
         </div>
+      </div>
+
+      <div class="courses-card" id="cursos-reiki">
+        <div class="badge"><span class="badge-dot"></span> Formación oficial</div>
+        <h3>🎓 Cursos de Reiki con el respaldo de la Federación Española de Reiki</h3>
+        <p>Los cursos de Reiki que imparto siguen los contenidos y temarios oficiales de la Federación Española de Reiki, utilizando sus manuales oficiales de formación.</p>
+        <p>Como Maestra Federada, mi formación se desarrolla siguiendo los criterios y estándares de enseñanza establecidos por la Federación, dentro de su código ético y de buenas prácticas.</p>
+        <p>Al finalizar cada nivel, el alumno recibirá la certificación correspondiente, de acuerdo con las condiciones establecidas por la Federación Española de Reiki.</p>
+        <p>Formación basada en el programa oficial de la Federación Española de Reiki.</p>
+        <p>Una formación seria, ética y profesional para aprender Reiki desde una base sólida y con el respaldo de una organización especializada en Reiki.</p>
       </div>
     </div>
   </section>
@@ -1224,8 +1271,8 @@ footer a:hover {
           <p>Por supuesto. Cuéntame qué estás buscando y te orientaré sobre las opciones disponibles en Almara by Monica sin compromiso.</p>
         </details>
         <details class="faq-item">
-          <summary>¿Dónde se realizan las sesiones? <span class="faq-plus">+</span></summary>
-          <p>En Palma de Mallorca. Escríbeme por WhatsApp para consultar disponibilidad y modalidad de cada sesión.</p>
+          <summary>¿Dónde se realizan los servicios? <span class="faq-plus">+</span></summary>
+          <p>Los servicios se realizan en <strong>Palma de Mallorca</strong> y también <strong>a distancia</strong>. Escríbeme para consultar disponibilidad y modalidad de cada servicio.</p>
         </details>
       </div>
     </div>
@@ -1236,7 +1283,7 @@ footer a:hover {
       <div class="contact-box">
         <div class="badge"><span class="badge-dot"></span> Contacto</div>
         <h2>Hablemos</h2>
-        <p>Si deseas ampliar información sobre algún servicio o consultar disponibilidad en Palma de Mallorca, estaré encantada de atenderte.</p>
+        <p>Los servicios se realizan en <strong>Palma de Mallorca</strong> y también <strong>a distancia</strong>. Si deseas ampliar información sobre algún servicio o curso, estaré encantada de atenderte.</p>
         <a class="btn" href="https://wa.me/34691674481?text=Hola%20M%C3%B3nica%2C%20me%20gustar%C3%ADa%20pedir%20informaci%C3%B3n%20en%20Almara%20by%20Monica." target="_blank" rel="noopener">Contactar por WhatsApp</a>
 
         <div class="social-row">
@@ -1274,7 +1321,7 @@ footer a:hover {
       <div class="page-cta-box">
         <div>
           <h3>¿Te gustaría consultar sobre este servicio?</h3>
-          <p>Escríbeme sin compromiso para resolver dudas y ver disponibilidad en Palma de Mallorca.</p>
+          <p>Los servicios se realizan en Palma de Mallorca y también a distancia. Escríbeme sin compromiso.</p>
         </div>
         <div class="page-cta-actions">
           <a class="btn" id="pageWhatsapp" href="https://wa.me/34691674481" target="_blank" rel="noopener">Consultar por WhatsApp</a>
@@ -1296,7 +1343,7 @@ footer a:hover {
 
 <footer>
   <p><strong>Almara by Monica</strong></p>
-  <p>Bienestar, Reiki y acompañamiento personal · Palma de Mallorca</p>
+  <p>Bienestar, Reiki y acompañamiento personal · Palma de Mallorca y a distancia</p>
   <p>
     <a href="https://www.instagram.com/reiki_con_monica/" target="_blank" rel="noopener">Instagram</a> ·
     <a href="https://www.tiktok.com/@reiki_con_monica" target="_blank" rel="noopener">TikTok</a> ·
@@ -1331,13 +1378,13 @@ const services = [
     categoryLabel: "Reiki y Energía",
     icon: icons.spark,
     name: "Reiki",
-    short: "Una práctica de relajación y bienestar para dedicarte un momento de calma.",
-    subtitle: "Un espacio para relajarte, parar y conectar contigo en Almara by Monica.",
-    intro: "El Reiki es una práctica complementaria de origen japonés que se realiza mediante la imposición suave de las manos o manteniéndolas a cierta distancia del cuerpo. Muchas personas lo utilizan como un momento de descanso, relajación y atención personal.",
+    short: "Relajación, bienestar y alivio o ayuda para quitar dolores físicos corporales, en Palma de Mallorca y a distancia.",
+    subtitle: "Un espacio de calma y bienestar —también para quitar dolores físicos corporales— en Palma de Mallorca y a distancia.",
+    intro: "El Reiki es una práctica complementaria de origen japonés que se realiza mediante la imposición suave de las manos o manteniéndolas a cierta distancia del cuerpo. Muchas personas lo utilizan para relajarse, desconectar y también para aliviar o quitar dolores físicos corporales. Los servicios se realizan en Palma de Mallorca y también a distancia.",
     sections: [
-      ["¿En qué consiste una sesión?", "La sesión se desarrolla en un ambiente tranquilo. La persona permanece vestida y cómodamente tumbada o sentada. Se realiza la práctica respetando siempre sus preferencias y límites."],
-      ["¿Qué puedes esperar?", "La experiencia es individual. Algunas personas describen sensaciones de calma o descanso; otras simplemente disfrutan de un momento de desconexión. No existe una experiencia única ni se pueden garantizar efectos determinados."],
-      ["¿Para quién puede ser?", "Para personas que desean reservar un espacio de tranquilidad y bienestar complementario, siempre como complemento y nunca como sustituto de la atención sanitaria."]
+      ["¿En qué consiste una sesión?", "La sesión se desarrolla en un ambiente tranquilo. La persona permanece vestida y cómodamente tumbada o sentada. Se realiza la práctica respetando siempre sus preferencias y límites, tanto en Palma de Mallorca como a distancia."],
+      ["Bienestar y dolores físicos corporales", "Además de ofrecer calma, descanso y relajación, el Reiki se emplea para ayudar a aliviar o quitar dolores físicos corporales. La experiencia es individual y no sustituye la valoración ni el tratamiento médico."],
+      ["Modalidad: Palma de Mallorca y a distancia", "Las sesiones se realizan tanto en Palma de Mallorca como a distancia, adaptándose a lo que necesites en cada momento."]
     ]
   },
   {
@@ -1347,8 +1394,8 @@ const services = [
     icon: icons.paw,
     name: "Reiki para animales",
     short: "Una práctica complementaria realizada con respeto al bienestar y los límites del animal.",
-    subtitle: "Acompañamiento respetuoso para tus compañeros animales.",
-    intro: "El Reiki para animales adapta la práctica a la sensibilidad y comportamiento de cada animal. Se realiza sin forzar el contacto y permitiendo que el animal se acerque, se aleje o interrumpa la experiencia cuando lo necesite.",
+    subtitle: "Acompañamiento respetuoso para tus compañeros animales en Palma de Mallorca y a distancia.",
+    intro: "El Reiki para animales adapta la práctica a la sensibilidad y comportamiento de cada animal. Se realiza sin forzar el contacto y permitiendo que el animal se acerque, se aleje o interrumpa la experiencia cuando lo necesite, en Palma de Mallorca o a distancia.",
     sections: [
       ["¿Cómo se realiza?", "Se busca un entorno tranquilo y seguro. La práctica puede realizarse manteniendo cierta distancia, siempre observando las señales del animal y respetando su espacio."],
       ["Respeto y bienestar animal", "Nunca se obliga al animal a participar. Si muestra incomodidad, miedo o rechazo, se detiene la práctica. Su seguridad y bienestar son prioritarios."],
@@ -1362,8 +1409,8 @@ const services = [
     icon: icons.lotus,
     name: "Equilibrio de chakras",
     short: "Un trabajo energético inspirado en la tradición de los centros energéticos.",
-    subtitle: "Un espacio de atención y conexión personal.",
-    intro: "La tradición de los chakras describe diferentes centros energéticos asociados simbólicamente con aspectos físicos, emocionales y espirituales. Esta sesión utiliza ese marco tradicional como herramienta de reflexión y bienestar personal.",
+    subtitle: "Un espacio de atención y conexión personal en Palma de Mallorca y a distancia.",
+    intro: "La tradición de los chakras describe diferentes centros energéticos asociados simbólicamente con aspectos físicos, emocionales y espirituales. Esta sesión utiliza ese marco tradicional como herramienta de reflexión y bienestar personal, disponible en Palma de Mallorca y a distancia.",
     sections: [
       ["¿Qué son los chakras?", "En determinadas tradiciones de la India, los chakras se describen como centros de energía sutil. Su interpretación pertenece a tradiciones espirituales y no constituye una descripción anatómica o médica."],
       ["¿Cómo es la sesión?", "Se realiza un acompañamiento tranquilo que puede combinar Reiki, atención personal y una exploración simbólica de los diferentes centros energéticos."],
@@ -1376,12 +1423,12 @@ const services = [
     categoryLabel: "Reiki y Energía",
     icon: icons.pendulum,
     name: "Péndulo hebreo",
-    short: "Una técnica energética tradicional basada en el uso simbólico de etiquetas y péndulo.",
-    subtitle: "Una práctica complementaria de enfoque energético.",
-    intro: "El péndulo hebreo es una técnica alternativa que utiliza un péndulo de madera y etiquetas con letras o palabras hebreas. Sus practicantes le atribuyen un uso energético y espiritual.",
+    short: "Técnica energética tradicional con péndulo y limpieza energética de lugares, presencial o a distancia.",
+    subtitle: "Práctica complementaria de enfoque energético y limpieza energética de lugares.",
+    intro: "El péndulo hebreo es una técnica alternativa que utiliza un péndulo de madera y etiquetas con letras o palabras hebreas. Se realiza en Palma de Mallorca y también a distancia.",
     sections: [
       ["¿En qué consiste?", "Durante la sesión se utiliza el péndulo siguiendo el procedimiento propio de esta práctica. Se explica previamente qué se va a realizar y se resuelven las dudas."],
-      ["¿Qué puedes esperar?", "Es una experiencia de carácter complementario y espiritual. Las interpretaciones energéticas no son mediciones científicas ni permiten diagnosticar enfermedades."],
+      ["Limpieza energética de lugares", "Armoniza y renueva la energía de tu hogar, negocio u oficina, creando un espacio limpio, protegido y en equilibrio. Elimina energías estancadas y negativas, disuelve cargas y bloqueos y restaura la armonía y el bienestar del espacio. Puede realizarse de forma presencial o a distancia."],
       ["Un acompañamiento responsable", "La sesión se realiza desde el respeto y sin sustituir tratamientos médicos, psicológicos ni veterinarios."]
     ]
   },
@@ -1392,8 +1439,8 @@ const services = [
     icon: icons.wave,
     name: "Limpieza energética",
     short: "Un ritual complementario para crear un espacio de calma y renovación simbólica.",
-    subtitle: "Renovar el ambiente y dedicarte un momento de bienestar.",
-    intro: "La limpieza energética es una práctica espiritual o simbólica que algunas personas utilizan para representar un nuevo comienzo, renovar la intención personal o crear una sensación de armonía en su entorno.",
+    subtitle: "Renovar el ambiente y dedicarte un momento de bienestar en Palma de Mallorca y a distancia.",
+    intro: "La limpieza energética es una práctica espiritual o simbólica que algunas personas utilizan para representar un nuevo comienzo, renovar la intención personal o crear una sensación de armonía en su entorno, en Palma de Mallorca o a distancia.",
     sections: [
       ["¿En qué consiste?", "La sesión puede incluir elementos propios de la práctica, como intención, respiración, visualización o recursos simbólicos, según lo acordado previamente."],
       ["¿Cuándo puede interesarte?", "Puede ser una opción si deseas realizar un ritual personal de cambio, cerrar una etapa o dedicar un momento consciente a tu bienestar."],
@@ -1407,7 +1454,7 @@ const services = [
     icon: icons.orbit,
     name: "Cirugía astral",
     short: "Una práctica espiritual y energética de carácter simbólico y complementario.",
-    subtitle: "Una experiencia de exploración espiritual y bienestar.",
+    subtitle: "Una experiencia de exploración espiritual y bienestar en Palma de Mallorca y a distancia.",
     intro: "La llamada cirugía astral es una práctica presente en determinados entornos de terapias energéticas. Sus explicaciones se basan en creencias espirituales y no corresponden a una intervención quirúrgica ni médica.",
     sections: [
       ["¿En qué consiste?", "La práctica se desarrolla mediante técnicas simbólicas o energéticas explicadas antes de comenzar. No implica incisiones, operaciones ni procedimientos físicos."],
@@ -1510,13 +1557,13 @@ const services = [
     category: "formacion",
     categoryLabel: "Formación",
     icon: icons.book,
-    name: "Mi formación en Reiki",
-    short: "Conoce mi compromiso con el aprendizaje y la formación continua.",
+    name: "Mi formación y Cursos de Reiki",
+    short: "Formación continua y cursos de Reiki con el respaldo de la Federación Española de Reiki.",
     subtitle: "Aprender, practicar y seguir creciendo en Almara by Monica.",
     intro: "Mi camino en el Reiki está unido al aprendizaje continuo y al deseo de ofrecer un acompañamiento respetuoso y responsable.",
     sections: [
       ["Escuela Oficial de Reiki de España", "Actualmente estoy matriculada en la Escuela Oficial de Reiki de España y continúo mi formación. Esta etapa forma parte de mi compromiso personal con el aprendizaje."],
-      ["Formación continua", "Considero importante seguir profundizando en los conocimientos, revisar mi práctica y mantener una actitud abierta al aprendizaje."],
+      ["Cursos de Reiki con el respaldo de la Federación Española de Reiki", "Los cursos de Reiki que imparto siguen los contenidos y temarios oficiales de la Federación Española de Reiki, utilizando sus manuales oficiales de formación. Como Maestra Federada, mi formación se desarrolla siguiendo los criterios y estándares de enseñanza establecidos por la Federación, dentro de su código ético y de buenas prácticas. Al finalizar cada nivel, el alumno recibirá la certificación correspondiente, de acuerdo con las condiciones establecidas por la Federación Española de Reiki. Formación basada en el programa oficial de la Federación Española de Reiki. Una formación seria, ética y profesional para aprender Reiki desde una base sólida y con el respaldo de una organización especializada en Reiki."],
       ["Transparencia", "Mi situación formativa se comunica con claridad. Estar matriculada no significa haber completado una titulación o disponer de una acreditación que todavía no se haya obtenido."]
     ]
   }
@@ -1620,7 +1667,7 @@ function openPage(id) {
 function showHome() {
   document.getElementById("pageView").classList.remove("active");
   document.getElementById("homeView").style.display = "block";
-  document.title = "Almara by Monica | Bienestar, Reiki e Hipnosis en Palma de Mallorca";
+  document.title = "Almara by Monica | Bienestar, Reiki e Hipnosis en Palma de Mallorca y a distancia";
   history.pushState({ page: "home" }, "", "#inicio");
   closeMenu();
   window.scrollTo({ top: 0, behavior: "smooth" });
@@ -1629,7 +1676,7 @@ function showHome() {
 function goToServicesSection() {
   document.getElementById("pageView").classList.remove("active");
   document.getElementById("homeView").style.display = "block";
-  document.title = "Almara by Monica | Bienestar, Reiki e Hipnosis en Palma de Mallorca";
+  document.title = "Almara by Monica | Bienestar, Reiki e Hipnosis en Palma de Mallorca y a distancia";
   history.pushState({ page: "home" }, "", "#servicios");
   closeMenu();
   const target = document.getElementById("servicios");
@@ -1644,7 +1691,7 @@ function navigateToHome(event) {
     event.preventDefault();
     document.getElementById("pageView").classList.remove("active");
     document.getElementById("homeView").style.display = "block";
-    document.title = "Almara by Monica | Bienestar, Reiki e Hipnosis en Palma de Mallorca";
+    document.title = "Almara by Monica | Bienestar, Reiki e Hipnosis en Palma de Mallorca y a distancia";
     closeMenu();
     if (href && href.startsWith("#")) {
       history.pushState({ page: "home" }, "", href);
@@ -1695,7 +1742,7 @@ window.addEventListener("popstate", () => {
   } else {
     document.getElementById("pageView").classList.remove("active");
     document.getElementById("homeView").style.display = "block";
-    document.title = "Almara by Monica | Bienestar, Reiki e Hipnosis en Palma de Mallorca";
+    document.title = "Almara by Monica | Bienestar, Reiki e Hipnosis en Palma de Mallorca y a distancia";
   }
 });
 

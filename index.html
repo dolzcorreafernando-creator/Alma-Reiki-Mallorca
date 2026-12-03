@@ -3,23 +3,25 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#f7f4fc">
-<meta name="description" content="Almara by Monica en Palma de Mallorca. Reiki, terapias energéticas e hipnosis en un espacio moderno y sutil.">
-<title>Almara by Monica | Palma de Mallorca</title>
+<meta name="theme-color" content="#f8f6fc">
+<meta name="description" content="Almara by Monica en Palma de Mallorca. Reiki, terapias energéticas e hipnosis en un espacio sereno, moderno y profesional.">
+<title>Almara by Monica | Bienestar, Reiki e Hipnosis en Palma de Mallorca</title>
 
 <style>
 :root {
-  --bg-flat: #f7f4fc;
-  --surface-flat: #ffffff;
-  --surface-tint: #efe9fa;
-  --violet-deep: #4c2d73;
-  --violet-primary: #6f48a8;
-  --violet-soft: #9774cc;
-  --violet-lilac: #d8c8f2;
-  --violet-mist: #f3effb;
-  --text-main: #2e243d;
-  --text-muted: #5d526e;
-  --border-subtle: #e4daf5;
+  --bg-canvas: #f8f6fc;
+  --surface: #ffffff;
+  --surface-tint: #f2edfb;
+  --surface-hover: #ece4f9;
+  --violet-ink: #241934;
+  --violet-deep: #432868;
+  --violet-primary: #6a44a3;
+  --violet-soft: #8e6cc4;
+  --violet-pill: #ede5fa;
+  --text-body: #534766;
+  --text-muted: #76698a;
+  --border: #e4dbf4;
+  --border-strong: #cfc0ec;
 }
 
 * {
@@ -32,10 +34,10 @@ html {
 
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
-  background: var(--bg-flat);
-  color: var(--text-main);
-  line-height: 1.7;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg-canvas);
+  color: var(--violet-ink);
+  line-height: 1.65;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -48,19 +50,19 @@ a {
   color: inherit;
 }
 
-/* Cabecera moderna y limpia */
+/* Cabecera limpia y editorial */
 header {
   position: sticky;
   top: 0;
-  z-index: 30;
-  background: var(--bg-flat);
-  border-bottom: 1px solid var(--border-subtle);
+  z-index: 40;
+  background: var(--bg-canvas);
+  border-bottom: 1px solid var(--border);
 }
 
 .nav {
-  max-width: 1160px;
+  max-width: 1180px;
   margin: 0 auto;
-  padding: 15px 24px;
+  padding: 16px 24px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -68,35 +70,57 @@ header {
 }
 
 .logo {
-  font-size: 19px;
-  font-weight: 700;
-  letter-spacing: -0.01em;
-  color: var(--violet-deep);
-  text-decoration: none;
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 11px;
+  text-decoration: none;
+  color: var(--violet-ink);
 }
 
-.logo-dot {
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: var(--violet-primary);
-  display: inline-block;
+.logo-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--surface-tint);
+  border: 1px solid var(--border-strong);
+  color: var(--violet-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.logo-title {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--violet-deep);
+}
+
+.logo-sub {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
 }
 
 .nav-links {
   display: flex;
-  gap: 24px;
   align-items: center;
+  gap: 26px;
 }
 
 .nav-links a {
   text-decoration: none;
   font-size: 14px;
   font-weight: 500;
-  color: var(--text-muted);
+  color: var(--text-body);
   transition: color 0.18s ease;
 }
 
@@ -104,59 +128,91 @@ header {
   color: var(--violet-primary);
 }
 
+.nav-cta {
+  padding: 9px 16px;
+  border-radius: 10px;
+  background: var(--violet-primary);
+  color: #ffffff !important;
+  font-weight: 600 !important;
+  font-size: 13.5px !important;
+  border: 1px solid var(--violet-primary);
+  transition: background-color 0.18s ease;
+}
+
+.nav-cta:hover {
+  background: var(--violet-deep);
+  border-color: var(--violet-deep);
+}
+
 .menu-btn {
   display: none;
-  border: 1px solid var(--border-subtle);
-  background: var(--surface-flat);
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
   color: var(--violet-deep);
   border-radius: 10px;
-  padding: 6px 12px;
-  font-size: 20px;
+  padding: 7px 12px;
+  font-size: 18px;
   line-height: 1;
   cursor: pointer;
 }
 
-/* Hero de fondo plano */
+/* Hero moderno 100% sin fotos */
 .hero {
-  background: var(--bg-flat);
-  border-bottom: 1px solid var(--border-subtle);
-  padding: 76px 24px 72px;
+  background: var(--bg-canvas);
+  border-bottom: 1px solid var(--border);
+  padding: 84px 24px 80px;
 }
 
-.hero-content {
-  max-width: 1160px;
+.hero-grid {
+  max-width: 1180px;
   margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 44px;
+  align-items: center;
 }
 
-.eyebrow {
-  display: inline-block;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
-  font-size: 11px;
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11.5px;
   font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
   color: var(--violet-primary);
-  background: var(--violet-mist);
-  border: 1px solid var(--border-subtle);
-  padding: 6px 12px;
+  background: var(--violet-pill);
+  border: 1px solid var(--border-strong);
+  padding: 6px 13px;
   border-radius: 999px;
-  margin-bottom: 18px;
+  margin-bottom: 20px;
+}
+
+.badge-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--violet-primary);
 }
 
 .hero h1 {
-  font-size: clamp(38px, 6vw, 64px);
-  line-height: 1.08;
-  letter-spacing: -0.025em;
-  max-width: 780px;
+  font-size: clamp(38px, 5.4vw, 62px);
+  line-height: 1.06;
+  letter-spacing: -0.03em;
   margin: 0 0 20px;
-  color: var(--violet-deep);
+  color: var(--violet-ink);
   font-weight: 700;
 }
 
+.hero h1 span {
+  color: var(--violet-primary);
+}
+
 .hero p {
-  font-size: 18px;
-  max-width: 600px;
-  color: var(--text-muted);
-  margin: 0 0 30px;
+  font-size: 17.5px;
+  color: var(--text-body);
+  max-width: 580px;
+  margin: 0 0 32px;
 }
 
 .hero-actions {
@@ -165,7 +221,65 @@ header {
   gap: 12px;
 }
 
-/* Botones sutiles */
+/* Tarjeta resumen lateral en el hero (reemplaza fotos con diseño limpio) */
+.hero-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 28px;
+}
+
+.hero-panel-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--violet-primary);
+  margin-bottom: 14px;
+}
+
+.hero-panel h2 {
+  font-size: 21px;
+  letter-spacing: -0.015em;
+  color: var(--violet-ink);
+  margin: 0 0 14px;
+  line-height: 1.3;
+}
+
+.hero-pillars {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.hero-pillars li {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border);
+  font-size: 14px;
+  color: var(--text-body);
+}
+
+.pillar-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  background: var(--violet-pill);
+  color: var(--violet-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* Botones */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -177,7 +291,7 @@ header {
   border: 1px solid var(--violet-primary);
   background: var(--violet-primary);
   color: #ffffff;
-  font-size: 14px;
+  font-size: 14.5px;
   font-weight: 600;
   cursor: pointer;
   transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
@@ -189,87 +303,150 @@ header {
 }
 
 .btn-secondary {
-  background: var(--surface-flat);
-  border-color: var(--border-subtle);
+  background: var(--surface);
+  border-color: var(--border-strong);
   color: var(--violet-deep);
 }
 
 .btn-secondary:hover {
-  background: var(--violet-mist);
-  border-color: var(--violet-lilac);
+  background: var(--surface-tint);
+  border-color: var(--violet-soft);
 }
 
-/* Secciones sobre fondo plano */
+/* Secciones generales */
 section {
-  padding: 80px 24px;
-  background: var(--bg-flat);
+  padding: 84px 24px;
+  background: var(--bg-canvas);
 }
 
 section + section {
-  border-top: 1px solid var(--border-subtle);
+  border-top: 1px solid var(--border);
 }
 
 .container {
-  max-width: 1160px;
+  max-width: 1180px;
   margin: 0 auto;
 }
 
-.section-title {
-  max-width: 660px;
-  margin: 0 auto 44px;
+.section-header {
+  max-width: 680px;
+  margin: 0 auto 48px;
   text-align: center;
 }
 
-.section-title h2 {
-  font-size: clamp(28px, 4vw, 40px);
-  letter-spacing: -0.02em;
-  line-height: 1.15;
-  color: var(--violet-deep);
-  margin: 6px 0 12px;
+.section-header h2 {
+  font-size: clamp(28px, 3.8vw, 40px);
+  line-height: 1.14;
+  letter-spacing: -0.025em;
+  color: var(--violet-ink);
+  margin: 0 0 12px;
   font-weight: 700;
 }
 
-.section-title p {
+.section-header p {
   margin: 0;
-  color: var(--text-muted);
+  font-size: 16px;
+  color: var(--text-body);
+}
+
+/* Sobre mí editorial sin foto */
+.about-layout {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 36px;
+  align-items: stretch;
+}
+
+.about-main-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 38px;
+}
+
+.about-main-card h2 {
+  font-size: clamp(26px, 3.4vw, 36px);
+  letter-spacing: -0.02em;
+  line-height: 1.18;
+  margin: 0 0 16px;
+  color: var(--violet-ink);
+}
+
+.about-main-card p {
+  color: var(--text-body);
+  margin: 0 0 15px;
   font-size: 16px;
 }
 
-/* Sobre mí */
-.about-grid {
+.about-side-stack {
   display: grid;
-  grid-template-columns: 0.95fr 1.05fr;
-  gap: 48px;
-  align-items: center;
+  gap: 16px;
 }
 
-.about-img {
-  width: 100%;
-  height: 410px;
-  object-fit: cover;
-  border-radius: 24px;
-  border: 1px solid var(--border-subtle);
-  background: var(--surface-flat);
+.value-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
-.about-copy h2 {
-  font-size: clamp(28px, 3.6vw, 38px);
-  letter-spacing: -0.02em;
+.value-card-tag {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--violet-primary);
+  margin-bottom: 6px;
+}
+
+.value-card h3 {
+  font-size: 17px;
+  margin: 0 0 6px;
+  color: var(--violet-ink);
+}
+
+.value-card p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text-body);
+}
+
+/* Filtros sutiles para servicios */
+.filter-bar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 30px;
+}
+
+.filter-btn {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text-body);
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.filter-btn:hover {
+  border-color: var(--violet-soft);
   color: var(--violet-deep);
-  line-height: 1.18;
-  margin: 6px 0 16px;
 }
 
-.about-copy p {
-  color: var(--text-muted);
-  margin: 0 0 14px;
+.filter-btn.active {
+  background: var(--violet-primary);
+  border-color: var(--violet-primary);
+  color: #ffffff;
 }
 
-.about-copy .btn {
-  margin-top: 10px;
-}
-
-/* Grid de servicios con tarjetas totalmente clicables */
+/* Grid de servicios clicables */
 .services-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -277,185 +454,265 @@ section + section {
 }
 
 .service-card {
-  position: relative;
-  background: var(--surface-flat);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
   padding: 26px;
-  border-radius: 18px;
-  border: 1px solid var(--border-subtle);
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   cursor: pointer;
-  text-align: left;
   transition: border-color 0.18s ease, background-color 0.18s ease;
 }
 
 .service-card:hover,
-.service-card:focus-within {
+.service-card:focus-visible {
   border-color: var(--violet-soft);
-  background: var(--violet-mist);
+  background: var(--surface-tint);
+  outline: none;
 }
 
-.service-card .symbol {
-  width: 40px;
-  height: 40px;
+.service-card-top {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.service-icon-box {
+  width: 42px;
+  height: 42px;
   border-radius: 12px;
-  background: var(--violet-mist);
-  border: 1px solid var(--border-subtle);
+  background: var(--surface-tint);
+  border: 1px solid var(--border-strong);
   color: var(--violet-primary);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 18px;
+}
+
+.service-card:hover .service-icon-box {
+  background: var(--surface);
+}
+
+.service-category {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--violet-primary);
+  background: var(--violet-pill);
+  padding: 4px 10px;
+  border-radius: 999px;
 }
 
 .service-card h3 {
-  color: var(--violet-deep);
   font-size: 19px;
-  letter-spacing: -0.01em;
-  margin: 16px 0 8px;
+  letter-spacing: -0.015em;
+  color: var(--violet-ink);
+  margin: 0 0 8px;
   font-weight: 700;
 }
 
 .service-card p {
   font-size: 14.5px;
-  color: var(--text-muted);
-  margin: 0 0 20px;
+  color: var(--text-body);
+  margin: 0 0 22px;
   flex: 1;
 }
 
-.service-link {
-  background: none;
-  border: 0;
-  color: var(--violet-primary);
-  padding: 0;
-  font-size: 14px;
+.service-cta {
+  font-size: 13.5px;
   font-weight: 600;
-  cursor: pointer;
+  color: var(--violet-primary);
+  text-decoration: none;
   display: inline-flex;
   align-items: center;
   gap: 6px;
 }
 
-.service-card:hover .service-link {
+.service-card:hover .service-cta {
   color: var(--violet-deep);
 }
 
-/* Frase sutil en lila claro */
-.quote {
+/* Banda de cita */
+.quote-band {
+  background: var(--surface-tint);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 62px 24px;
   text-align: center;
-  background: var(--violet-mist);
-  border-top: 1px solid var(--border-subtle);
-  border-bottom: 1px solid var(--border-subtle);
-  color: var(--violet-deep);
-  padding: 58px 24px;
 }
 
-.quote p {
-  font-size: clamp(21px, 3.2vw, 30px);
+.quote-band p {
   max-width: 780px;
-  margin: 0 auto;
-  font-weight: 500;
-  letter-spacing: -0.015em;
+  margin: 0 auto 10px;
+  font-size: clamp(22px, 3.2vw, 32px);
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  color: var(--violet-deep);
+  font-weight: 600;
+}
+
+.quote-band span {
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  font-weight: 600;
 }
 
 /* Formación */
-.training {
-  background: var(--surface-flat);
-  border-radius: 20px;
-  padding: 36px;
-  border: 1px solid var(--border-subtle);
+.training-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 1.35fr 0.65fr;
+  gap: 32px;
+  align-items: center;
 }
 
-.training h2 {
-  color: var(--violet-deep);
-  font-size: clamp(26px, 3.4vw, 34px);
+.training-box h2 {
+  font-size: clamp(26px, 3.4vw, 35px);
   letter-spacing: -0.02em;
-  margin: 6px 0 14px;
+  margin: 0 0 14px;
+  color: var(--violet-ink);
 }
 
-.training p {
-  color: var(--text-muted);
+.training-box p {
+  color: var(--text-body);
   margin: 0 0 14px;
 }
 
+.training-highlight {
+  background: var(--bg-canvas);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 24px;
+}
+
+.training-highlight strong {
+  display: block;
+  font-size: 16px;
+  color: var(--violet-deep);
+  margin-bottom: 6px;
+}
+
+.training-highlight p {
+  font-size: 14px;
+  margin: 0 0 18px;
+}
+
 /* FAQ */
-.faq-list {
-  max-width: 820px;
+.faq-grid {
+  max-width: 860px;
   margin: 0 auto;
+  display: grid;
+  gap: 12px;
 }
 
 .faq-item {
-  background: var(--surface-flat);
-  border: 1px solid var(--border-subtle);
-  border-radius: 14px;
-  padding: 16px 20px;
-  margin-bottom: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 18px 22px;
+}
+
+.faq-item[open] {
+  border-color: var(--violet-soft);
 }
 
 .faq-item summary {
   cursor: pointer;
   font-weight: 600;
-  color: var(--violet-deep);
+  font-size: 15.5px;
+  color: var(--violet-ink);
   list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-plus {
+  color: var(--violet-primary);
+  font-size: 18px;
+  font-weight: 700;
+  transition: transform 0.18s ease;
+}
+
+.faq-item[open] .faq-plus {
+  transform: rotate(45deg);
 }
 
 .faq-item p {
-  margin: 10px 0 0;
-  color: var(--text-muted);
-  font-size: 15px;
+  margin: 12px 0 0;
+  font-size: 14.5px;
+  color: var(--text-body);
 }
 
 /* Contacto */
-.contact {
+.contact-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 48px 32px;
   text-align: center;
-  background: var(--bg-flat);
 }
 
-.contact h2 {
-  font-size: clamp(30px, 4vw, 42px);
-  letter-spacing: -0.02em;
-  color: var(--violet-deep);
-  margin: 6px 0 12px;
+.contact-box h2 {
+  font-size: clamp(28px, 4vw, 40px);
+  letter-spacing: -0.025em;
+  margin: 0 0 12px;
+  color: var(--violet-ink);
 }
 
-.contact p {
-  color: var(--text-muted);
+.contact-box p {
   max-width: 560px;
-  margin: 0 auto 24px;
+  margin: 0 auto 26px;
+  color: var(--text-body);
 }
 
-.social-links {
+.social-row {
   display: flex;
   justify-content: center;
-  gap: 22px;
   flex-wrap: wrap;
+  gap: 12px;
   margin-top: 24px;
 }
 
-.social-links a {
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 500;
-  color: var(--violet-primary);
-}
-
-.social-links a:hover {
+.social-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border);
+  font-size: 13.5px;
+  font-weight: 600;
   color: var(--violet-deep);
-  text-decoration: underline;
+  text-decoration: none;
+  transition: border-color 0.18s ease, background-color 0.18s ease;
 }
 
-.contact-location {
-  margin-top: 16px;
-  font-size: 14px;
-  color: var(--text-muted);
+.social-pill:hover {
+  background: var(--surface-tint);
+  border-color: var(--violet-soft);
 }
 
-/* Página dedicada por servicio */
+/* Vista de página dedicada por servicio */
 .page-view {
   display: none;
-  min-height: 75vh;
-  background: var(--bg-flat);
+  min-height: 78vh;
+  background: var(--bg-canvas);
 }
 
 .page-view.active {
@@ -463,208 +720,268 @@ section + section {
 }
 
 .page-hero {
-  background: var(--violet-mist);
-  border-bottom: 1px solid var(--border-subtle);
-  text-align: center;
+  background: var(--surface-tint);
+  border-bottom: 1px solid var(--border);
   padding: 64px 24px;
 }
 
+.page-hero-inner {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+}
+
+.breadcrumb button {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--violet-primary);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.breadcrumb button:hover {
+  text-decoration: underline;
+}
+
 .page-hero h1 {
-  font-size: clamp(32px, 5vw, 50px);
-  letter-spacing: -0.02em;
-  color: var(--violet-deep);
-  line-height: 1.15;
-  margin: 8px 0 12px;
+  font-size: clamp(32px, 5vw, 48px);
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  color: var(--violet-ink);
+  margin: 8px 0 14px;
 }
 
 .page-hero p {
-  max-width: 620px;
-  margin: 0 auto;
-  color: var(--text-muted);
   font-size: 17px;
+  color: var(--text-body);
+  max-width: 650px;
+  margin: 0;
 }
 
-.page-content {
-  max-width: 820px;
+.page-body-wrap {
+  max-width: 860px;
   margin: 0 auto;
-  padding: 44px 24px 76px;
+  padding: 44px 24px 80px;
 }
 
-.page-card {
-  background: var(--surface-flat);
-  border: 1px solid var(--border-subtle);
-  border-radius: 20px;
-  padding: 34px;
+.page-article {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 38px;
 }
 
-.back-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  margin-bottom: 22px;
-  color: var(--violet-primary);
-  border: 0;
-  background: none;
-  cursor: pointer;
-  font-weight: 600;
-  font-size: 14px;
-  padding: 0;
+.page-intro {
+  font-size: 17px;
+  color: var(--violet-ink);
+  margin: 0 0 26px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border);
 }
 
-.back-btn:hover {
-  color: var(--violet-deep);
+.page-sections {
+  display: grid;
+  gap: 22px;
 }
 
-.page-content h2 {
-  color: var(--violet-deep);
-  font-size: 22px;
+.page-section-block {
+  background: var(--bg-canvas);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 22px 24px;
+}
+
+.page-section-block h2 {
+  font-size: 19px;
   letter-spacing: -0.015em;
-  margin: 28px 0 8px;
+  color: var(--violet-deep);
+  margin: 0 0 8px;
 }
 
-.page-content p,
-.page-content li {
-  font-size: 16px;
-  color: var(--text-muted);
-  margin: 0 0 12px;
+.page-section-block p {
+  margin: 0;
+  font-size: 15.5px;
+  color: var(--text-body);
 }
 
-.page-actions {
-  margin-top: 30px;
+.page-cta-box {
+  margin-top: 28px;
+  background: var(--surface-tint);
+  border: 1px solid var(--border-strong);
+  border-radius: 18px;
+  padding: 26px;
   display: flex;
-  gap: 12px;
   flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+}
+
+.page-cta-box h3 {
+  margin: 0 0 4px;
+  font-size: 18px;
+  color: var(--violet-ink);
+}
+
+.page-cta-box p {
+  margin: 0;
+  font-size: 14.5px;
+  color: var(--text-body);
+}
+
+.page-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
 .other-services {
-  margin-top: 36px;
-  padding-top: 24px;
-  border-top: 1px solid var(--border-subtle);
+  margin-top: 34px;
+  padding-top: 26px;
+  border-top: 1px solid var(--border);
 }
 
-.other-services-title {
-  font-size: 13px;
+.other-services-label {
+  font-size: 12px;
   font-weight: 700;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
   color: var(--violet-deep);
   margin-bottom: 12px;
 }
 
-.other-services-list {
+.chips-wrap {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
 }
 
-.chip-link {
-  background: var(--violet-mist);
-  border: 1px solid var(--border-subtle);
+.chip-btn {
+  background: var(--bg-canvas);
+  border: 1px solid var(--border);
   color: var(--violet-deep);
   border-radius: 999px;
   padding: 7px 14px;
   font-size: 13px;
-  font-weight: 500;
-  text-decoration: none;
+  font-weight: 600;
   cursor: pointer;
-  transition: background-color 0.18s ease, border-color 0.18s ease;
+  transition: all 0.18s ease;
 }
 
-.chip-link:hover,
-.chip-link.active-chip {
+.chip-btn:hover {
+  background: var(--surface-tint);
+  border-color: var(--violet-soft);
+}
+
+.chip-btn.current {
   background: var(--violet-primary);
   border-color: var(--violet-primary);
   color: #ffffff;
 }
 
 .notice {
-  background: var(--violet-mist);
-  padding: 16px 20px;
-  border-radius: 12px;
-  border: 1px solid var(--border-subtle);
-  border-left: 3px solid var(--violet-soft);
   margin-top: 28px;
+  padding: 16px 20px;
+  border-radius: 14px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--violet-soft);
   font-size: 13.5px;
   color: var(--text-muted);
 }
 
-/* Footer plano */
+/* Footer */
 footer {
-  background: var(--surface-flat);
-  border-top: 1px solid var(--border-subtle);
-  color: var(--text-muted);
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  padding: 40px 24px;
   text-align: center;
-  padding: 36px 20px;
+  color: var(--text-muted);
   font-size: 14px;
+}
+
+footer strong {
+  color: var(--violet-ink);
+  font-size: 16px;
 }
 
 footer p {
   margin: 0 0 8px;
 }
 
-footer strong {
-  color: var(--violet-deep);
-}
-
 footer a {
   color: var(--violet-primary);
   text-decoration: none;
-  font-weight: 500;
+  font-weight: 600;
 }
 
 footer a:hover {
   text-decoration: underline;
 }
 
-.whatsapp {
+.whatsapp-float {
   position: fixed;
   bottom: 22px;
   right: 22px;
-  z-index: 30;
+  z-index: 40;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   background: var(--violet-primary);
   color: #ffffff;
   border: 1px solid var(--violet-deep);
   border-radius: 999px;
   padding: 12px 18px;
-  text-decoration: none;
   font-size: 14px;
   font-weight: 600;
+  text-decoration: none;
   transition: background-color 0.18s ease;
 }
 
-.whatsapp:hover {
+.whatsapp-float:hover {
   background: var(--violet-deep);
 }
 
-@media (max-width: 860px) {
+@media (max-width: 920px) {
+  .hero-grid,
+  .about-layout,
+  .training-box {
+    grid-template-columns: 1fr;
+  }
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 780px) {
   .nav-links {
     display: none;
     position: absolute;
-    top: 64px;
+    top: 67px;
     left: 0;
     right: 0;
-    background: var(--bg-flat);
+    background: var(--bg-canvas);
+    border-bottom: 1px solid var(--border);
     padding: 20px 24px;
     flex-direction: column;
     align-items: flex-start;
     gap: 14px;
-    border-bottom: 1px solid var(--border-subtle);
   }
   .nav-links.open {
     display: flex;
   }
   .menu-btn {
     display: inline-flex;
-  }
-  .about-grid {
-    grid-template-columns: 1fr;
-    gap: 28px;
-  }
-  .about-img {
-    height: 290px;
-  }
-  .services-grid {
-    grid-template-columns: repeat(2, 1fr);
   }
   section {
     padding: 64px 20px;
@@ -678,11 +995,12 @@ footer a:hover {
   .hero {
     padding: 56px 20px;
   }
-  .training,
-  .page-card {
+  .about-main-card,
+  .training-box,
+  .page-article {
     padding: 24px;
   }
-  .whatsapp {
+  .whatsapp-float {
     bottom: 14px;
     right: 14px;
   }
@@ -695,16 +1013,27 @@ footer a:hover {
 <header>
   <nav class="nav" aria-label="Navegación principal">
     <a class="logo" href="#inicio" onclick="navigateToHome(event)">
-      <span class="logo-dot" aria-hidden="true"></span>
-      <span>Almara by Monica</span>
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3c2.5 4 5 6.5 5 10a5 5 0 0 1-10 0c0-3.5 2.5-6 5-10Z"/>
+          <path d="M12 13v8"/>
+        </svg>
+      </span>
+      <span class="logo-text">
+        <span class="logo-title">Almara by Monica</span>
+        <span class="logo-sub">Palma de Mallorca</span>
+      </span>
     </a>
-    <button class="menu-btn" onclick="toggleMenu()" aria-label="Abrir menú" aria-expanded="false" id="menuBtn">☰</button>
+
+    <button class="menu-btn" id="menuBtn" onclick="toggleMenu()" aria-label="Abrir menú" aria-expanded="false">☰</button>
+
     <div class="nav-links" id="navLinks">
       <a href="#inicio" onclick="navigateToHome(event)">Inicio</a>
       <a href="#sobre-mi" onclick="navigateToHome(event)">Sobre mí</a>
       <a href="#servicios" onclick="navigateToHome(event)">Servicios</a>
       <a href="#formacion" onclick="navigateToHome(event)">Formación</a>
       <a href="#contacto" onclick="navigateToHome(event)">Contacto</a>
+      <a class="nav-cta" href="https://wa.me/34691674481" target="_blank" rel="noopener">Reservar cita</a>
     </div>
   </nav>
 </header>
@@ -712,134 +1041,210 @@ footer a:hover {
 <main id="homeView">
 
   <div class="hero" id="inicio">
-    <div class="hero-content">
-      <div class="eyebrow">Almara by Monica · Palma de Mallorca</div>
-      <h1>Un espacio para reconectar contigo</h1>
-      <p>En Almara by Monica te acompaño en un camino de calma, bienestar y conexión personal a través del Reiki y diferentes técnicas complementarias.</p>
-      <div class="hero-actions">
-        <a class="btn" href="#servicios">Descubre mis servicios</a>
-        <a class="btn btn-secondary" href="#contacto">Contactar</a>
+    <div class="hero-grid">
+      <div>
+        <div class="badge"><span class="badge-dot"></span> Bienestar · Equilibrio · Armonía</div>
+        <h1>Un espacio sereno para <span>reconectar contigo</span></h1>
+        <p>En <strong>Almara by Monica</strong> te acompaño en un camino de calma, equilibrio y bienestar personal en Palma de Mallorca a través del Reiki y técnicas complementarias.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#servicios">Explorar servicios</a>
+          <a class="btn btn-secondary" href="#contacto">Hablar con Mónica</a>
+        </div>
       </div>
+
+      <aside class="hero-panel" aria-label="Enfoque de Almara by Monica">
+        <div class="hero-panel-label">Almara by Monica</div>
+        <h2>Acompañamiento cercano, transparente y a tu ritmo</h2>
+        <ul class="hero-pillars">
+          <li>
+            <span class="pillar-icon" aria-hidden="true">✦</span>
+            <span><strong>Sesiones personalizadas</strong> adaptadas a tu momento y necesidades.</span>
+          </li>
+          <li>
+            <span class="pillar-icon" aria-hidden="true">✦</span>
+            <span><strong>12 prácticas complementarias</strong> de Reiki, trabajo energético e hipnosis.</span>
+          </li>
+          <li>
+            <span class="pillar-icon" aria-hidden="true">✦</span>
+            <span><strong>Atención en Palma de Mallorca</strong> con información clara antes de reservar.</span>
+          </li>
+        </ul>
+      </aside>
     </div>
   </div>
 
   <section id="sobre-mi">
-    <div class="container about-grid">
-      <img class="about-img" src="https://images.unsplash.com/photo-1545389336-cf090694435e?auto=format&fit=crop&w=1000&q=85" alt="Espacio de bienestar y relajación en Almara by Monica">
-      <div class="about-copy">
-        <div class="eyebrow">Un poco sobre mí</div>
-        <h2>Hola, soy Mónica · Almara by Monica</h2>
-        <p>Creo en la importancia de encontrar momentos para parar, escucharnos y cuidar nuestro bienestar.</p>
-        <p>Mi intención es ofrecerte un espacio cercano, tranquilo y respetuoso, donde puedas dedicar tiempo a ti y explorar diferentes técnicas de bienestar complementario.</p>
-        <p>Cada persona es única. Por eso, mi acompañamiento parte siempre de escuchar tus necesidades y respetar tu propio proceso.</p>
-        <a class="btn btn-secondary" href="#formacion">Conoce mi formación</a>
+    <div class="container">
+      <div class="about-layout">
+        <div class="about-main-card">
+          <div class="badge"><span class="badge-dot"></span> Sobre mí</div>
+          <h2>Hola, soy Mónica</h2>
+          <p>Creo en la importancia de encontrar momentos reales para parar, escucharnos y cuidar nuestro bienestar en medio del ritmo diario.</p>
+          <p>En <strong>Almara by Monica</strong> mi intención es ofrecerte un espacio tranquilo, respetuoso y sin prisas, donde puedas dedicar tiempo a ti y explorar diferentes prácticas de bienestar complementario.</p>
+          <p>Cada persona vive su propio proceso. Por eso, cada sesión parte siempre de escucharte con atención, resolver tus dudas con claridad y respetar tus límites.</p>
+          <div class="hero-actions" style="margin-top:22px">
+            <a class="btn btn-secondary" href="#formacion">Conocer mi formación</a>
+          </div>
+        </div>
+
+        <div class="about-side-stack">
+          <div class="value-card">
+            <div class="value-card-tag">01 · Cercanía</div>
+            <h3>Escucha activa y calma</h3>
+            <p>Antes de iniciar cualquier práctica comentamos cómo será la sesión para que te sientas cómodo y tranquilo.</p>
+          </div>
+          <div class="value-card">
+            <div class="value-card-tag">02 · Claridad</div>
+            <h3>Enfoque complementario honesto</h3>
+            <p>Todas las sesiones se plantean desde el rigor y la transparencia, como complemento al cuidado personal y nunca como sustituto médico.</p>
+          </div>
+          <div class="value-card">
+            <div class="value-card-tag">03 · Ubicación</div>
+            <h3>Palma de Mallorca</h3>
+            <p>Consulta horarios, modalidades y disponibilidad directamente por WhatsApp sin compromiso.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
   <section id="servicios">
     <div class="container">
-      <div class="section-title">
-        <div class="eyebrow">Cómo puedo acompañarte</div>
-        <h2>Mis servicios</h2>
-        <p>Haz clic en cualquier servicio para abrir su página dedicada con todos los detalles antes de reservar.</p>
+      <div class="section-header">
+        <div class="badge"><span class="badge-dot"></span> Servicios</div>
+        <h2>Cómo puedo acompañarte</h2>
+        <p>Pulsa sobre cualquier servicio para abrir su página dedicada y conocer en detalle en qué consiste cada sesión.</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="Filtrar servicios por categoría">
+        <button class="filter-btn active" type="button" onclick="filterServices('todos', this)">Todos (12)</button>
+        <button class="filter-btn" type="button" onclick="filterServices('energia', this)">Reiki y Energía (6)</button>
+        <button class="filter-btn" type="button" onclick="filterServices('hipnosis', this)">Hipnosis (6)</button>
       </div>
 
       <div class="services-grid" id="servicesGrid"></div>
     </div>
   </section>
 
-  <div class="quote">
+  <div class="quote-band">
     <p>“Dedicarte tiempo también es una forma de cuidarte.”</p>
+    <span>Almara by Monica</span>
   </div>
 
   <section id="formacion">
     <div class="container">
-      <div class="training">
-        <div class="eyebrow">Aprendizaje y crecimiento</div>
-        <h2>Mi formación en Reiki</h2>
-        <p>La formación y el aprendizaje continuo forman parte importante de mi camino. Actualmente estoy matriculada en la <strong>Escuela Oficial de Reiki de España</strong>, donde continúo ampliando mis conocimientos y profundizando en esta práctica.</p>
-        <p>Considero fundamental seguir aprendiendo, trabajar con responsabilidad y ofrecer un acompañamiento honesto, respetando siempre las necesidades y decisiones de cada persona.</p>
-        <a class="btn" href="#formacion-detalle" onclick="openServicePage(event, 'formacion')">Ver página de formación</a>
+      <div class="training-box">
+        <div>
+          <div class="badge"><span class="badge-dot"></span> Aprendizaje continuo</div>
+          <h2>Mi formación en Reiki</h2>
+          <p>La formación y la práctica responsable forman parte esencial de mi camino. Actualmente estoy matriculada en la <strong>Escuela Oficial de Reiki de España</strong>, donde continúo ampliando mis conocimientos y profundizando en esta disciplina.</p>
+          <p>Creo en el aprendizaje constante y en comunicar siempre con transparencia cada etapa formativa.</p>
+        </div>
+
+        <div class="training-highlight">
+          <strong>Escuela Oficial de Reiki de España</strong>
+          <p>Consulta todos los detalles sobre mi recorrido actual, enfoque de práctica y compromiso ético.</p>
+          <a class="btn" href="#servicio-formacion" onclick="openServicePage(event, 'formacion')">Ver página de formación →</a>
+        </div>
       </div>
     </div>
   </section>
 
   <section>
     <div class="container">
-      <div class="section-title">
-        <div class="eyebrow">Preguntas frecuentes</div>
-        <h2>¿Tienes dudas?</h2>
+      <div class="section-header">
+        <div class="badge"><span class="badge-dot"></span> Preguntas frecuentes</div>
+        <h2>Resolvemos tus dudas</h2>
+        <p>Información rápida antes de dar el primer paso.</p>
       </div>
-      <div class="faq-list">
+
+      <div class="faq-grid">
         <details class="faq-item">
-          <summary>¿Necesito experiencia previa para recibir Reiki?</summary>
-          <p>No. No necesitas conocimientos ni experiencia previa. Antes de comenzar se explica cómo será la sesión.</p>
+          <summary>¿Necesito experiencia previa para recibir Reiki? <span class="faq-plus">+</span></summary>
+          <p>No. No necesitas conocimientos ni experiencia previa. Antes de comenzar te explico paso a paso cómo se desarrollará la sesión.</p>
         </details>
         <details class="faq-item">
-          <summary>¿Cuánto dura una sesión?</summary>
-          <p>La duración depende del servicio y de las necesidades de cada persona. Puedes consultarme antes de reservar.</p>
+          <summary>¿Cuánto dura una sesión? <span class="faq-plus">+</span></summary>
+          <p>La duración varía según el servicio y tus necesidades personales. Puedes consultarme antes de reservar para organizar tu cita con calma.</p>
         </details>
         <details class="faq-item">
-          <summary>¿Puedo consultar qué servicio me conviene?</summary>
-          <p>Por supuesto. Puedes contarme qué estás buscando y te explicaré las opciones disponibles sin compromiso.</p>
+          <summary>¿Puedo consultar qué servicio encaja mejor conmigo? <span class="faq-plus">+</span></summary>
+          <p>Por supuesto. Cuéntame qué estás buscando y te orientaré sobre las opciones disponibles en Almara by Monica sin compromiso.</p>
         </details>
         <details class="faq-item">
-          <summary>¿Dónde se realizan las sesiones?</summary>
-          <p>Estoy en Palma de Mallorca. Escríbeme para consultar disponibilidad y modalidad de cada servicio.</p>
+          <summary>¿Dónde se realizan las sesiones? <span class="faq-plus">+</span></summary>
+          <p>En Palma de Mallorca. Escríbeme por WhatsApp para consultar disponibilidad y modalidad de cada sesión.</p>
         </details>
       </div>
     </div>
   </section>
 
-  <section class="contact" id="contacto">
+  <section id="contacto">
     <div class="container">
-      <div class="eyebrow">Estoy aquí para escucharte</div>
-      <h2>Hablemos</h2>
-      <p>Si quieres más información o deseas consultar disponibilidad, estaré encantada de atenderte.</p>
-      <a class="btn" href="https://wa.me/34691674481" target="_blank" rel="noopener">Contactar por WhatsApp</a>
-      <div class="social-links">
-        <a href="https://www.instagram.com/reiki_con_monica/" target="_blank" rel="noopener">Instagram @reiki_con_monica</a>
-        <a href="https://www.tiktok.com/@reiki_con_monica" target="_blank" rel="noopener">TikTok @reiki_con_monica</a>
+      <div class="contact-box">
+        <div class="badge"><span class="badge-dot"></span> Contacto</div>
+        <h2>Hablemos</h2>
+        <p>Si deseas ampliar información sobre algún servicio o consultar disponibilidad en Palma de Mallorca, estaré encantada de atenderte.</p>
+        <a class="btn" href="https://wa.me/34691674481?text=Hola%20M%C3%B3nica%2C%20me%20gustar%C3%ADa%20pedir%20informaci%C3%B3n%20en%20Almara%20by%20Monica." target="_blank" rel="noopener">Contactar por WhatsApp</a>
+
+        <div class="social-row">
+          <a class="social-pill" href="https://www.instagram.com/reiki_con_monica/" target="_blank" rel="noopener">Instagram · @reiki_con_monica</a>
+          <a class="social-pill" href="https://www.tiktok.com/@reiki_con_monica" target="_blank" rel="noopener">TikTok · @reiki_con_monica</a>
+        </div>
       </div>
-      <p class="contact-location">Almara by Monica · Palma de Mallorca</p>
     </div>
   </section>
 
 </main>
 
-<!-- Página dedicada individual para cada servicio -->
+<!-- Página dedicada por cada servicio -->
 <main id="pageView" class="page-view" aria-live="polite">
   <div class="page-hero">
-    <div class="eyebrow">Almara by Monica · Servicio dedicado</div>
-    <h1 id="pageTitle"></h1>
-    <p id="pageSubtitle"></p>
+    <div class="page-hero-inner">
+      <nav class="breadcrumb" aria-label="Ruta de navegación">
+        <button type="button" onclick="showHome()">Almara by Monica</button>
+        <span>/</span>
+        <button type="button" onclick="goToServicesSection()">Servicios</button>
+        <span>/</span>
+        <span id="breadcrumbCurrent"></span>
+      </nav>
+      <div class="badge" id="pageCategoryBadge"></div>
+      <h1 id="pageTitle"></h1>
+      <p id="pageSubtitle"></p>
+    </div>
   </div>
-  <article class="page-content">
-    <div class="page-card">
-      <button class="back-btn" type="button" onclick="showHome()">← Volver a todos los servicios</button>
-      <div id="pageBody"></div>
 
-      <div class="page-actions">
-        <a class="btn" id="pageWhatsapp" href="https://wa.me/34691674481" target="_blank" rel="noopener">Consultar por WhatsApp</a>
-        <button class="btn btn-secondary" type="button" onclick="showHome()">Volver al inicio</button>
+  <div class="page-body-wrap">
+    <article class="page-article">
+      <p class="page-intro" id="pageIntro"></p>
+      <div class="page-sections" id="pageSections"></div>
+
+      <div class="page-cta-box">
+        <div>
+          <h3>¿Te gustaría consultar sobre este servicio?</h3>
+          <p>Escríbeme sin compromiso para resolver dudas y ver disponibilidad en Palma de Mallorca.</p>
+        </div>
+        <div class="page-cta-actions">
+          <a class="btn" id="pageWhatsapp" href="https://wa.me/34691674481" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+          <button class="btn btn-secondary" type="button" onclick="showHome()">Volver al inicio</button>
+        </div>
       </div>
 
       <div class="other-services">
-        <div class="other-services-title">Explorar otros servicios</div>
-        <div class="other-services-list" id="otherServicesList"></div>
+        <div class="other-services-label">Otras páginas dedicadas de Almara by Monica</div>
+        <div class="chips-wrap" id="otherServicesList"></div>
       </div>
 
       <div class="notice">
         Las técnicas descritas se ofrecen como prácticas complementarias de bienestar. No sustituyen el diagnóstico, tratamiento ni seguimiento de profesionales sanitarios o de salud mental. No se garantizan resultados concretos.
       </div>
-    </div>
-  </article>
+    </article>
+  </div>
 </main>
 
 <footer>
   <p><strong>Almara by Monica</strong></p>
-  <p>Bienestar y acompañamiento personal · Palma de Mallorca</p>
+  <p>Bienestar, Reiki y acompañamiento personal · Palma de Mallorca</p>
   <p>
     <a href="https://www.instagram.com/reiki_con_monica/" target="_blank" rel="noopener">Instagram</a> ·
     <a href="https://www.tiktok.com/@reiki_con_monica" target="_blank" rel="noopener">TikTok</a> ·
@@ -848,13 +1253,31 @@ footer a:hover {
   <small>© <span id="year"></span> Almara by Monica. Todos los derechos reservados.</small>
 </footer>
 
-<a class="whatsapp" href="https://wa.me/34691674481" target="_blank" rel="noopener">WhatsApp</a>
+<a class="whatsapp-float" href="https://wa.me/34691674481?text=Hola%20M%C3%B3nica%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20en%20Almara%20by%20Monica." target="_blank" rel="noopener">WhatsApp</a>
 
 <script>
+const icons = {
+  spark: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>`,
+  paw: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="4" cy="8" r="2"/><circle cx="7" cy="14" r="2"/><path d="M9 18c.5-2 2-3 3.5-3s3 1 3.5 3c.4 1.5-.8 3-2.3 3h-2.4c-1.5 0-2.7-1.5-2.3-3Z"/></svg>`,
+  lotus: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18"/><circle cx="12" cy="8" r="1.5"/><circle cx="12" cy="16" r="1.5"/></svg>`,
+  pendulum: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v6"/><polygon points="12 8 17 14 12 21 7 14 12 8"/></svg>`,
+  wave: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12c3-4 6-4 9 0s6 4 9 0"/><path d="M3 7c3-4 6-4 9 0s6 4 9 0"/><path d="M3 17c3-4 6-4 9 0s6 4 9 0"/></svg>`,
+  orbit: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(-25 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(25 12 12)"/></svg>`,
+  leaf: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.5 10-10 10Z"/><path d="M2 21c0-3 1.8-5.3 5.1-6C9.5 14.5 12 13 13 12"/></svg>`,
+  sun: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>`,
+  moon: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>`,
+  balance: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M8 12h8"/></svg>`,
+  cloud: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>`,
+  heart: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>`,
+  book: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>`
+};
+
 const services = [
   {
     id: "reiki",
-    icon: "✧",
+    category: "energia",
+    categoryLabel: "Reiki y Energía",
+    icon: icons.spark,
     name: "Reiki",
     short: "Una práctica de relajación y bienestar para dedicarte un momento de calma.",
     subtitle: "Un espacio para relajarte, parar y conectar contigo en Almara by Monica.",
@@ -867,7 +1290,9 @@ const services = [
   },
   {
     id: "reiki-animales",
-    icon: "🐾",
+    category: "energia",
+    categoryLabel: "Reiki y Energía",
+    icon: icons.paw,
     name: "Reiki para animales",
     short: "Una práctica complementaria realizada con respeto al bienestar y los límites del animal.",
     subtitle: "Acompañamiento respetuoso para tus compañeros animales.",
@@ -880,7 +1305,9 @@ const services = [
   },
   {
     id: "chakras",
-    icon: "☯",
+    category: "energia",
+    categoryLabel: "Reiki y Energía",
+    icon: icons.lotus,
     name: "Equilibrio de chakras",
     short: "Un trabajo energético inspirado en la tradición de los centros energéticos.",
     subtitle: "Un espacio de atención y conexión personal.",
@@ -893,7 +1320,9 @@ const services = [
   },
   {
     id: "pendulo-hebreo",
-    icon: "◇",
+    category: "energia",
+    categoryLabel: "Reiki y Energía",
+    icon: icons.pendulum,
     name: "Péndulo hebreo",
     short: "Una técnica energética tradicional basada en el uso simbólico de etiquetas y péndulo.",
     subtitle: "Una práctica complementaria de enfoque energético.",
@@ -906,7 +1335,9 @@ const services = [
   },
   {
     id: "limpieza-energetica",
-    icon: "❋",
+    category: "energia",
+    categoryLabel: "Reiki y Energía",
+    icon: icons.wave,
     name: "Limpieza energética",
     short: "Un ritual complementario para crear un espacio de calma y renovación simbólica.",
     subtitle: "Renovar el ambiente y dedicarte un momento de bienestar.",
@@ -919,7 +1350,9 @@ const services = [
   },
   {
     id: "cirugia-astral",
-    icon: "✧",
+    category: "energia",
+    categoryLabel: "Reiki y Energía",
+    icon: icons.orbit,
     name: "Cirugía astral",
     short: "Una práctica espiritual y energética de carácter simbólico y complementario.",
     subtitle: "Una experiencia de exploración espiritual y bienestar.",
@@ -932,7 +1365,9 @@ const services = [
   },
   {
     id: "hipnosis-fumar",
-    icon: "◌",
+    category: "hipnosis",
+    categoryLabel: "Hipnosis",
+    icon: icons.leaf,
     name: "Hipnosis para dejar de fumar",
     short: "Acompañamiento complementario para trabajar la motivación y los hábitos relacionados con el tabaco.",
     subtitle: "Un apoyo complementario en tu decisión de dejar el tabaco.",
@@ -945,7 +1380,9 @@ const services = [
   },
   {
     id: "hipnosis-abundancia",
-    icon: "✦",
+    category: "hipnosis",
+    categoryLabel: "Hipnosis",
+    icon: icons.sun,
     name: "Hipnosis y abundancia",
     short: "Visualización y trabajo personal sobre objetivos, creencias y motivación.",
     subtitle: "Conecta con tus objetivos y tu potencial personal.",
@@ -958,7 +1395,9 @@ const services = [
   },
   {
     id: "hipnosis-miedos",
-    icon: "☾",
+    category: "hipnosis",
+    categoryLabel: "Hipnosis",
+    icon: icons.moon,
     name: "Hipnosis para miedos y fobias",
     short: "Una experiencia complementaria de relajación y exploración de respuestas ante situaciones difíciles.",
     subtitle: "Un acompañamiento respetuoso para explorar tus miedos.",
@@ -971,7 +1410,9 @@ const services = [
   },
   {
     id: "hipnosis-peso",
-    icon: "❀",
+    category: "hipnosis",
+    categoryLabel: "Hipnosis",
+    icon: icons.balance,
     name: "Hipnosis para hábitos y peso",
     short: "Trabajo complementario sobre hábitos, motivación y relación personal con las rutinas.",
     subtitle: "Pequeños cambios conscientes en tus hábitos.",
@@ -984,7 +1425,9 @@ const services = [
   },
   {
     id: "hipnosis-estres",
-    icon: "☁",
+    category: "hipnosis",
+    categoryLabel: "Hipnosis",
+    icon: icons.cloud,
     name: "Hipnosis para estrés y relajación",
     short: "Ejercicios guiados de relajación, respiración y atención.",
     subtitle: "Regálate un momento para bajar el ritmo.",
@@ -997,7 +1440,9 @@ const services = [
   },
   {
     id: "hipnosis-ansiedad",
-    icon: "♡",
+    category: "hipnosis",
+    categoryLabel: "Hipnosis",
+    icon: icons.heart,
     name: "Hipnosis y ansiedad",
     short: "Relajación y atención guiada como complemento al cuidado del bienestar emocional.",
     subtitle: "Un espacio tranquilo para escucharte y cuidarte.",
@@ -1010,7 +1455,9 @@ const services = [
   },
   {
     id: "formacion",
-    icon: "📖",
+    category: "formacion",
+    categoryLabel: "Formación",
+    icon: icons.book,
     name: "Mi formación en Reiki",
     short: "Conoce mi compromiso con el aprendizaje y la formación continua.",
     subtitle: "Aprender, practicar y seguir creciendo en Almara by Monica.",
@@ -1023,31 +1470,38 @@ const services = [
   }
 ];
 
-function renderServices() {
+let currentFilter = "todos";
+
+function renderServices(filter = "todos") {
   const grid = document.getElementById("servicesGrid");
-  grid.innerHTML = services
-    .filter((s) => s.id !== "formacion")
+  const visibleServices = services.filter((s) => {
+    if (s.id === "formacion") return false;
+    if (filter === "todos") return true;
+    return s.category === filter;
+  });
+
+  grid.innerHTML = visibleServices
     .map(
       (s) => `
       <article class="service-card" role="button" tabindex="0" onclick="openPage('${s.id}')" onkeydown="handleCardKey(event, '${s.id}')" aria-label="Abrir página dedicada de ${s.name}">
-        <div class="symbol" aria-hidden="true">${s.icon}</div>
+        <div class="service-card-top">
+          <span class="service-icon-box" aria-hidden="true">${s.icon}</span>
+          <span class="service-category">${s.categoryLabel}</span>
+        </div>
         <h3>${s.name}</h3>
         <p>${s.short}</p>
-        <a class="service-link" href="#servicio-${s.id}" onclick="openServicePage(event, '${s.id}')">Ver página del servicio →</a>
+        <a class="service-cta" href="#servicio-${s.id}" onclick="openServicePage(event, '${s.id}')">Explorar servicio →</a>
       </article>
     `
     )
     .join("");
 }
 
-function renderOtherServicesChips(activeId) {
-  const list = document.getElementById("otherServicesList");
-  list.innerHTML = services
-    .map((s) => {
-      const isCurrent = s.id === activeId;
-      return `<button type="button" class="chip-link ${isCurrent ? "active-chip" : ""}" onclick="openPage('${s.id}')">${s.name}</button>`;
-    })
-    .join("");
+function filterServices(category, buttonEl) {
+  currentFilter = category;
+  document.querySelectorAll(".filter-btn").forEach((btn) => btn.classList.remove("active"));
+  if (buttonEl) buttonEl.classList.add("active");
+  renderServices(category);
 }
 
 function handleCardKey(event, id) {
@@ -1062,28 +1516,42 @@ function openServicePage(event, id) {
   openPage(id);
 }
 
+function renderOtherServicesChips(activeId) {
+  const list = document.getElementById("otherServicesList");
+  list.innerHTML = services
+    .map((s) => {
+      const isCurrent = s.id === activeId;
+      return `<button type="button" class="chip-btn ${isCurrent ? "current" : ""}" onclick="openPage('${s.id}')">${s.name}</button>`;
+    })
+    .join("");
+}
+
 function populateServicePage(service) {
   document.getElementById("homeView").style.display = "none";
   const page = document.getElementById("pageView");
   page.classList.add("active");
 
   document.title = `${service.name} | Almara by Monica`;
+  document.getElementById("breadcrumbCurrent").textContent = service.name;
+  document.getElementById("pageCategoryBadge").textContent = service.categoryLabel;
   document.getElementById("pageTitle").textContent = service.name;
   document.getElementById("pageSubtitle").textContent = service.subtitle;
+  document.getElementById("pageIntro").textContent = service.intro;
 
-  let html = `<p>${service.intro}</p>`;
-  service.sections.forEach((section) => {
-    html += `<h2>${section[0]}</h2><p>${section[1]}</p>`;
-  });
-  html += `
-    <h2>¿Quieres más información?</h2>
-    <p>Si tienes dudas sobre esta sesión, quieres conocer cómo se realiza o consultar disponibilidad en Palma de Mallorca, puedes escribirme directamente. Estaré encantada de explicarte los detalles.</p>
-  `;
+  document.getElementById("pageSections").innerHTML = service.sections
+    .map(
+      (section) => `
+      <div class="page-section-block">
+        <h2>${section[0]}</h2>
+        <p>${section[1]}</p>
+      </div>
+    `
+    )
+    .join("");
 
-  document.getElementById("pageBody").innerHTML = html;
   document.getElementById("pageWhatsapp").href =
     "https://wa.me/34691674481?text=" +
-    encodeURIComponent(`Hola, me gustaría recibir información sobre ${service.name} en Almara by Monica.`);
+    encodeURIComponent(`Hola Mónica, me gustaría recibir información sobre ${service.name} en Almara by Monica.`);
 
   renderOtherServicesChips(service.id);
   closeMenu();
@@ -1100,10 +1568,22 @@ function openPage(id) {
 function showHome() {
   document.getElementById("pageView").classList.remove("active");
   document.getElementById("homeView").style.display = "block";
-  document.title = "Almara by Monica | Palma de Mallorca";
+  document.title = "Almara by Monica | Bienestar, Reiki e Hipnosis en Palma de Mallorca";
   history.pushState({ page: "home" }, "", "#inicio");
   closeMenu();
   window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function goToServicesSection() {
+  document.getElementById("pageView").classList.remove("active");
+  document.getElementById("homeView").style.display = "block";
+  document.title = "Almara by Monica | Bienestar, Reiki e Hipnosis en Palma de Mallorca";
+  history.pushState({ page: "home" }, "", "#servicios");
+  closeMenu();
+  const target = document.getElementById("servicios");
+  if (target) {
+    target.scrollIntoView({ behavior: "smooth" });
+  }
 }
 
 function navigateToHome(event) {
@@ -1112,7 +1592,7 @@ function navigateToHome(event) {
     event.preventDefault();
     document.getElementById("pageView").classList.remove("active");
     document.getElementById("homeView").style.display = "block";
-    document.title = "Almara by Monica | Palma de Mallorca";
+    document.title = "Almara by Monica | Bienestar, Reiki e Hipnosis en Palma de Mallorca";
     closeMenu();
     if (href && href.startsWith("#")) {
       history.pushState({ page: "home" }, "", href);
@@ -1163,12 +1643,12 @@ window.addEventListener("popstate", () => {
   } else {
     document.getElementById("pageView").classList.remove("active");
     document.getElementById("homeView").style.display = "block";
-    document.title = "Almara by Monica | Palma de Mallorca";
+    document.title = "Almara by Monica | Bienestar, Reiki e Hipnosis en Palma de Mallorca";
   }
 });
 
 document.getElementById("year").textContent = new Date().getFullYear();
-renderServices();
+renderServices(currentFilter);
 
 const initialServiceId = getServiceIdFromLocation();
 if (initialServiceId) {

@@ -1,29 +1,28 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#e9eee5">
-<meta name="description" content="Reiki con Mónica en Palma de Mallorca. Reiki, terapias energéticas e hipnosis.">
-<title>Reiki con Mónica | Palma de Mallorca</title>
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Almara by Monica en Palma de Mallorca. Reiki, terapias energéticas e hipnosis.">
+<title>Almara by Monica | Palma de Mallorca</title>
 
 <style>
 :root {
   --green:#667b68;
   --dark:#34483a;
-  --light:#edf1e9;
-  --cream:#faf8f1;
+  --light:#f4f6f2;
+  --cream:#ffffff;
   --gold:#c5a878;
   --text:#3e493f;
-  --white:#fff;
+  --white:#ffffff;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
   margin:0;
   font-family:Georgia,'Times New Roman',serif;
-  background:var(--cream);
+  background:#ffffff;
   color:var(--text);
   line-height:1.7;
 }
@@ -33,8 +32,7 @@ header{
   position:sticky;
   top:0;
   z-index:20;
-  background:rgba(250,248,241,.96);
-  backdrop-filter:blur(10px);
+  background:#ffffff;
   border-bottom:1px solid #e2e6dc;
 }
 .nav{
@@ -71,28 +69,27 @@ header{
   cursor:pointer;
 }
 .hero{
-  min-height:570px;
+  min-height:460px;
   display:flex;
   align-items:center;
-  background:
-  linear-gradient(90deg,rgba(29,48,35,.72),rgba(29,48,35,.18)),
-  url('https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1800&q=85')
-  center/cover;
-  color:white;
+  background:#ffffff;
+  border-bottom:1px solid #e7e9e1;
+  color:var(--dark);
 }
 .hero-content{
   max-width:1150px;
   width:100%;
   margin:auto;
-  padding:90px 25px;
+  padding:80px 25px;
 }
 .hero h1{
   font-size:clamp(42px,7vw,76px);
   line-height:1.1;
   max-width:720px;
   margin:0 0 20px;
+  color:var(--dark);
 }
-.hero p{font-size:19px;max-width:570px}
+.hero p{font-size:19px;max-width:570px;color:var(--text)}
 .eyebrow{
   text-transform:uppercase;
   letter-spacing:3px;
@@ -106,13 +103,13 @@ header{
   text-decoration:none;
   border:1px solid var(--green);
   background:var(--green);
-  color:white;
+  color:#ffffff;
   cursor:pointer;
   transition:.2s;
 }
 .btn:hover{background:var(--dark);transform:translateY(-2px)}
-.btn-light{background:transparent;border-color:white;color:white}
-section{padding:85px 22px}
+.btn-light{background:#ffffff;border-color:var(--dark);color:var(--dark)}
+section{padding:85px 22px;background:#ffffff}
 .container{max-width:1100px;margin:auto}
 .section-title{text-align:center;margin-bottom:42px}
 .section-title h2{
@@ -134,18 +131,17 @@ section{padding:85px 22px}
   border-radius:180px 180px 15px 15px;
 }
 .about-copy h2{font-size:38px;color:var(--dark);line-height:1.2}
-.soft{background:var(--light)}
+.soft{background:#ffffff}
 .services-grid{
   display:grid;
   grid-template-columns:repeat(3,1fr);
   gap:20px;
 }
 .service-card{
-  background:white;
+  background:#ffffff;
   padding:27px;
   border-radius:14px;
   border:1px solid #e7e9e1;
-  box-shadow:0 5px 20px rgba(45,60,45,.04);
   display:flex;
   flex-direction:column;
   align-items:flex-start;
@@ -165,8 +161,10 @@ section{padding:85px 22px}
 .service-card button:hover{text-decoration:underline}
 .quote{
   text-align:center;
-  background:var(--dark);
-  color:white;
+  background:#ffffff;
+  border-top:1px solid #e7e9e1;
+  border-bottom:1px solid #e7e9e1;
+  color:var(--dark);
   padding:70px 25px;
 }
 .quote p{
@@ -176,7 +174,7 @@ section{padding:85px 22px}
   font-style:italic;
 }
 .training{
-  background:white;
+  background:#ffffff;
   border-radius:18px;
   padding:38px;
   border:1px solid #e7e9e1;
@@ -184,22 +182,23 @@ section{padding:85px 22px}
 .training h2{color:var(--dark);font-size:34px}
 .faq-item{border-bottom:1px solid #dce2d8;padding:18px 0}
 .faq-item summary{cursor:pointer;font-weight:bold;color:var(--dark)}
-.contact{text-align:center;background:var(--light)}
+.contact{text-align:center;background:#ffffff}
 .contact h2{font-size:40px;color:var(--dark)}
 footer{
-  background:#293b30;
-  color:#edf1e9;
+  background:#ffffff;
+  border-top:1px solid #e7e9e1;
+  color:var(--text);
   text-align:center;
   padding:35px 20px;
 }
-footer a{color:white}
+footer a{color:var(--dark)}
 .whatsapp{
   position:fixed;
   bottom:22px;
   right:22px;
   z-index:30;
   background:#25d366;
-  color:white;
+  color:#ffffff;
   border-radius:50px;
   padding:13px 20px;
   text-decoration:none;
@@ -207,10 +206,11 @@ footer a{color:white}
   font-family:Arial,sans-serif;
   font-size:14px;
 }
-.page-view{display:none;min-height:75vh}
+.page-view{display:none;min-height:75vh;background:#ffffff}
 .page-view.active{display:block}
 .page-hero{
-  background:var(--light);
+  background:#ffffff;
+  border-bottom:1px solid #e7e9e1;
   text-align:center;
   padding:75px 22px;
 }
@@ -235,8 +235,9 @@ footer a{color:white}
 }
 .page-actions{margin-top:35px;display:flex;gap:14px;flex-wrap:wrap}
 .notice{
-  background:#f5f0e5;
+  background:#ffffff;
   padding:18px 22px;
+  border:1px solid #e7e9e1;
   border-left:3px solid var(--gold);
   margin-top:30px;
   font-size:14px;
@@ -250,7 +251,7 @@ footer a{color:white}
     top:62px;
     left:0;
     right:0;
-    background:var(--cream);
+    background:#ffffff;
     padding:20px;
     flex-direction:column;
     align-items:flex-start;
@@ -265,7 +266,7 @@ footer a{color:white}
 }
 @media(max-width:540px){
   .services-grid{grid-template-columns:1fr}
-  .hero{min-height:520px}
+  .hero{min-height:420px}
   .hero-content{padding:65px 22px}
   .training{padding:24px}
   .whatsapp{bottom:14px;right:12px}
@@ -277,7 +278,7 @@ footer a{color:white}
 
 <header>
   <nav class="nav">
-    <a class="logo" href="#inicio" onclick="showHome()">Reiki con Mónica</a>
+    <a class="logo" href="#inicio" onclick="showHome()">Almara by Monica</a>
     <button class="menu-btn" onclick="toggleMenu()" aria-label="Abrir menú">☰</button>
     <div class="nav-links" id="navLinks">
       <a href="#inicio" onclick="showHome()">Inicio</a>
@@ -293,9 +294,9 @@ footer a{color:white}
 
   <div class="hero" id="inicio">
     <div class="hero-content">
-      <div class="eyebrow">Bienestar · Equilibrio · Armonía</div>
+      <div class="eyebrow">Almara by Monica · Bienestar · Equilibrio · Armonía</div>
       <h1>Un espacio para reconectar contigo</h1>
-      <p>Te acompaño en un camino de calma, bienestar y conexión personal a través del Reiki y diferentes técnicas complementarias.</p>
+      <p>En Almara by Monica te acompaño en un camino de calma, bienestar y conexión personal a través del Reiki y diferentes técnicas complementarias.</p>
       <a class="btn" href="#servicios">Descubre mis servicios</a>
       <a class="btn btn-light" href="#contacto" style="margin-left:8px">Contactar</a>
     </div>
@@ -303,10 +304,10 @@ footer a{color:white}
 
   <section id="sobre-mi">
     <div class="container about-grid">
-      <img class="about-img" src="https://images.unsplash.com/photo-1545389336-cf090694435e?auto=format&fit=crop&w=1000&q=85" alt="Espacio de bienestar y relajación">
+      <img class="about-img" src="https://images.unsplash.com/photo-1545389336-cf090694435e?auto=format&fit=crop&w=1000&q=85" alt="Espacio de bienestar y relajación en Almara by Monica">
       <div class="about-copy">
         <div class="eyebrow">Un poco sobre mí</div>
-        <h2>Hola, soy Mónica</h2>
+        <h2>Hola, soy Mónica · Almara by Monica</h2>
         <p>Creo en la importancia de encontrar momentos para parar, escucharnos y cuidar nuestro bienestar.</p>
         <p>Mi intención es ofrecerte un espacio cercano, tranquilo y respetuoso, donde puedas dedicar tiempo a ti y explorar diferentes técnicas de bienestar complementario.</p>
         <p>Cada persona es única. Por eso, mi acompañamiento parte siempre de escuchar tus necesidades y respetar tu propio proceso.</p>
@@ -380,16 +381,15 @@ footer a{color:white}
         <a href="https://www.instagram.com/reiki_con_monica/" target="_blank" rel="noopener">Instagram @reiki_con_monica</a>
         <a href="https://www.tiktok.com/@reiki_con_monica" target="_blank" rel="noopener">TikTok @reiki_con_monica</a>
       </div>
-      <p style="margin-top:20px">Palma de Mallorca</p>
+      <p style="margin-top:20px">Almara by Monica · Palma de Mallorca</p>
     </div>
   </section>
 
 </main>
 
-<!-- Todas las páginas de servicios se muestran dentro de este mismo index.html -->
 <main id="pageView" class="page-view">
   <div class="page-hero">
-    <div class="eyebrow">Reiki con Mónica · Palma de Mallorca</div>
+    <div class="eyebrow">Almara by Monica · Palma de Mallorca</div>
     <h1 id="pageTitle"></h1>
     <p id="pageSubtitle"></p>
   </div>
@@ -407,14 +407,14 @@ footer a{color:white}
 </main>
 
 <footer>
-  <p><strong>Reiki con Mónica</strong></p>
+  <p><strong>Almara by Monica</strong></p>
   <p>Bienestar y acompañamiento personal · Palma de Mallorca</p>
   <p>
     <a href="https://www.instagram.com/reiki_con_monica/" target="_blank" rel="noopener">Instagram</a> ·
     <a href="https://www.tiktok.com/@reiki_con_monica" target="_blank" rel="noopener">TikTok</a> ·
     <a href="https://wa.me/34691674481" target="_blank" rel="noopener">WhatsApp</a>
   </p>
-  <small>© <span id="year"></span> Reiki con Mónica. Todos los derechos reservados.</small>
+  <small>© <span id="year"></span> Almara by Monica. Todos los derechos reservados.</small>
 </footer>
 
 <a class="whatsapp" href="https://wa.me/34691674481" target="_blank" rel="noopener">WhatsApp</a>
@@ -580,7 +580,7 @@ function openPage(id){
  html+=`<h2>¿Quieres más información?</h2>
  <p>Si tienes dudas sobre esta sesión, quieres conocer cómo se realiza o consultar disponibilidad en Palma de Mallorca, puedes escribirme directamente. Estaré encantada de explicarte los detalles.</p>`;
  document.getElementById("pageBody").innerHTML=html;
- document.getElementById("pageWhatsapp").href="https://wa.me/34691674481?text="+encodeURIComponent("Hola Mónica, me gustaría recibir información sobre "+service.name+".");
+ document.getElementById("pageWhatsapp").href="https://wa.me/34691674481?text="+encodeURIComponent("Hola, me gustaría recibir información sobre "+service.name+" en Almara by Monica.");
  history.pushState({page:id},"","#"+id);
  document.getElementById("navLinks").classList.remove("open");
  window.scrollTo({top:0,behavior:"instant"});
@@ -618,7 +618,7 @@ function openPageFromHistory(id){
  service.sections.forEach(section=>html+=`<h2>${section[0]}</h2><p>${section[1]}</p>`);
  html+=`<h2>¿Quieres más información?</h2><p>Escríbeme para resolver tus dudas y consultar disponibilidad.</p>`;
  document.getElementById("pageBody").innerHTML=html;
- document.getElementById("pageWhatsapp").href="https://wa.me/34691674481?text="+encodeURIComponent("Hola Mónica, me gustaría recibir información sobre "+service.name+".");
+ document.getElementById("pageWhatsapp").href="https://wa.me/34691674481?text="+encodeURIComponent("Hola, me gustaría recibir información sobre "+service.name+" en Almara by Monica.");
  window.scrollTo(0,0);
 }
 

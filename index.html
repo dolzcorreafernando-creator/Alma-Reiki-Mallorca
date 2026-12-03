@@ -3,273 +3,689 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#ffffff">
-<meta name="description" content="Almara by Monica en Palma de Mallorca. Reiki, terapias energéticas e hipnosis.">
+<meta name="theme-color" content="#f7f4fc">
+<meta name="description" content="Almara by Monica en Palma de Mallorca. Reiki, terapias energéticas e hipnosis en un espacio moderno y sutil.">
 <title>Almara by Monica | Palma de Mallorca</title>
 
 <style>
 :root {
-  --green:#667b68;
-  --dark:#34483a;
-  --light:#f4f6f2;
-  --cream:#ffffff;
-  --gold:#c5a878;
-  --text:#3e493f;
-  --white:#ffffff;
+  --bg-flat: #f7f4fc;
+  --surface-flat: #ffffff;
+  --surface-tint: #efe9fa;
+  --violet-deep: #4c2d73;
+  --violet-primary: #6f48a8;
+  --violet-soft: #9774cc;
+  --violet-lilac: #d8c8f2;
+  --violet-mist: #f3effb;
+  --text-main: #2e243d;
+  --text-muted: #5d526e;
+  --border-subtle: #e4daf5;
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  margin:0;
-  font-family:Georgia,'Times New Roman',serif;
-  background:#ffffff;
-  color:var(--text);
-  line-height:1.7;
+
+* {
+  box-sizing: border-box;
 }
-button,a{font:inherit}
-a{color:inherit}
-header{
-  position:sticky;
-  top:0;
-  z-index:20;
-  background:#ffffff;
-  border-bottom:1px solid #e2e6dc;
+
+html {
+  scroll-behavior: smooth;
 }
-.nav{
-  max-width:1150px;
-  margin:auto;
-  padding:13px 22px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:20px;
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+  background: var(--bg-flat);
+  color: var(--text-main);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
 }
-.logo{
-  font-size:23px;
-  color:var(--dark);
-  text-decoration:none;
-  font-weight:bold;
+
+button,
+a {
+  font: inherit;
 }
-.nav-links{
-  display:flex;
-  gap:20px;
-  align-items:center;
+
+a {
+  color: inherit;
 }
-.nav-links a{
-  text-decoration:none;
-  font-size:14px;
+
+/* Cabecera moderna y limpia */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--bg-flat);
+  border-bottom: 1px solid var(--border-subtle);
 }
-.nav-links a:hover{color:var(--green)}
-.menu-btn{
-  display:none;
-  border:0;
-  background:transparent;
-  color:var(--dark);
-  font-size:25px;
-  cursor:pointer;
+
+.nav {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 15px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
 }
-.hero{
-  min-height:460px;
-  display:flex;
-  align-items:center;
-  background:#ffffff;
-  border-bottom:1px solid #e7e9e1;
-  color:var(--dark);
+
+.logo {
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--violet-deep);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
 }
-.hero-content{
-  max-width:1150px;
-  width:100%;
-  margin:auto;
-  padding:80px 25px;
+
+.logo-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--violet-primary);
+  display: inline-block;
 }
-.hero h1{
-  font-size:clamp(42px,7vw,76px);
-  line-height:1.1;
-  max-width:720px;
-  margin:0 0 20px;
-  color:var(--dark);
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+  align-items: center;
 }
-.hero p{font-size:19px;max-width:570px;color:var(--text)}
-.eyebrow{
-  text-transform:uppercase;
-  letter-spacing:3px;
-  font-size:12px;
-  color:var(--gold);
+
+.nav-links a {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+  transition: color 0.18s ease;
 }
-.btn{
-  display:inline-block;
-  padding:13px 25px;
-  border-radius:30px;
-  text-decoration:none;
-  border:1px solid var(--green);
-  background:var(--green);
-  color:#ffffff;
-  cursor:pointer;
-  transition:.2s;
+
+.nav-links a:hover {
+  color: var(--violet-primary);
 }
-.btn:hover{background:var(--dark);transform:translateY(-2px)}
-.btn-light{background:#ffffff;border-color:var(--dark);color:var(--dark)}
-section{padding:85px 22px;background:#ffffff}
-.container{max-width:1100px;margin:auto}
-.section-title{text-align:center;margin-bottom:42px}
-.section-title h2{
-  font-size:clamp(30px,4vw,43px);
-  color:var(--dark);
-  margin:5px 0 12px;
+
+.menu-btn {
+  display: none;
+  border: 1px solid var(--border-subtle);
+  background: var(--surface-flat);
+  color: var(--violet-deep);
+  border-radius: 10px;
+  padding: 6px 12px;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
 }
-.section-title p{max-width:650px;margin:auto}
-.about-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:50px;
-  align-items:center;
+
+/* Hero de fondo plano */
+.hero {
+  background: var(--bg-flat);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 76px 24px 72px;
 }
-.about-img{
-  width:100%;
-  min-height:390px;
-  object-fit:cover;
-  border-radius:180px 180px 15px 15px;
+
+.hero-content {
+  max-width: 1160px;
+  margin: 0 auto;
 }
-.about-copy h2{font-size:38px;color:var(--dark);line-height:1.2}
-.soft{background:#ffffff}
-.services-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:20px;
+
+.eyebrow {
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--violet-primary);
+  background: var(--violet-mist);
+  border: 1px solid var(--border-subtle);
+  padding: 6px 12px;
+  border-radius: 999px;
+  margin-bottom: 18px;
 }
-.service-card{
-  background:#ffffff;
-  padding:27px;
-  border-radius:14px;
-  border:1px solid #e7e9e1;
-  display:flex;
-  flex-direction:column;
-  align-items:flex-start;
+
+.hero h1 {
+  font-size: clamp(38px, 6vw, 64px);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  max-width: 780px;
+  margin: 0 0 20px;
+  color: var(--violet-deep);
+  font-weight: 700;
 }
-.service-card .symbol{font-size:29px}
-.service-card h3{color:var(--dark);font-size:22px;margin:10px 0}
-.service-card p{font-size:15px;flex:1}
-.service-card button{
-  background:none;
-  border:0;
-  color:var(--green);
-  padding:0;
-  font-weight:bold;
-  cursor:pointer;
-  text-align:left;
+
+.hero p {
+  font-size: 18px;
+  max-width: 600px;
+  color: var(--text-muted);
+  margin: 0 0 30px;
 }
-.service-card button:hover{text-decoration:underline}
-.quote{
-  text-align:center;
-  background:#ffffff;
-  border-top:1px solid #e7e9e1;
-  border-bottom:1px solid #e7e9e1;
-  color:var(--dark);
-  padding:70px 25px;
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
 }
-.quote p{
-  font-size:clamp(23px,4vw,34px);
-  max-width:800px;
-  margin:0 auto;
-  font-style:italic;
+
+/* Botones sutiles */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border-radius: 12px;
+  text-decoration: none;
+  border: 1px solid var(--violet-primary);
+  background: var(--violet-primary);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
 }
-.training{
-  background:#ffffff;
-  border-radius:18px;
-  padding:38px;
-  border:1px solid #e7e9e1;
+
+.btn:hover {
+  background: var(--violet-deep);
+  border-color: var(--violet-deep);
 }
-.training h2{color:var(--dark);font-size:34px}
-.faq-item{border-bottom:1px solid #dce2d8;padding:18px 0}
-.faq-item summary{cursor:pointer;font-weight:bold;color:var(--dark)}
-.contact{text-align:center;background:#ffffff}
-.contact h2{font-size:40px;color:var(--dark)}
-footer{
-  background:#ffffff;
-  border-top:1px solid #e7e9e1;
-  color:var(--text);
-  text-align:center;
-  padding:35px 20px;
+
+.btn-secondary {
+  background: var(--surface-flat);
+  border-color: var(--border-subtle);
+  color: var(--violet-deep);
 }
-footer a{color:var(--dark)}
-.whatsapp{
-  position:fixed;
-  bottom:22px;
-  right:22px;
-  z-index:30;
-  background:#25d366;
-  color:#ffffff;
-  border-radius:50px;
-  padding:13px 20px;
-  text-decoration:none;
-  box-shadow:0 4px 18px #0003;
-  font-family:Arial,sans-serif;
-  font-size:14px;
+
+.btn-secondary:hover {
+  background: var(--violet-mist);
+  border-color: var(--violet-lilac);
 }
-.page-view{display:none;min-height:75vh;background:#ffffff}
-.page-view.active{display:block}
-.page-hero{
-  background:#ffffff;
-  border-bottom:1px solid #e7e9e1;
-  text-align:center;
-  padding:75px 22px;
+
+/* Secciones sobre fondo plano */
+section {
+  padding: 80px 24px;
+  background: var(--bg-flat);
 }
-.page-hero h1{
-  font-size:clamp(36px,6vw,55px);
-  color:var(--dark);
-  line-height:1.15;
-  margin:10px 0;
+
+section + section {
+  border-top: 1px solid var(--border-subtle);
 }
-.page-content{max-width:850px;margin:auto;padding:55px 23px 80px}
-.page-content h2{color:var(--dark);font-size:27px;margin-top:35px}
-.page-content p,.page-content li{font-size:17px}
-.back-btn{
-  display:inline-block;
-  margin-bottom:25px;
-  color:var(--green);
-  border:0;
-  background:none;
-  cursor:pointer;
-  font-weight:bold;
-  padding:0;
+
+.container {
+  max-width: 1160px;
+  margin: 0 auto;
 }
-.page-actions{margin-top:35px;display:flex;gap:14px;flex-wrap:wrap}
-.notice{
-  background:#ffffff;
-  padding:18px 22px;
-  border:1px solid #e7e9e1;
-  border-left:3px solid var(--gold);
-  margin-top:30px;
-  font-size:14px;
+
+.section-title {
+  max-width: 660px;
+  margin: 0 auto 44px;
+  text-align: center;
 }
-.social-links{display:flex;justify-content:center;gap:20px;flex-wrap:wrap}
-.social-links a{text-decoration:none}
-@media(max-width:800px){
-  .nav-links{
-    display:none;
-    position:absolute;
-    top:62px;
-    left:0;
-    right:0;
-    background:#ffffff;
-    padding:20px;
-    flex-direction:column;
-    align-items:flex-start;
-    border-bottom:1px solid #ddd;
+
+.section-title h2 {
+  font-size: clamp(28px, 4vw, 40px);
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  color: var(--violet-deep);
+  margin: 6px 0 12px;
+  font-weight: 700;
+}
+
+.section-title p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 16px;
+}
+
+/* Sobre mí */
+.about-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.about-img {
+  width: 100%;
+  height: 410px;
+  object-fit: cover;
+  border-radius: 24px;
+  border: 1px solid var(--border-subtle);
+  background: var(--surface-flat);
+}
+
+.about-copy h2 {
+  font-size: clamp(28px, 3.6vw, 38px);
+  letter-spacing: -0.02em;
+  color: var(--violet-deep);
+  line-height: 1.18;
+  margin: 6px 0 16px;
+}
+
+.about-copy p {
+  color: var(--text-muted);
+  margin: 0 0 14px;
+}
+
+.about-copy .btn {
+  margin-top: 10px;
+}
+
+/* Grid de servicios con tarjetas totalmente clicables */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.service-card {
+  position: relative;
+  background: var(--surface-flat);
+  padding: 26px;
+  border-radius: 18px;
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 0.18s ease, background-color 0.18s ease;
+}
+
+.service-card:hover,
+.service-card:focus-within {
+  border-color: var(--violet-soft);
+  background: var(--violet-mist);
+}
+
+.service-card .symbol {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: var(--violet-mist);
+  border: 1px solid var(--border-subtle);
+  color: var(--violet-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.service-card h3 {
+  color: var(--violet-deep);
+  font-size: 19px;
+  letter-spacing: -0.01em;
+  margin: 16px 0 8px;
+  font-weight: 700;
+}
+
+.service-card p {
+  font-size: 14.5px;
+  color: var(--text-muted);
+  margin: 0 0 20px;
+  flex: 1;
+}
+
+.service-link {
+  background: none;
+  border: 0;
+  color: var(--violet-primary);
+  padding: 0;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.service-card:hover .service-link {
+  color: var(--violet-deep);
+}
+
+/* Frase sutil en lila claro */
+.quote {
+  text-align: center;
+  background: var(--violet-mist);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  color: var(--violet-deep);
+  padding: 58px 24px;
+}
+
+.quote p {
+  font-size: clamp(21px, 3.2vw, 30px);
+  max-width: 780px;
+  margin: 0 auto;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+}
+
+/* Formación */
+.training {
+  background: var(--surface-flat);
+  border-radius: 20px;
+  padding: 36px;
+  border: 1px solid var(--border-subtle);
+}
+
+.training h2 {
+  color: var(--violet-deep);
+  font-size: clamp(26px, 3.4vw, 34px);
+  letter-spacing: -0.02em;
+  margin: 6px 0 14px;
+}
+
+.training p {
+  color: var(--text-muted);
+  margin: 0 0 14px;
+}
+
+/* FAQ */
+.faq-list {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  background: var(--surface-flat);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+}
+
+.faq-item summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--violet-deep);
+  list-style: none;
+}
+
+.faq-item p {
+  margin: 10px 0 0;
+  color: var(--text-muted);
+  font-size: 15px;
+}
+
+/* Contacto */
+.contact {
+  text-align: center;
+  background: var(--bg-flat);
+}
+
+.contact h2 {
+  font-size: clamp(30px, 4vw, 42px);
+  letter-spacing: -0.02em;
+  color: var(--violet-deep);
+  margin: 6px 0 12px;
+}
+
+.contact p {
+  color: var(--text-muted);
+  max-width: 560px;
+  margin: 0 auto 24px;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+
+.social-links a {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--violet-primary);
+}
+
+.social-links a:hover {
+  color: var(--violet-deep);
+  text-decoration: underline;
+}
+
+.contact-location {
+  margin-top: 16px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+/* Página dedicada por servicio */
+.page-view {
+  display: none;
+  min-height: 75vh;
+  background: var(--bg-flat);
+}
+
+.page-view.active {
+  display: block;
+}
+
+.page-hero {
+  background: var(--violet-mist);
+  border-bottom: 1px solid var(--border-subtle);
+  text-align: center;
+  padding: 64px 24px;
+}
+
+.page-hero h1 {
+  font-size: clamp(32px, 5vw, 50px);
+  letter-spacing: -0.02em;
+  color: var(--violet-deep);
+  line-height: 1.15;
+  margin: 8px 0 12px;
+}
+
+.page-hero p {
+  max-width: 620px;
+  margin: 0 auto;
+  color: var(--text-muted);
+  font-size: 17px;
+}
+
+.page-content {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 44px 24px 76px;
+}
+
+.page-card {
+  background: var(--surface-flat);
+  border: 1px solid var(--border-subtle);
+  border-radius: 20px;
+  padding: 34px;
+}
+
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 22px;
+  color: var(--violet-primary);
+  border: 0;
+  background: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 0;
+}
+
+.back-btn:hover {
+  color: var(--violet-deep);
+}
+
+.page-content h2 {
+  color: var(--violet-deep);
+  font-size: 22px;
+  letter-spacing: -0.015em;
+  margin: 28px 0 8px;
+}
+
+.page-content p,
+.page-content li {
+  font-size: 16px;
+  color: var(--text-muted);
+  margin: 0 0 12px;
+}
+
+.page-actions {
+  margin-top: 30px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.other-services {
+  margin-top: 36px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.other-services-title {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--violet-deep);
+  margin-bottom: 12px;
+}
+
+.other-services-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip-link {
+  background: var(--violet-mist);
+  border: 1px solid var(--border-subtle);
+  color: var(--violet-deep);
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+
+.chip-link:hover,
+.chip-link.active-chip {
+  background: var(--violet-primary);
+  border-color: var(--violet-primary);
+  color: #ffffff;
+}
+
+.notice {
+  background: var(--violet-mist);
+  padding: 16px 20px;
+  border-radius: 12px;
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--violet-soft);
+  margin-top: 28px;
+  font-size: 13.5px;
+  color: var(--text-muted);
+}
+
+/* Footer plano */
+footer {
+  background: var(--surface-flat);
+  border-top: 1px solid var(--border-subtle);
+  color: var(--text-muted);
+  text-align: center;
+  padding: 36px 20px;
+  font-size: 14px;
+}
+
+footer p {
+  margin: 0 0 8px;
+}
+
+footer strong {
+  color: var(--violet-deep);
+}
+
+footer a {
+  color: var(--violet-primary);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  z-index: 30;
+  background: var(--violet-primary);
+  color: #ffffff;
+  border: 1px solid var(--violet-deep);
+  border-radius: 999px;
+  padding: 12px 18px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.18s ease;
+}
+
+.whatsapp:hover {
+  background: var(--violet-deep);
+}
+
+@media (max-width: 860px) {
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    background: var(--bg-flat);
+    padding: 20px 24px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    border-bottom: 1px solid var(--border-subtle);
   }
-  .nav-links.open{display:flex}
-  .menu-btn{display:block}
-  .about-grid{grid-template-columns:1fr;gap:25px}
-  .about-img{min-height:280px;max-height:380px}
-  .services-grid{grid-template-columns:repeat(2,1fr)}
-  section{padding:65px 18px}
+  .nav-links.open {
+    display: flex;
+  }
+  .menu-btn {
+    display: inline-flex;
+  }
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .about-img {
+    height: 290px;
+  }
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  section {
+    padding: 64px 20px;
+  }
 }
-@media(max-width:540px){
-  .services-grid{grid-template-columns:1fr}
-  .hero{min-height:420px}
-  .hero-content{padding:65px 22px}
-  .training{padding:24px}
-  .whatsapp{bottom:14px;right:12px}
+
+@media (max-width: 560px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero {
+    padding: 56px 20px;
+  }
+  .training,
+  .page-card {
+    padding: 24px;
+  }
+  .whatsapp {
+    bottom: 14px;
+    right: 14px;
+  }
 }
 </style>
 </head>
@@ -277,15 +693,18 @@ footer a{color:var(--dark)}
 <body>
 
 <header>
-  <nav class="nav">
-    <a class="logo" href="#inicio" onclick="showHome()">Almara by Monica</a>
-    <button class="menu-btn" onclick="toggleMenu()" aria-label="Abrir menú">☰</button>
+  <nav class="nav" aria-label="Navegación principal">
+    <a class="logo" href="#inicio" onclick="navigateToHome(event)">
+      <span class="logo-dot" aria-hidden="true"></span>
+      <span>Almara by Monica</span>
+    </a>
+    <button class="menu-btn" onclick="toggleMenu()" aria-label="Abrir menú" aria-expanded="false" id="menuBtn">☰</button>
     <div class="nav-links" id="navLinks">
-      <a href="#inicio" onclick="showHome()">Inicio</a>
-      <a href="#sobre-mi" onclick="showHome()">Sobre mí</a>
-      <a href="#servicios" onclick="showHome()">Servicios</a>
-      <a href="#formacion" onclick="showHome()">Formación</a>
-      <a href="#contacto" onclick="showHome()">Contacto</a>
+      <a href="#inicio" onclick="navigateToHome(event)">Inicio</a>
+      <a href="#sobre-mi" onclick="navigateToHome(event)">Sobre mí</a>
+      <a href="#servicios" onclick="navigateToHome(event)">Servicios</a>
+      <a href="#formacion" onclick="navigateToHome(event)">Formación</a>
+      <a href="#contacto" onclick="navigateToHome(event)">Contacto</a>
     </div>
   </nav>
 </header>
@@ -294,11 +713,13 @@ footer a{color:var(--dark)}
 
   <div class="hero" id="inicio">
     <div class="hero-content">
-      <div class="eyebrow">Almara by Monica · Bienestar · Equilibrio · Armonía</div>
+      <div class="eyebrow">Almara by Monica · Palma de Mallorca</div>
       <h1>Un espacio para reconectar contigo</h1>
       <p>En Almara by Monica te acompaño en un camino de calma, bienestar y conexión personal a través del Reiki y diferentes técnicas complementarias.</p>
-      <a class="btn" href="#servicios">Descubre mis servicios</a>
-      <a class="btn btn-light" href="#contacto" style="margin-left:8px">Contactar</a>
+      <div class="hero-actions">
+        <a class="btn" href="#servicios">Descubre mis servicios</a>
+        <a class="btn btn-secondary" href="#contacto">Contactar</a>
+      </div>
     </div>
   </div>
 
@@ -311,17 +732,17 @@ footer a{color:var(--dark)}
         <p>Creo en la importancia de encontrar momentos para parar, escucharnos y cuidar nuestro bienestar.</p>
         <p>Mi intención es ofrecerte un espacio cercano, tranquilo y respetuoso, donde puedas dedicar tiempo a ti y explorar diferentes técnicas de bienestar complementario.</p>
         <p>Cada persona es única. Por eso, mi acompañamiento parte siempre de escuchar tus necesidades y respetar tu propio proceso.</p>
-        <a class="btn" href="#formacion">Conoce mi formación</a>
+        <a class="btn btn-secondary" href="#formacion">Conoce mi formación</a>
       </div>
     </div>
   </section>
 
-  <section class="soft" id="servicios">
+  <section id="servicios">
     <div class="container">
       <div class="section-title">
         <div class="eyebrow">Cómo puedo acompañarte</div>
         <h2>Mis servicios</h2>
-        <p>Descubre cada técnica y encuentra la información que necesitas antes de decidir si encaja contigo.</p>
+        <p>Haz clic en cualquier servicio para abrir su página dedicada con todos los detalles antes de reservar.</p>
       </div>
 
       <div class="services-grid" id="servicesGrid"></div>
@@ -339,18 +760,18 @@ footer a{color:var(--dark)}
         <h2>Mi formación en Reiki</h2>
         <p>La formación y el aprendizaje continuo forman parte importante de mi camino. Actualmente estoy matriculada en la <strong>Escuela Oficial de Reiki de España</strong>, donde continúo ampliando mis conocimientos y profundizando en esta práctica.</p>
         <p>Considero fundamental seguir aprendiendo, trabajar con responsabilidad y ofrecer un acompañamiento honesto, respetando siempre las necesidades y decisiones de cada persona.</p>
-        <button class="btn" onclick="openPage('formacion')">Conoce más sobre mi formación</button>
+        <a class="btn" href="#formacion-detalle" onclick="openServicePage(event, 'formacion')">Ver página de formación</a>
       </div>
     </div>
   </section>
 
-  <section class="soft">
+  <section>
     <div class="container">
       <div class="section-title">
         <div class="eyebrow">Preguntas frecuentes</div>
         <h2>¿Tienes dudas?</h2>
       </div>
-      <div style="max-width:800px;margin:auto">
+      <div class="faq-list">
         <details class="faq-item">
           <summary>¿Necesito experiencia previa para recibir Reiki?</summary>
           <p>No. No necesitas conocimientos ni experiencia previa. Antes de comenzar se explica cómo será la sesión.</p>
@@ -377,31 +798,41 @@ footer a{color:var(--dark)}
       <h2>Hablemos</h2>
       <p>Si quieres más información o deseas consultar disponibilidad, estaré encantada de atenderte.</p>
       <a class="btn" href="https://wa.me/34691674481" target="_blank" rel="noopener">Contactar por WhatsApp</a>
-      <div class="social-links" style="margin-top:25px">
+      <div class="social-links">
         <a href="https://www.instagram.com/reiki_con_monica/" target="_blank" rel="noopener">Instagram @reiki_con_monica</a>
         <a href="https://www.tiktok.com/@reiki_con_monica" target="_blank" rel="noopener">TikTok @reiki_con_monica</a>
       </div>
-      <p style="margin-top:20px">Almara by Monica · Palma de Mallorca</p>
+      <p class="contact-location">Almara by Monica · Palma de Mallorca</p>
     </div>
   </section>
 
 </main>
 
-<main id="pageView" class="page-view">
+<!-- Página dedicada individual para cada servicio -->
+<main id="pageView" class="page-view" aria-live="polite">
   <div class="page-hero">
-    <div class="eyebrow">Almara by Monica · Palma de Mallorca</div>
+    <div class="eyebrow">Almara by Monica · Servicio dedicado</div>
     <h1 id="pageTitle"></h1>
     <p id="pageSubtitle"></p>
   </div>
   <article class="page-content">
-    <button class="back-btn" onclick="showHome()">← Volver a la página principal</button>
-    <div id="pageBody"></div>
-    <div class="page-actions">
-      <a class="btn" id="pageWhatsapp" href="https://wa.me/34691674481" target="_blank" rel="noopener">Consultar por WhatsApp</a>
-      <button class="btn" onclick="showHome()" style="background:transparent;color:var(--green)">Volver al inicio</button>
-    </div>
-    <div class="notice">
-      Las técnicas descritas se ofrecen como prácticas complementarias de bienestar. No sustituyen el diagnóstico, tratamiento ni seguimiento de profesionales sanitarios o de salud mental. No se garantizan resultados concretos.
+    <div class="page-card">
+      <button class="back-btn" type="button" onclick="showHome()">← Volver a todos los servicios</button>
+      <div id="pageBody"></div>
+
+      <div class="page-actions">
+        <a class="btn" id="pageWhatsapp" href="https://wa.me/34691674481" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+        <button class="btn btn-secondary" type="button" onclick="showHome()">Volver al inicio</button>
+      </div>
+
+      <div class="other-services">
+        <div class="other-services-title">Explorar otros servicios</div>
+        <div class="other-services-list" id="otherServicesList"></div>
+      </div>
+
+      <div class="notice">
+        Las técnicas descritas se ofrecen como prácticas complementarias de bienestar. No sustituyen el diagnóstico, tratamiento ni seguimiento de profesionales sanitarios o de salud mental. No se garantizan resultados concretos.
+      </div>
     </div>
   </article>
 </main>
@@ -421,212 +852,330 @@ footer a{color:var(--dark)}
 
 <script>
 const services = [
-{
- id:"reiki",icon:"✧",name:"Reiki",short:"Una práctica de relajación y bienestar para dedicarte un momento de calma.",
- subtitle:"Un espacio para relajarte, parar y conectar contigo.",
- intro:"El Reiki es una práctica complementaria de origen japonés que se realiza mediante la imposición suave de las manos o manteniéndolas a cierta distancia del cuerpo. Muchas personas lo utilizan como un momento de descanso, relajación y atención personal.",
- sections:[
- ["¿En qué consiste una sesión?", "La sesión se desarrolla en un ambiente tranquilo. La persona permanece vestida y cómodamente tumbada o sentada. Se realiza la práctica respetando siempre sus preferencias y límites."],
- ["¿Qué puedes esperar?", "La experiencia es individual. Algunas personas describen sensaciones de calma o descanso; otras simplemente disfrutan de un momento de desconexión. No existe una experiencia única ni se pueden garantizar efectos determinados."],
- ["¿Para quién puede ser?", "Para personas que desean reservar un espacio de tranquilidad y bienestar complementario, siempre como complemento y nunca como sustituto de la atención sanitaria."]
- ]
-},
-{
- id:"reiki-animales",icon:"🐾",name:"Reiki para animales",short:"Una práctica complementaria realizada con respeto al bienestar y los límites del animal.",
- subtitle:"Acompañamiento respetuoso para tus compañeros animales.",
- intro:"El Reiki para animales adapta la práctica a la sensibilidad y comportamiento de cada animal. Se realiza sin forzar el contacto y permitiendo que el animal se acerque, se aleje o interrumpa la experiencia cuando lo necesite.",
- sections:[
- ["¿Cómo se realiza?", "Se busca un entorno tranquilo y seguro. La práctica puede realizarse manteniendo cierta distancia, siempre observando las señales del animal y respetando su espacio."],
- ["Respeto y bienestar animal", "Nunca se obliga al animal a participar. Si muestra incomodidad, miedo o rechazo, se detiene la práctica. Su seguridad y bienestar son prioritarios."],
- ["Una práctica complementaria", "El Reiki no diagnostica ni trata enfermedades veterinarias. Ante cualquier síntoma o cambio de comportamiento, es imprescindible consultar con un veterinario."]
- ]
-},
-{
- id:"chakras",icon:"☯",name:"Equilibrio de chakras",short:"Un trabajo energético inspirado en la tradición de los centros energéticos.",
- subtitle:"Un espacio de atención y conexión personal.",
- intro:"La tradición de los chakras describe diferentes centros energéticos asociados simbólicamente con aspectos físicos, emocionales y espirituales. Esta sesión utiliza ese marco tradicional como herramienta de reflexión y bienestar personal.",
- sections:[
- ["¿Qué son los chakras?", "En determinadas tradiciones de la India, los chakras se describen como centros de energía sutil. Su interpretación pertenece a tradiciones espirituales y no constituye una descripción anatómica o médica."],
- ["¿Cómo es la sesión?", "Se realiza un acompañamiento tranquilo que puede combinar Reiki, atención personal y una exploración simbólica de los diferentes centros energéticos."],
- ["¿Qué objetivo tiene?", "Ofrecer un momento de introspección, relajación y conexión contigo mismo, sin prometer cambios físicos o resultados médicos."]
- ]
-},
-{
- id:"pendulo-hebreo",icon:"◇",name:"Péndulo hebreo",short:"Una técnica energética tradicional basada en el uso simbólico de etiquetas y péndulo.",
- subtitle:"Una práctica complementaria de enfoque energético.",
- intro:"El péndulo hebreo es una técnica alternativa que utiliza un péndulo de madera y etiquetas con letras o palabras hebreas. Sus practicantes le atribuyen un uso energético y espiritual.",
- sections:[
- ["¿En qué consiste?", "Durante la sesión se utiliza el péndulo siguiendo el procedimiento propio de esta práctica. Se explica previamente qué se va a realizar y se resuelven las dudas."],
- ["¿Qué puedes esperar?", "Es una experiencia de carácter complementario y espiritual. Las interpretaciones energéticas no son mediciones científicas ni permiten diagnosticar enfermedades."],
- ["Un acompañamiento responsable", "La sesión se realiza desde el respeto y sin sustituir tratamientos médicos, psicológicos ni veterinarios."]
- ]
-},
-{
- id:"limpieza-energetica",icon:"❋",name:"Limpieza energética",short:"Un ritual complementario para crear un espacio de calma y renovación simbólica.",
- subtitle:"Renovar el ambiente y dedicarte un momento de bienestar.",
- intro:"La limpieza energética es una práctica espiritual o simbólica que algunas personas utilizan para representar un nuevo comienzo, renovar la intención personal o crear una sensación de armonía en su entorno.",
- sections:[
- ["¿En qué consiste?", "La sesión puede incluir elementos propios de la práctica, como intención, respiración, visualización o recursos simbólicos, según lo acordado previamente."],
- ["¿Cuándo puede interesarte?", "Puede ser una opción si deseas realizar un ritual personal de cambio, cerrar una etapa o dedicar un momento consciente a tu bienestar."],
- ["Una experiencia personal", "No existen pruebas de que una limpieza energética elimine energías medibles ni resuelva problemas de salud. Se presenta como una práctica espiritual complementaria."]
- ]
-},
-{
- id:"cirugia-astral",icon:"✧",name:"Cirugía astral",short:"Una práctica espiritual y energética de carácter simbólico y complementario.",
- subtitle:"Una experiencia de exploración espiritual y bienestar.",
- intro:"La llamada cirugía astral es una práctica presente en determinados entornos de terapias energéticas. Sus explicaciones se basan en creencias espirituales y no corresponden a una intervención quirúrgica ni médica.",
- sections:[
- ["¿En qué consiste?", "La práctica se desarrolla mediante técnicas simbólicas o energéticas explicadas antes de comenzar. No implica incisiones, operaciones ni procedimientos físicos."],
- ["¿Qué debes saber?", "No puede eliminar lesiones, tumores ni enfermedades, ni sustituir una intervención médica. No debe utilizarse para retrasar una consulta o tratamiento sanitario."],
- ["Un espacio de respeto", "Antes de la sesión se aclaran las expectativas y se explica el carácter complementario y no médico de la práctica."]
- ]
-},
-{
- id:"hipnosis-fumar",icon:"◌",name:"Hipnosis para dejar de fumar",short:"Acompañamiento complementario para trabajar la motivación y los hábitos relacionados con el tabaco.",
- subtitle:"Un apoyo complementario en tu decisión de dejar el tabaco.",
- intro:"La hipnosis es una técnica que puede utilizarse para trabajar la atención, la imaginación y la relación con determinados hábitos. Algunas personas exploran su uso como apoyo dentro de un proceso para dejar de fumar.",
- sections:[
- ["¿Cómo se plantea?", "Se conversa sobre tus objetivos y tu relación con el hábito. La sesión puede incorporar relajación guiada y ejercicios de atención e imaginación."],
- ["¿Qué puedes trabajar?", "Motivación, situaciones asociadas al consumo, rutinas y estrategias personales para afrontar momentos de deseo de fumar."],
- ["Importante", "La hipnosis no garantiza dejar de fumar y no sustituye los tratamientos con evidencia científica. Puedes consultar con tu médico o farmacéutico las opciones eficaces para abandonar el tabaco."]
- ]
-},
-{
- id:"hipnosis-abundancia",icon:"✦",name:"Hipnosis y abundancia",short:"Visualización y trabajo personal sobre objetivos, creencias y motivación.",
- subtitle:"Conecta con tus objetivos y tu potencial personal.",
- intro:"La hipnosis orientada a la abundancia utiliza relajación, visualización y ejercicios de reflexión para explorar creencias, objetivos y motivaciones personales relacionadas con la prosperidad.",
- sections:[
- ["¿En qué consiste?", "Se trabaja con ejercicios guiados de relajación e imaginación, acompañados de una conversación sobre los objetivos que deseas desarrollar."],
- ["¿Qué puedes explorar?", "Creencias personales, confianza, claridad de objetivos, motivación y hábitos que quieres revisar."],
- ["Expectativas realistas", "Esta práctica no atrae dinero de forma sobrenatural ni garantiza prosperidad económica. Puede plantearse como una actividad de reflexión y desarrollo personal."]
- ]
-},
-{
- id:"hipnosis-miedos",icon:"☾",name:"Hipnosis para miedos y fobias",short:"Una experiencia complementaria de relajación y exploración de respuestas ante situaciones difíciles.",
- subtitle:"Un acompañamiento respetuoso para explorar tus miedos.",
- intro:"La hipnosis puede incluir ejercicios de relajación y atención guiada que algunas personas utilizan para explorar sus respuestas emocionales ante determinadas situaciones.",
- sections:[
- ["¿Cómo se desarrolla?", "Primero se conversa sobre tus necesidades y límites. La práctica se adapta a tu comodidad y no se fuerza ninguna experiencia."],
- ["Un proceso individual", "Cada miedo tiene un contexto diferente. Es importante establecer expectativas realistas y avanzar respetando tu ritmo."],
- ["Apoyo profesional", "Las fobias y los problemas de ansiedad pueden requerir tratamiento psicológico. Esta sesión no sustituye la evaluación ni la terapia de un profesional cualificado."]
- ]
-},
-{
- id:"hipnosis-peso",icon:"❀",name:"Hipnosis para hábitos y peso",short:"Trabajo complementario sobre hábitos, motivación y relación personal con las rutinas.",
- subtitle:"Pequeños cambios conscientes en tus hábitos.",
- intro:"Esta sesión se orienta a explorar la motivación, las rutinas y la relación con determinados hábitos relacionados con la alimentación y el autocuidado.",
- sections:[
- ["¿Qué se puede trabajar?", "Objetivos personales, motivación, rutinas, atención a las decisiones cotidianas y visualización de cambios que deseas incorporar."],
- ["Sin soluciones milagrosas", "La hipnosis no produce por sí sola una pérdida de peso garantizada ni sustituye una alimentación adecuada o la atención profesional."],
- ["Un enfoque saludable", "Si necesitas orientación sobre peso, alimentación o salud, es recomendable contar con profesionales sanitarios y dietistas-nutricionistas cualificados."]
- ]
-},
-{
- id:"hipnosis-estres",icon:"☁",name:"Hipnosis para estrés y relajación",short:"Ejercicios guiados de relajación, respiración y atención.",
- subtitle:"Regálate un momento para bajar el ritmo.",
- intro:"Esta sesión utiliza técnicas de relajación guiada y atención focalizada para facilitar un espacio de pausa y descanso.",
- sections:[
- ["¿Cómo es la experiencia?", "Se busca una postura cómoda y se realizan ejercicios guiados de atención y visualización. Puedes comunicar en cualquier momento si necesitas parar."],
- ["¿Qué puedes encontrar?", "Un momento dedicado a desconectar de las tareas cotidianas, observar tus sensaciones y practicar la relajación."],
- ["A tener en cuenta", "Si el estrés es intenso, persistente o afecta a tu vida diaria, conviene consultar con un profesional sanitario o de salud mental."]
- ]
-},
-{
- id:"hipnosis-ansiedad",icon:"♡",name:"Hipnosis y ansiedad",short:"Relajación y atención guiada como complemento al cuidado del bienestar emocional.",
- subtitle:"Un espacio tranquilo para escucharte y cuidarte.",
- intro:"La hipnosis puede incorporar ejercicios de relajación y atención guiada. Algunas personas los utilizan como complemento para aprender a dedicar tiempo a la calma y observar sus sensaciones.",
- sections:[
- ["¿En qué consiste?", "Se realiza una conversación inicial para conocer tus expectativas y explicar la sesión. Después, si estás de acuerdo, se llevan a cabo ejercicios guiados adaptados a tu comodidad."],
- ["Respeto a tu proceso", "No se fuerza ninguna experiencia. Puedes abrir los ojos, hablar o detener la práctica cuando quieras."],
- ["Atención profesional", "La ansiedad puede necesitar valoración y tratamiento psicológico o médico. Esta sesión no diagnostica ni cura trastornos de ansiedad y no sustituye la atención profesional."]
- ]
-},
-{
- id:"formacion",icon:"📖",name:"Mi formación en Reiki",short:"Conoce mi compromiso con el aprendizaje y la formación continua.",
- subtitle:"Aprender, practicar y seguir creciendo.",
- intro:"Mi camino en el Reiki está unido al aprendizaje continuo y al deseo de ofrecer un acompañamiento respetuoso y responsable.",
- sections:[
- ["Escuela Oficial de Reiki de España", "Actualmente estoy matriculada en la Escuela Oficial de Reiki de España y continúo mi formación. Esta etapa forma parte de mi compromiso personal con el aprendizaje."],
- ["Formación continua", "Considero importante seguir profundizando en los conocimientos, revisar mi práctica y mantener una actitud abierta al aprendizaje."],
- ["Transparencia", "Mi situación formativa se comunica con claridad. Estar matriculada no significa haber completado una titulación o disponer de una acreditación que todavía no se haya obtenido."]
- ]
-}
+  {
+    id: "reiki",
+    icon: "✧",
+    name: "Reiki",
+    short: "Una práctica de relajación y bienestar para dedicarte un momento de calma.",
+    subtitle: "Un espacio para relajarte, parar y conectar contigo en Almara by Monica.",
+    intro: "El Reiki es una práctica complementaria de origen japonés que se realiza mediante la imposición suave de las manos o manteniéndolas a cierta distancia del cuerpo. Muchas personas lo utilizan como un momento de descanso, relajación y atención personal.",
+    sections: [
+      ["¿En qué consiste una sesión?", "La sesión se desarrolla en un ambiente tranquilo. La persona permanece vestida y cómodamente tumbada o sentada. Se realiza la práctica respetando siempre sus preferencias y límites."],
+      ["¿Qué puedes esperar?", "La experiencia es individual. Algunas personas describen sensaciones de calma o descanso; otras simplemente disfrutan de un momento de desconexión. No existe una experiencia única ni se pueden garantizar efectos determinados."],
+      ["¿Para quién puede ser?", "Para personas que desean reservar un espacio de tranquilidad y bienestar complementario, siempre como complemento y nunca como sustituto de la atención sanitaria."]
+    ]
+  },
+  {
+    id: "reiki-animales",
+    icon: "🐾",
+    name: "Reiki para animales",
+    short: "Una práctica complementaria realizada con respeto al bienestar y los límites del animal.",
+    subtitle: "Acompañamiento respetuoso para tus compañeros animales.",
+    intro: "El Reiki para animales adapta la práctica a la sensibilidad y comportamiento de cada animal. Se realiza sin forzar el contacto y permitiendo que el animal se acerque, se aleje o interrumpa la experiencia cuando lo necesite.",
+    sections: [
+      ["¿Cómo se realiza?", "Se busca un entorno tranquilo y seguro. La práctica puede realizarse manteniendo cierta distancia, siempre observando las señales del animal y respetando su espacio."],
+      ["Respeto y bienestar animal", "Nunca se obliga al animal a participar. Si muestra incomodidad, miedo o rechazo, se detiene la práctica. Su seguridad y bienestar son prioritarios."],
+      ["Una práctica complementaria", "El Reiki no diagnostica ni trata enfermedades veterinarias. Ante cualquier síntoma o cambio de comportamiento, es imprescindible consultar con un veterinario."]
+    ]
+  },
+  {
+    id: "chakras",
+    icon: "☯",
+    name: "Equilibrio de chakras",
+    short: "Un trabajo energético inspirado en la tradición de los centros energéticos.",
+    subtitle: "Un espacio de atención y conexión personal.",
+    intro: "La tradición de los chakras describe diferentes centros energéticos asociados simbólicamente con aspectos físicos, emocionales y espirituales. Esta sesión utiliza ese marco tradicional como herramienta de reflexión y bienestar personal.",
+    sections: [
+      ["¿Qué son los chakras?", "En determinadas tradiciones de la India, los chakras se describen como centros de energía sutil. Su interpretación pertenece a tradiciones espirituales y no constituye una descripción anatómica o médica."],
+      ["¿Cómo es la sesión?", "Se realiza un acompañamiento tranquilo que puede combinar Reiki, atención personal y una exploración simbólica de los diferentes centros energéticos."],
+      ["¿Qué objetivo tiene?", "Ofrecer un momento de introspección, relajación y conexión contigo mismo, sin prometer cambios físicos o resultados médicos."]
+    ]
+  },
+  {
+    id: "pendulo-hebreo",
+    icon: "◇",
+    name: "Péndulo hebreo",
+    short: "Una técnica energética tradicional basada en el uso simbólico de etiquetas y péndulo.",
+    subtitle: "Una práctica complementaria de enfoque energético.",
+    intro: "El péndulo hebreo es una técnica alternativa que utiliza un péndulo de madera y etiquetas con letras o palabras hebreas. Sus practicantes le atribuyen un uso energético y espiritual.",
+    sections: [
+      ["¿En qué consiste?", "Durante la sesión se utiliza el péndulo siguiendo el procedimiento propio de esta práctica. Se explica previamente qué se va a realizar y se resuelven las dudas."],
+      ["¿Qué puedes esperar?", "Es una experiencia de carácter complementario y espiritual. Las interpretaciones energéticas no son mediciones científicas ni permiten diagnosticar enfermedades."],
+      ["Un acompañamiento responsable", "La sesión se realiza desde el respeto y sin sustituir tratamientos médicos, psicológicos ni veterinarios."]
+    ]
+  },
+  {
+    id: "limpieza-energetica",
+    icon: "❋",
+    name: "Limpieza energética",
+    short: "Un ritual complementario para crear un espacio de calma y renovación simbólica.",
+    subtitle: "Renovar el ambiente y dedicarte un momento de bienestar.",
+    intro: "La limpieza energética es una práctica espiritual o simbólica que algunas personas utilizan para representar un nuevo comienzo, renovar la intención personal o crear una sensación de armonía en su entorno.",
+    sections: [
+      ["¿En qué consiste?", "La sesión puede incluir elementos propios de la práctica, como intención, respiración, visualización o recursos simbólicos, según lo acordado previamente."],
+      ["¿Cuándo puede interesarte?", "Puede ser una opción si deseas realizar un ritual personal de cambio, cerrar una etapa o dedicar un momento consciente a tu bienestar."],
+      ["Una experiencia personal", "No existen pruebas de que una limpieza energética elimine energías medibles ni resuelva problemas de salud. Se presenta como una práctica espiritual complementaria."]
+    ]
+  },
+  {
+    id: "cirugia-astral",
+    icon: "✧",
+    name: "Cirugía astral",
+    short: "Una práctica espiritual y energética de carácter simbólico y complementario.",
+    subtitle: "Una experiencia de exploración espiritual y bienestar.",
+    intro: "La llamada cirugía astral es una práctica presente en determinados entornos de terapias energéticas. Sus explicaciones se basan en creencias espirituales y no corresponden a una intervención quirúrgica ni médica.",
+    sections: [
+      ["¿En qué consiste?", "La práctica se desarrolla mediante técnicas simbólicas o energéticas explicadas antes de comenzar. No implica incisiones, operaciones ni procedimientos físicos."],
+      ["¿Qué debes saber?", "No puede eliminar lesiones, tumores ni enfermedades, ni sustituir una intervención médica. No debe utilizarse para retrasar una consulta o tratamiento sanitario."],
+      ["Un espacio de respeto", "Antes de la sesión se aclaran las expectativas y se explica el carácter complementario y no médico de la práctica."]
+    ]
+  },
+  {
+    id: "hipnosis-fumar",
+    icon: "◌",
+    name: "Hipnosis para dejar de fumar",
+    short: "Acompañamiento complementario para trabajar la motivación y los hábitos relacionados con el tabaco.",
+    subtitle: "Un apoyo complementario en tu decisión de dejar el tabaco.",
+    intro: "La hipnosis es una técnica que puede utilizarse para trabajar la atención, la imaginación y la relación con determinados hábitos. Algunas personas exploran su uso como apoyo dentro de un proceso para dejar de fumar.",
+    sections: [
+      ["¿Cómo se plantea?", "Se conversa sobre tus objetivos y tu relación con el hábito. La sesión puede incorporar relajación guiada y ejercicios de atención e imaginación."],
+      ["¿Qué puedes trabajar?", "Motivación, situaciones asociadas al consumo, rutinas y estrategias personales para afrontar momentos de deseo de fumar."],
+      ["Importante", "La hipnosis no garantiza dejar de fumar y no sustituye los tratamientos con evidencia científica. Puedes consultar con tu médico o farmacéutico las opciones eficaces para abandonar el tabaco."]
+    ]
+  },
+  {
+    id: "hipnosis-abundancia",
+    icon: "✦",
+    name: "Hipnosis y abundancia",
+    short: "Visualización y trabajo personal sobre objetivos, creencias y motivación.",
+    subtitle: "Conecta con tus objetivos y tu potencial personal.",
+    intro: "La hipnosis orientada a la abundancia utiliza relajación, visualización y ejercicios de reflexión para explorar creencias, objetivos y motivaciones personales relacionadas con la prosperidad.",
+    sections: [
+      ["¿En qué consiste?", "Se trabaja con ejercicios guiados de relajación e imaginación, acompañados de una conversación sobre los objetivos que deseas desarrollar."],
+      ["¿Qué puedes explorar?", "Creencias personales, confianza, claridad de objetivos, motivación y hábitos que quieres revisar."],
+      ["Expectativas realistas", "Esta práctica no atrae dinero de forma sobrenatural ni garantiza prosperidad económica. Puede plantearse como una actividad de reflexión y desarrollo personal."]
+    ]
+  },
+  {
+    id: "hipnosis-miedos",
+    icon: "☾",
+    name: "Hipnosis para miedos y fobias",
+    short: "Una experiencia complementaria de relajación y exploración de respuestas ante situaciones difíciles.",
+    subtitle: "Un acompañamiento respetuoso para explorar tus miedos.",
+    intro: "La hipnosis puede incluir ejercicios de relajación y atención guiada que algunas personas utilizan para explorar sus respuestas emocionales ante determinadas situaciones.",
+    sections: [
+      ["¿Cómo se desarrolla?", "Primero se conversa sobre tus necesidades y límites. La práctica se adapta a tu comodidad y no se fuerza ninguna experiencia."],
+      ["Un proceso individual", "Cada miedo tiene un contexto diferente. Es importante establecer expectativas realistas y avanzar respetando tu ritmo."],
+      ["Apoyo profesional", "Las fobias y los problemas de ansiedad pueden requerir tratamiento psicológico. Esta sesión no sustituye la evaluación ni la terapia de un profesional cualificado."]
+    ]
+  },
+  {
+    id: "hipnosis-peso",
+    icon: "❀",
+    name: "Hipnosis para hábitos y peso",
+    short: "Trabajo complementario sobre hábitos, motivación y relación personal con las rutinas.",
+    subtitle: "Pequeños cambios conscientes en tus hábitos.",
+    intro: "Esta sesión se orienta a explorar la motivación, las rutinas y la relación con determinados hábitos relacionados con la alimentación y el autocuidado.",
+    sections: [
+      ["¿Qué se puede trabajar?", "Objetivos personales, motivación, rutinas, atención a las decisiones cotidianas y visualización de cambios que deseas incorporar."],
+      ["Sin soluciones milagrosas", "La hipnosis no produce por sí sola una pérdida de peso garantizada ni sustituye una alimentación adecuada o la atención profesional."],
+      ["Un enfoque saludable", "Si necesitas orientación sobre peso, alimentación o salud, es recomendable contar con profesionales sanitarios y dietistas-nutricionistas cualificados."]
+    ]
+  },
+  {
+    id: "hipnosis-estres",
+    icon: "☁",
+    name: "Hipnosis para estrés y relajación",
+    short: "Ejercicios guiados de relajación, respiración y atención.",
+    subtitle: "Regálate un momento para bajar el ritmo.",
+    intro: "Esta sesión utiliza técnicas de relajación guiada y atención focalizada para facilitar un espacio de pausa y descanso.",
+    sections: [
+      ["¿Cómo es la experiencia?", "Se busca una postura cómoda y se realizan ejercicios guiados de atención y visualización. Puedes comunicar en cualquier momento si necesitas parar."],
+      ["¿Qué puedes encontrar?", "Un momento dedicado a desconectar de las tareas cotidianas, observar tus sensaciones y practicar la relajación."],
+      ["A tener en cuenta", "Si el estrés es intenso, persistente o afecta a tu vida diaria, conviene consultar con un profesional sanitario o de salud mental."]
+    ]
+  },
+  {
+    id: "hipnosis-ansiedad",
+    icon: "♡",
+    name: "Hipnosis y ansiedad",
+    short: "Relajación y atención guiada como complemento al cuidado del bienestar emocional.",
+    subtitle: "Un espacio tranquilo para escucharte y cuidarte.",
+    intro: "La hipnosis puede incorporar ejercicios de relajación y atención guiada. Algunas personas los utilizan como complemento para aprender a dedicar tiempo a la calma y observar sus sensaciones.",
+    sections: [
+      ["¿En qué consiste?", "Se realiza una conversación inicial para conocer tus expectativas y explicar la sesión. Después, si estás de acuerdo, se llevan a cabo ejercicios guiados adaptados a tu comodidad."],
+      ["Respeto a tu proceso", "No se fuerza ninguna experiencia. Puedes abrir los ojos, hablar o detener la práctica cuando quieras."],
+      ["Atención profesional", "La ansiedad puede necesitar valoración y tratamiento psicológico o médico. Esta sesión no diagnostica ni cura trastornos de ansiedad y no sustituye la atención profesional."]
+    ]
+  },
+  {
+    id: "formacion",
+    icon: "📖",
+    name: "Mi formación en Reiki",
+    short: "Conoce mi compromiso con el aprendizaje y la formación continua.",
+    subtitle: "Aprender, practicar y seguir creciendo en Almara by Monica.",
+    intro: "Mi camino en el Reiki está unido al aprendizaje continuo y al deseo de ofrecer un acompañamiento respetuoso y responsable.",
+    sections: [
+      ["Escuela Oficial de Reiki de España", "Actualmente estoy matriculada en la Escuela Oficial de Reiki de España y continúo mi formación. Esta etapa forma parte de mi compromiso personal con el aprendizaje."],
+      ["Formación continua", "Considero importante seguir profundizando en los conocimientos, revisar mi práctica y mantener una actitud abierta al aprendizaje."],
+      ["Transparencia", "Mi situación formativa se comunica con claridad. Estar matriculada no significa haber completado una titulación o disponer de una acreditación que todavía no se haya obtenido."]
+    ]
+  }
 ];
 
-function renderServices(){
- const grid=document.getElementById("servicesGrid");
- grid.innerHTML=services.filter(s=>s.id!=="formacion").map(s=>`
-  <article class="service-card">
-   <div class="symbol">${s.icon}</div>
-   <h3>${s.name}</h3>
-   <p>${s.short}</p>
-   <button onclick="openPage('${s.id}')">Descubrir este servicio →</button>
-  </article>
- `).join("");
+function renderServices() {
+  const grid = document.getElementById("servicesGrid");
+  grid.innerHTML = services
+    .filter((s) => s.id !== "formacion")
+    .map(
+      (s) => `
+      <article class="service-card" role="button" tabindex="0" onclick="openPage('${s.id}')" onkeydown="handleCardKey(event, '${s.id}')" aria-label="Abrir página dedicada de ${s.name}">
+        <div class="symbol" aria-hidden="true">${s.icon}</div>
+        <h3>${s.name}</h3>
+        <p>${s.short}</p>
+        <a class="service-link" href="#servicio-${s.id}" onclick="openServicePage(event, '${s.id}')">Ver página del servicio →</a>
+      </article>
+    `
+    )
+    .join("");
 }
 
-function openPage(id){
- const service=services.find(s=>s.id===id);
- if(!service)return;
- document.getElementById("homeView").style.display="none";
- const page=document.getElementById("pageView");
- page.classList.add("active");
- document.getElementById("pageTitle").textContent=service.name;
- document.getElementById("pageSubtitle").textContent=service.subtitle;
- let html=`<p>${service.intro}</p>`;
- service.sections.forEach(section=>{
-  html+=`<h2>${section[0]}</h2><p>${section[1]}</p>`;
- });
- html+=`<h2>¿Quieres más información?</h2>
- <p>Si tienes dudas sobre esta sesión, quieres conocer cómo se realiza o consultar disponibilidad en Palma de Mallorca, puedes escribirme directamente. Estaré encantada de explicarte los detalles.</p>`;
- document.getElementById("pageBody").innerHTML=html;
- document.getElementById("pageWhatsapp").href="https://wa.me/34691674481?text="+encodeURIComponent("Hola, me gustaría recibir información sobre "+service.name+" en Almara by Monica.");
- history.pushState({page:id},"","#"+id);
- document.getElementById("navLinks").classList.remove("open");
- window.scrollTo({top:0,behavior:"instant"});
+function renderOtherServicesChips(activeId) {
+  const list = document.getElementById("otherServicesList");
+  list.innerHTML = services
+    .map((s) => {
+      const isCurrent = s.id === activeId;
+      return `<button type="button" class="chip-link ${isCurrent ? "active-chip" : ""}" onclick="openPage('${s.id}')">${s.name}</button>`;
+    })
+    .join("");
 }
 
-function showHome(){
- document.getElementById("pageView").classList.remove("active");
- document.getElementById("homeView").style.display="block";
- history.pushState({page:"home"},"","#inicio");
- document.getElementById("navLinks").classList.remove("open");
- window.scrollTo({top:0,behavior:"smooth"});
+function handleCardKey(event, id) {
+  if (event.key === "Enter" || event.key === " ") {
+    event.preventDefault();
+    openPage(id);
+  }
 }
 
-function toggleMenu(){
- document.getElementById("navLinks").classList.toggle("open");
+function openServicePage(event, id) {
+  if (event) event.preventDefault();
+  openPage(id);
 }
 
-window.addEventListener("popstate",()=>{
- const id=location.hash.replace("#","");
- if(services.some(s=>s.id===id))openPageFromHistory(id);
- else{
+function populateServicePage(service) {
+  document.getElementById("homeView").style.display = "none";
+  const page = document.getElementById("pageView");
+  page.classList.add("active");
+
+  document.title = `${service.name} | Almara by Monica`;
+  document.getElementById("pageTitle").textContent = service.name;
+  document.getElementById("pageSubtitle").textContent = service.subtitle;
+
+  let html = `<p>${service.intro}</p>`;
+  service.sections.forEach((section) => {
+    html += `<h2>${section[0]}</h2><p>${section[1]}</p>`;
+  });
+  html += `
+    <h2>¿Quieres más información?</h2>
+    <p>Si tienes dudas sobre esta sesión, quieres conocer cómo se realiza o consultar disponibilidad en Palma de Mallorca, puedes escribirme directamente. Estaré encantada de explicarte los detalles.</p>
+  `;
+
+  document.getElementById("pageBody").innerHTML = html;
+  document.getElementById("pageWhatsapp").href =
+    "https://wa.me/34691674481?text=" +
+    encodeURIComponent(`Hola, me gustaría recibir información sobre ${service.name} en Almara by Monica.`);
+
+  renderOtherServicesChips(service.id);
+  closeMenu();
+}
+
+function openPage(id) {
+  const service = services.find((s) => s.id === id);
+  if (!service) return;
+  populateServicePage(service);
+  history.pushState({ page: id }, "", `#servicio-${id}`);
+  window.scrollTo({ top: 0, behavior: "instant" });
+}
+
+function showHome() {
   document.getElementById("pageView").classList.remove("active");
-  document.getElementById("homeView").style.display="block";
- }
+  document.getElementById("homeView").style.display = "block";
+  document.title = "Almara by Monica | Palma de Mallorca";
+  history.pushState({ page: "home" }, "", "#inicio");
+  closeMenu();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function navigateToHome(event) {
+  const href = event.currentTarget.getAttribute("href");
+  if (document.getElementById("pageView").classList.contains("active")) {
+    event.preventDefault();
+    document.getElementById("pageView").classList.remove("active");
+    document.getElementById("homeView").style.display = "block";
+    document.title = "Almara by Monica | Palma de Mallorca";
+    closeMenu();
+    if (href && href.startsWith("#")) {
+      history.pushState({ page: "home" }, "", href);
+      const target = document.querySelector(href);
+      if (target) {
+        target.scrollIntoView({ behavior: "smooth" });
+        return;
+      }
+    }
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  } else {
+    closeMenu();
+  }
+}
+
+function toggleMenu() {
+  const links = document.getElementById("navLinks");
+  const btn = document.getElementById("menuBtn");
+  const isOpen = links.classList.toggle("open");
+  btn.setAttribute("aria-expanded", String(isOpen));
+}
+
+function closeMenu() {
+  const links = document.getElementById("navLinks");
+  const btn = document.getElementById("menuBtn");
+  links.classList.remove("open");
+  btn.setAttribute("aria-expanded", "false");
+}
+
+function getServiceIdFromLocation() {
+  const rawHash = location.hash.replace(/^#/, "");
+  if (rawHash.startsWith("servicio-")) {
+    return rawHash.replace("servicio-", "");
+  }
+  const cleanPath = location.pathname.replace(/^\/+|\/+$/g, "");
+  if (cleanPath && services.some((s) => s.id === cleanPath)) {
+    return cleanPath;
+  }
+  return null;
+}
+
+window.addEventListener("popstate", () => {
+  const id = getServiceIdFromLocation();
+  const service = id ? services.find((s) => s.id === id) : null;
+  if (service) {
+    populateServicePage(service);
+    window.scrollTo(0, 0);
+  } else {
+    document.getElementById("pageView").classList.remove("active");
+    document.getElementById("homeView").style.display = "block";
+    document.title = "Almara by Monica | Palma de Mallorca";
+  }
 });
 
-function openPageFromHistory(id){
- const service=services.find(s=>s.id===id);
- if(!service)return;
- document.getElementById("homeView").style.display="none";
- document.getElementById("pageView").classList.add("active");
- document.getElementById("pageTitle").textContent=service.name;
- document.getElementById("pageSubtitle").textContent=service.subtitle;
- let html=`<p>${service.intro}</p>`;
- service.sections.forEach(section=>html+=`<h2>${section[0]}</h2><p>${section[1]}</p>`);
- html+=`<h2>¿Quieres más información?</h2><p>Escríbeme para resolver tus dudas y consultar disponibilidad.</p>`;
- document.getElementById("pageBody").innerHTML=html;
- document.getElementById("pageWhatsapp").href="https://wa.me/34691674481?text="+encodeURIComponent("Hola, me gustaría recibir información sobre "+service.name+" en Almara by Monica.");
- window.scrollTo(0,0);
-}
-
-document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("year").textContent = new Date().getFullYear();
 renderServices();
 
-if(location.hash && services.some(s=>s.id===location.hash.slice(1))){
- openPageFromHistory(location.hash.slice(1));
+const initialServiceId = getServiceIdFromLocation();
+if (initialServiceId) {
+  const initialService = services.find((s) => s.id === initialServiceId);
+  if (initialService) {
+    populateServicePage(initialService);
+  }
 }
 </script>
 
